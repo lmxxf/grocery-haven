@@ -1,0 +1,34 @@
+{
+  "materials": 16,
+  "requests": 20,
+  "branches_per_request": 5,
+  "total_branches": 100,
+  "full_kl_max": 0.0,
+  "document_token_ranges": {
+    "exact": [
+      1300,
+      1334
+    ],
+    "qa": [
+      1427,
+      1430
+    ],
+    "semantic": [
+      1300,
+      1334
+    ],
+    "svg": [
+      1092,
+      1112
+    ]
+  },
+  "all_finite": true,
+  "semantic_axis_candidates": 178,
+  "key_policy": "original retained RoPE key unchanged; V-only merge",
+  "selection": "independent per KV head, mean six query-head score",
+  "compensation": "per KV head; no cross-head R averaging",
+  "empty_bucket": "drop",
+  "rho": "floor(0.25 * document_tokens); all non-document positions protected",
+  "observation": "last32 tokens of N-1 prefix; replay final prompt token with original absolute position",
+  "gdn": "uncompressed N-1 state copied identically to every branch; GDN may preserve document information independent of Full Attention cache"
+}

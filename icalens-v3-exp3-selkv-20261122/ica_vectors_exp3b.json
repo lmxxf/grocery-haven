@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.08160274475812912
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.08407891541719437
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.08498920500278473
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0801883265376091
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.07950052618980408
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.1725296825170517
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.16758021712303162
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.13901641964912415
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.12054561823606491
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.14222434163093567
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.082308329641819
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.08107029646635056
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.07809925079345703
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.07674390077590942
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.08198020607233047
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.1717655062675476
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.17072808742523193
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.14428147673606873
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.1250632107257843
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.1461809277534485
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.10815931856632233
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.10795071721076965
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.1060008853673935
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.10561531037092209
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.10673622786998749
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.11061815917491913
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.12436558306217194
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.10884309560060501
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0965917557477951
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.10847249627113342
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.09725424647331238
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.10076919943094254
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.09815135598182678
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.09639592468738556
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.09903615713119507
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.11449423432350159
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.12942151725292206
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.11093813180923462
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.09393634647130966
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.10948700457811356
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.09560561180114746
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.09668412059545517
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.09570331126451492
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.09604352712631226
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.09570080786943436
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.10651138424873352
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.12418898195028305
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.1067042201757431
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.09474968165159225
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.10881812870502472
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.09522710740566254
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.09493175148963928
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.0921226292848587
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0851660966873169
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.093083456158638
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.11964365839958191
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.13121923804283142
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.11271528154611588
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.09551301598548889
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.11466417461633682
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.11419039964675903
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.11544322222471237
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.1146133616566658
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.1171184778213501
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.11635004729032516
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.09927552193403244
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.1227300763130188
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.10820665955543518
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.10170459747314453
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.10871715843677521
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.1018744707107544
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.10584469139575958
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.10432933270931244
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.10290184617042542
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.10448822379112244
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.09587275981903076
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.12426228076219559
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.11778457462787628
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.1156066507101059
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.11576862633228302
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.10565315186977386
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.10741471499204636
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.10786565393209457
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.10692188888788223
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.1075698584318161
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.11636214703321457
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.1352657675743103
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.11946196854114532
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.11053530871868134
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.12261330336332321
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.09452221542596817
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.09659311920404434
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.0945708230137825
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.09622517228126526
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.09810581058263779
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.11727725714445114
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.13661706447601318
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.1270400583744049
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.12430000305175781
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.12660115957260132
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.20148466527462006
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.20649704337120056
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.2077821046113968
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.21223056316375732
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.2061638981103897
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.6924344897270203
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.27683210372924805
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.2581431269645691
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.24950209259986877
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.260071724653244
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.21093054115772247
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.19956231117248535
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.20670290291309357
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.20940901339054108
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.20383615791797638
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.23139184713363647
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.26890677213668823
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.24709254503250122
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.23059596121311188
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.24678592383861542
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.28671014308929443
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.278637558221817
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.28301286697387695
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.29610690474510193
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.28221991658210754
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.2461991012096405
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.28725719451904297
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.2911105155944824
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3116343915462494
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.2894097566604614
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.32669946551322937
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.3362749516963959
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.3430662155151367
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3558269441127777
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.345798522233963
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.19914837181568146
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.29744380712509155
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.2932596504688263
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.2951975464820862
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.29031577706336975
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.23699553310871124
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.24306119978427887
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.24827782809734344
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.2509016692638397
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.24718214571475983
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.3413591682910919
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.34891772270202637
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.34147247672080994
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3389347195625305
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.33845484256744385
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.28363534808158875
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.2635355591773987
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.261833518743515
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.25714755058288574
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.26001429557800293
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.2724262773990631
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.35596853494644165
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.3552154004573822
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3762103319168091
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.35094594955444336
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.5662254095077515
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.5744331479072571
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.5757150053977966
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.5648823380470276
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.5695905685424805
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.29634445905685425
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.4553517997264862
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.4624823331832886
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.482771635055542
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.4615057110786438
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.3219223916530609
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.33242663741111755
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.33763840794563293
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.331174373626709
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.3341659605503082
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.23943117260932922
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.3245279788970947
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.3180750906467438
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.32302427291870117
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.3178640604019165
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8077852725982666
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.8096534609794617
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7931199073791504
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.766441285610199
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.7876103520393372
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.6516746282577515
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.6555477380752563
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.628896176815033
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6091514825820923
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.6220760345458984
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.4146556854248047
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.4243903160095215
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.3957776427268982
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.37231653928756714
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.39619070291519165
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.33713841438293457
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.37455448508262634
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.3506033420562744
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3415493965148926
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.3487113416194916
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.26370009779930115
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.2799432575702667
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.28172188997268677
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.28758400678634644
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.27429044246673584
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8781207799911499
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.37065646052360535
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.35327520966529846
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.32492247223854065
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.35411638021469116
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.19493325054645538
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.18693390488624573
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.1911749392747879
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.1934686005115509
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.1910688579082489
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.4276282787322998
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.4678753912448883
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.48707902431488037
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.4551672041416168
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.48312142491340637
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.6450784206390381
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.6372070908546448
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.6172640323638916
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6077291369438171
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.6211228370666504
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.845795214176178
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.4336510896682739
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.4357094466686249
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.4950973689556122
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.4341471195220947
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.43016043305397034
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.4416167140007019
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.46559959650039673
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.5104767084121704
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.4679570496082306
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.41434112191200256
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.5162284970283508
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.4977438151836395
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.5024754405021667
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.5010952353477478
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.26468101143836975
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.26220840215682983
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.26523149013519287
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.26634490489959717
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.2629989683628082
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8705633282661438
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.7329474091529846
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7146217226982117
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7010775208473206
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.7123597860336304
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8958842754364014
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.7902947664260864
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7590951919555664
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7217520475387573
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.752780020236969
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.7976616024971008
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.7716087102890015
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7681574821472168
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7752271294593811
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.766401469707489
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.4595870077610016
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.4649105668067932
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.46449217200279236
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.4777207672595978
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.4623444080352783
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.3801977038383484
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.5420617461204529
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.5457094311714172
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.5719434022903442
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.5454742908477783
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.29938438534736633
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.3118193447589874
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.31949931383132935
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3269840180873871
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.31796056032180786
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.4351731240749359
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.5293717980384827
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.5358037948608398
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.5571512579917908
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.5304268598556519
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8278490304946899
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.793585479259491
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.783007800579071
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7657968997955322
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.7793903350830078
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.5854713320732117
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.6992713212966919
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7067928314208984
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7297705411911011
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.7015091180801392
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.7210620641708374
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.7070052027702332
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.6586713194847107
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6248188614845276
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.6607164740562439
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.39201727509498596
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.612555742263794
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.5977367162704468
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6138914823532104
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.5962576270103455
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.261959433555603
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.29026687145233154
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.2924138605594635
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3177640438079834
+  },
+  {
+    "id": "Blind-SelKV__dense_svg0",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.2942781150341034
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8491721153259277
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.3739548325538635
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.35288164019584656
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3338005840778351
+  },
+  {
+    "id": "Forced-4to1__dense_svg0",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.348328173160553
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.23478151857852936
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.24384091794490814
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.24283187091350555
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.2588949203491211
+  },
+  {
+    "id": "Blind-SelKV__dense_svg1",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.23450255393981934
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.4704432785511017
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.5229225754737854
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.5410823822021484
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.5156863927841187
+  },
+  {
+    "id": "Forced-4to1__dense_svg1",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.5339601039886475
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.6328343749046326
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.6219226717948914
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.6151626110076904
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6172383427619934
+  },
+  {
+    "id": "Blind-SelKV__dense_qa0",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.6223671436309814
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8510922193527222
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.6311812996864319
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.6341373920440674
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6711881756782532
+  },
+  {
+    "id": "Forced-4to1__dense_qa0",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.6342969536781311
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.40256136655807495
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.38765498995780945
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.40470635890960693
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.43944182991981506
+  },
+  {
+    "id": "Blind-SelKV__dense_qa1",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.4040010869503021
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.5441464781761169
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.6724644303321838
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.6580535173416138
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6557322144508362
+  },
+  {
+    "id": "Forced-4to1__dense_qa1",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.6619941592216492
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.29336419701576233
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.28725916147232056
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.2910500168800354
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.2937392592430115
+  },
+  {
+    "id": "Blind-SelKV__dense_qa2",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.2867903709411621
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.9096877574920654
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.7877562046051025
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7786723375320435
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7632123231887817
+  },
+  {
+    "id": "Forced-4to1__dense_qa2",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.7765970826148987
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.9606956839561462
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.8803339600563049
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.8620946407318115
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.8332562446594238
+  },
+  {
+    "id": "Blind-SelKV__dense_qa3",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.8556362986564636
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.7713672518730164
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.7871410846710205
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7798734903335571
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7794350981712341
+  },
+  {
+    "id": "Forced-4to1__dense_qa3",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.7787026762962341
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.34978964924812317
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.36132943630218506
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.36006951332092285
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3769257366657257
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.3626028299331665
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.4103468954563141
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.5239884257316589
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.5412089228630066
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.5752471089363098
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.5379754304885864
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.27975308895111084
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.2961658835411072
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.30266207456588745
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.3158194124698639
+  },
+  {
+    "id": "Blind-SelKV__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.3035936653614044
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.6674348711967468
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.7657525539398193
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.7641825675964355
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.7620394229888916
+  },
+  {
+    "id": "Forced-4to1__dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.7642454504966736
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.6746083498001099
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.6760239601135254
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.6680329442024231
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6610944867134094
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.668730616569519
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.5355818867683411
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.5970719456672668
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.611740231513977
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.6610667109489441
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.6045278906822205
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.8614224791526794
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.8853762745857239
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.8512799143791199
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.8256078362464905
+  },
+  {
+    "id": "Blind-SelKV__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.853018045425415
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.5588011741638184
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.864262044429779
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.8524109125137329
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.8619290590286255
+  },
+  {
+    "id": "Forced-4to1__dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-Clipped",
+    "prompt_relative_l2": 0.8486936688423157
+  }
+]

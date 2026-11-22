@@ -1,0 +1,301 @@
+{
+  "input_digest": "7bb0bbaa2c991e4e05243428afa48e66063f74f281b09c7fc666dad5ea6e4819",
+  "documents": 4,
+  "tokens": 3072,
+  "gradient_updates": 0,
+  "evaluation_used": false,
+  "centered": false,
+  "fit": "exact FP64 SVD, post-RoPE K and native V, joint four KV heads; no Q concatenation",
+  "persistent_global_basis_dtype": "BF16",
+  "global_basis_bytes": 16777216,
+  "details": [
+    {
+      "layer": 3,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9321710682592161,
+      "orthogonality_error_FP64": 1.0322490013579766e-13,
+      "orthogonality_error_BF16": 0.020396467298269272
+    },
+    {
+      "layer": 3,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.890812277142667,
+      "orthogonality_error_FP64": 1.002749278019507e-13,
+      "orthogonality_error_BF16": 0.019731784239411354
+    },
+    {
+      "layer": 7,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9248525034800543,
+      "orthogonality_error_FP64": 1.0554615655735122e-13,
+      "orthogonality_error_BF16": 0.02098262310028076
+    },
+    {
+      "layer": 7,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9082375229515761,
+      "orthogonality_error_FP64": 9.912403234554645e-14,
+      "orthogonality_error_BF16": 0.01949281617999077
+    },
+    {
+      "layer": 11,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9200445369450597,
+      "orthogonality_error_FP64": 1.0019979995038973e-13,
+      "orthogonality_error_BF16": 0.02072995714843273
+    },
+    {
+      "layer": 11,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9174003109470356,
+      "orthogonality_error_FP64": 1.0678883207836501e-13,
+      "orthogonality_error_BF16": 0.019459761679172516
+    },
+    {
+      "layer": 15,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9102939435227888,
+      "orthogonality_error_FP64": 1.0478773427021814e-13,
+      "orthogonality_error_BF16": 0.01997518725693226
+    },
+    {
+      "layer": 15,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9084420033190428,
+      "orthogonality_error_FP64": 9.982292561809853e-14,
+      "orthogonality_error_BF16": 0.01927352510392666
+    },
+    {
+      "layer": 19,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9121511962310236,
+      "orthogonality_error_FP64": 1.0082478882502781e-13,
+      "orthogonality_error_BF16": 0.020214205607771873
+    },
+    {
+      "layer": 19,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.8659443352210385,
+      "orthogonality_error_FP64": 1.1268315117835038e-13,
+      "orthogonality_error_BF16": 0.019679591059684753
+    },
+    {
+      "layer": 23,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9254927953727418,
+      "orthogonality_error_FP64": 9.477216971422919e-14,
+      "orthogonality_error_BF16": 0.020244700834155083
+    },
+    {
+      "layer": 23,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.8804651936748094,
+      "orthogonality_error_FP64": 9.706096644210924e-14,
+      "orthogonality_error_BF16": 0.019411735236644745
+    },
+    {
+      "layer": 27,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9406067453691542,
+      "orthogonality_error_FP64": 9.660072289687809e-14,
+      "orthogonality_error_BF16": 0.02032586932182312
+    },
+    {
+      "layer": 27,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9286610045485306,
+      "orthogonality_error_FP64": 1.0695974357713183e-13,
+      "orthogonality_error_BF16": 0.019517993554472923
+    },
+    {
+      "layer": 31,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9425843400822194,
+      "orthogonality_error_FP64": 9.890434498254076e-14,
+      "orthogonality_error_BF16": 0.019881129264831543
+    },
+    {
+      "layer": 31,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9186183515152204,
+      "orthogonality_error_FP64": 1.0133454177529883e-13,
+      "orthogonality_error_BF16": 0.01954021118581295
+    },
+    {
+      "layer": 35,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9533588095675632,
+      "orthogonality_error_FP64": 8.950689057816962e-14,
+      "orthogonality_error_BF16": 0.019826926290988922
+    },
+    {
+      "layer": 35,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.8901405603095925,
+      "orthogonality_error_FP64": 9.971134476079608e-14,
+      "orthogonality_error_BF16": 0.019999045878648758
+    },
+    {
+      "layer": 39,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9552922058376021,
+      "orthogonality_error_FP64": 1.020334739727506e-13,
+      "orthogonality_error_BF16": 0.01979079656302929
+    },
+    {
+      "layer": 39,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.8812527274573233,
+      "orthogonality_error_FP64": 9.475116968874379e-14,
+      "orthogonality_error_BF16": 0.01977447234094143
+    },
+    {
+      "layer": 43,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9422877327276276,
+      "orthogonality_error_FP64": 9.627137884441613e-14,
+      "orthogonality_error_BF16": 0.020825529471039772
+    },
+    {
+      "layer": 43,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9212730762431026,
+      "orthogonality_error_FP64": 9.774661062396213e-14,
+      "orthogonality_error_BF16": 0.020593296736478806
+    },
+    {
+      "layer": 47,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9550557290253097,
+      "orthogonality_error_FP64": 1.0107741739465704e-13,
+      "orthogonality_error_BF16": 0.021028941497206688
+    },
+    {
+      "layer": 47,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.8941668977500103,
+      "orthogonality_error_FP64": 1.0016919102127589e-13,
+      "orthogonality_error_BF16": 0.020250819623470306
+    },
+    {
+      "layer": 51,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9605894331237068,
+      "orthogonality_error_FP64": 9.247552610144664e-14,
+      "orthogonality_error_BF16": 0.02020268142223358
+    },
+    {
+      "layer": 51,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.8902493278428455,
+      "orthogonality_error_FP64": 1.0443578873113143e-13,
+      "orthogonality_error_BF16": 0.02103142999112606
+    },
+    {
+      "layer": 55,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.971831404679457,
+      "orthogonality_error_FP64": 9.27290396374781e-14,
+      "orthogonality_error_BF16": 0.020068520680069923
+    },
+    {
+      "layer": 55,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9045764871706211,
+      "orthogonality_error_FP64": 1.0764078120532262e-13,
+      "orthogonality_error_BF16": 0.01981404423713684
+    },
+    {
+      "layer": 59,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9724177373774417,
+      "orthogonality_error_FP64": 9.386146812788789e-14,
+      "orthogonality_error_BF16": 0.020132221281528473
+    },
+    {
+      "layer": 59,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9570627874323516,
+      "orthogonality_error_FP64": 9.86647043087984e-14,
+      "orthogonality_error_BF16": 0.01986905187368393
+    },
+    {
+      "layer": 63,
+      "kind": "K",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.9536808458470681,
+      "orthogonality_error_FP64": 9.8092351963362e-14,
+      "orthogonality_error_BF16": 0.02068493887782097
+    },
+    {
+      "layer": 63,
+      "kind": "V",
+      "calibration_rows": 2041,
+      "rank": 256,
+      "energy_capture": 0.98212379493803,
+      "orthogonality_error_FP64": 1.058453365782805e-13,
+      "orthogonality_error_BF16": 0.022605398669838905
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.1571221500635147
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.16071195900440216
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.15075290203094482
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.14484895765781403
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.13496188819408417
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.14423850178718567
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.13150720298290253
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.12936413288116455
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.14963538944721222
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.1369745284318924
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.36348867416381836
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.3831671476364136
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.49021729826927185
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.3744363486766815
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.37467730045318604
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.37794703245162964
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.9098445773124695
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.6056686639785767
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.926024854183197
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.5524078011512756
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.6514635682106018
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.6524279117584229
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.7944343686103821
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.6574227809906006
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.7153595089912415
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.7077262997627258
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.8425652980804443
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.6274442672729492
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 1.0070788860321045
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.7100327014923096
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.7005712389945984
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.7182922959327698
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.895200252532959
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.8607252836227417
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.8695123791694641
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.9035974144935608
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.6959838271141052
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.8156173229217529
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.8279082179069519
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-MatchedSite-KV-4to1",
+    "prompt_relative_l2": 0.8801202178001404
+  }
+]

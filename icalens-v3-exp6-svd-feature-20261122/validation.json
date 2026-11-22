@@ -1,0 +1,86 @@
+{
+  "documents": 8,
+  "questions": 10,
+  "branches": 60,
+  "source_cases_byte_identical": true,
+  "Full_checks": [
+    {
+      "id": "dense_svg0",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_svg1",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_qa0",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_qa1",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_qa2",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_qa3",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_memory0_exact",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_memory0_semantic",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_memory1_exact",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    },
+    {
+      "id": "dense_memory1_semantic",
+      "full_logprob_max_abs_gap": 0.0,
+      "full_output_identical": true
+    }
+  ],
+  "max_Full_logprob_gap": 0.0,
+  "identity_factor_backend_check": {
+    "full_rank_all_positions_exact": true,
+    "first_token_logprob_max_abs_gap": 0.0
+  },
+  "all_tokens_retained": true,
+  "all_GDN_document_states_bitwise_Full": true,
+  "strict_branch_actual_BF16_factor_storage_leq_quarter": true,
+  "no_dense_document_KV_persistent_after_compression": true,
+  "question_blind_pair_checks": [
+    {
+      "document": 0,
+      "same_document_and_factors_across_questions": true
+    },
+    {
+      "document": 1,
+      "same_document_and_factors_across_questions": true
+    }
+  ],
+  "all_kl_finite": true,
+  "distribution_files": 60,
+  "all_axis_files": 40,
+  "truncated_outputs": [],
+  "per_matrix_strict_byte_checks": 960,
+  "max_per_matrix_strict_factor_ratio": 0.24945390513552068,
+  "all_six_branch_greedy_outputs_eos": true,
+  "online_joint_strict_greedy_equal_Full_count": 10,
+  "online_joint_latent_greedy_equal_Full_count": 10
+}

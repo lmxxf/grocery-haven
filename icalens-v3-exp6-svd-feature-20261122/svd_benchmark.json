@@ -1,0 +1,22 @@
+[
+  {
+    "width": 256,
+    "method": "svd",
+    "seconds": 0.31666088104248047
+  },
+  {
+    "width": 256,
+    "method": "gram_eigh",
+    "seconds": 0.08871316909790039
+  },
+  {
+    "width": 1024,
+    "method": "svd",
+    "seconds": 0.49001145362854004
+  },
+  {
+    "width": 1024,
+    "method": "gram_eigh",
+    "seconds": 0.05286097526550293
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "materials": 8,
+  "questions": 10,
+  "branches": 20,
+  "new_evaluations": 10,
+  "reused_full_baselines": 10,
+  "checks": [
+    {
+      "id": "dense_svg0",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_svg1",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa0",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa1",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa2",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa3",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory0_exact",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory0_semantic",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory1_exact",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory1_semantic",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    }
+  ],
+  "max_full_target_logprob_gap_to_exp3b": 0.0,
+  "all_full_outputs_match_exp3b": true,
+  "actual_inverse_roundtrips_pass": true,
+  "all_path_B_document_gdn_states_identical": true,
+  "all_kl_finite": true,
+  "truncated_outputs": [],
+  "source_cases_byte_identical": true
+}

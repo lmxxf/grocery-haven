@@ -1,0 +1,23 @@
+{
+  "primary_measurements": 90,
+  "new_matched_site_measurements": 10,
+  "reused_full_baseline_records": 10,
+  "unique_case_branch_measurements": 100,
+  "source_cases_identical": true,
+  "primary_full_target_logprob_max_gap": 0.0,
+  "matched_fresh_first_token_baseline_max_gap": 0.0,
+  "all_inverse_roundtrips_pass": true,
+  "all_B_document_GDN_states_bitwise_Full": true,
+  "question_blind_pair_selection_checks_pass": true,
+  "primary_distribution_files": 90,
+  "matched_distribution_files": 20,
+  "full_axis_files_primary": 40,
+  "full_axis_files_matched": 40,
+  "truncated_primary": [
+    {
+      "id": "dense_memory1_semantic",
+      "branch": "FA-ICA-TopK256-KV-4to1"
+    }
+  ],
+  "truncated_matched": []
+}

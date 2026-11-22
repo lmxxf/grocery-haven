@@ -1,0 +1,53 @@
+{
+  "requests": 20,
+  "branches": 120,
+  "question_blind_checks": [
+    {
+      "setting": "Blind-SelKV",
+      "document": 0,
+      "same_prefill": true,
+      "same_cache_selection": true
+    },
+    {
+      "setting": "Blind-SelKV",
+      "document": 1,
+      "same_prefill": true,
+      "same_cache_selection": true
+    },
+    {
+      "setting": "Forced-4to1",
+      "document": 0,
+      "same_prefill": true,
+      "same_cache_selection": true
+    },
+    {
+      "setting": "Forced-4to1",
+      "document": 1,
+      "same_prefill": true,
+      "same_cache_selection": true
+    }
+  ],
+  "forced_clue_floor_quarter": true,
+  "clipped_R_max_8": true,
+  "semantic_axis_candidates": 76,
+  "truncated_outputs": [
+    {
+      "id": "Forced-4to1__dense_memory0_semantic",
+      "branch": "SelKV-a0.5"
+    },
+    {
+      "id": "Forced-4to1__dense_memory0_semantic",
+      "branch": "SelKV-a1.0"
+    },
+    {
+      "id": "Forced-4to1__dense_memory1_semantic",
+      "branch": "SelKV-a1.0"
+    }
+  ],
+  "all_full_baselines_identical_between_settings": true,
+  "all_kl_finite": true,
+  "raw_distribution_files": 120,
+  "full_axis_files": 80,
+  "full_target_logprob_max_abs_gap_between_settings": 0.0,
+  "all_compressed_branches_same_selected_indices": true
+}

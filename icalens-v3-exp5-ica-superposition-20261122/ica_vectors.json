@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.197881281375885
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.19420427083969116
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.14849404990673065
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.13512872159481049
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.1262063831090927
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.1250777542591095
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.19646859169006348
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.14715437591075897
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.2007550150156021
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.18911676108837128
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.15024040639400482
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.13059714436531067
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.12688395380973816
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.12150149047374725
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.18568895757198334
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.15067917108535767
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.22219130396842957
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.20938342809677124
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.1564076989889145
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.14417900145053864
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.14976370334625244
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.13622957468032837
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.2094329595565796
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.15587370097637177
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.22309701144695282
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.2019798904657364
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.1469094306230545
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.1383480280637741
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.13730445504188538
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.12650038301944733
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.1930423229932785
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.1480191946029663
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.22454853355884552
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.21398885548114777
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.1400010734796524
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.12819278240203857
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.1294773370027542
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.11782783269882202
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.1886254847049713
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.14015765488147736
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.21431945264339447
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.1989465206861496
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.1498982310295105
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.12870465219020844
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.1285373717546463
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.11714347451925278
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.1965743452310562
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.1496889293193817
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.170291006565094
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.16638192534446716
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.12793698906898499
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.12403947860002518
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.11647351831197739
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.11117048561573029
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.1683255434036255
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.12725211679935455
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.20636805891990662
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.20236703753471375
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.14375610649585724
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.12460902333259583
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.127767875790596
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.11375134438276291
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.18379847705364227
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.14442647993564606
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.17061655223369598
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.17505225539207458
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.13590869307518005
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.13669756054878235
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.12884023785591125
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.11570210754871368
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.1634964644908905
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.13511283695697784
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.20092666149139404
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.20362123847007751
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.1510906219482422
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.12328717857599258
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.1297837346792221
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.11432404071092606
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.17517217993736267
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.1518898904323578
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.39479386806488037
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.4013872444629669
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.36405786871910095
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.323722779750824
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.33384889364242554
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.2865389585494995
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.3795132339000702
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.3615485727787018
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.40798285603523254
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.40759554505348206
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.41024050116539
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.33841168880462646
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.37875857949256897
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.31005150079727173
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.3914996385574341
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.41162967681884766
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.5458366274833679
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.5257854461669922
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.4977746903896332
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.43226078152656555
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.5003181099891663
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.45041394233703613
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.5492714047431946
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.49549993872642517
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.5204205513000488
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.5416253805160522
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.4471423327922821
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.36650946736335754
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.3573000133037567
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.3332412838935852
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.5394389033317566
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.4460809528827667
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.525919497013092
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.49661949276924133
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.40639472007751465
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.36990129947662354
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.328165739774704
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.29425883293151855
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.5003109574317932
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.40760788321495056
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.5192775726318359
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.49212202429771423
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.4226481020450592
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.3600516617298126
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.3558896481990814
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.32961854338645935
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.5210630893707275
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.42257845401763916
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.6267399191856384
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.6133788228034973
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.578799843788147
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.7404715418815613
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.7536720037460327
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.7085089683532715
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.6882672309875488
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.5775732398033142
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.471498042345047
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.45963749289512634
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.41246941685676575
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.4743320643901825
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.4863583445549011
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.4419420063495636
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.459868460893631
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.41131359338760376
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.6487424373626709
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.6326655745506287
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6441516876220703
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.8789315819740295
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.7798678874969482
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.7340297102928162
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.6712023615837097
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6473298072814941
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.4772513508796692
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.4622780382633209
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.4167473614215851
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.5251009464263916
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.4294571578502655
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.3926343619823456
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.4667801856994629
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.41314026713371277
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.5249315500259399
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.5685802102088928
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6184059381484985
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.5622877478599548
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.570571780204773
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.5408472418785095
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.5787486433982849
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6222267150878906
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.600508987903595
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.5968555212020874
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6221606731414795
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.5868256092071533
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.5682917237281799
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.5619765520095825
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.6002691984176636
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.621109127998352
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.89927077293396
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.8892681002616882
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6926208138465881
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.6761147379875183
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.7648566365242004
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6474139094352722
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.9047741889953613
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6866365671157837
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.9216467142105103
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.9069637060165405
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6378597617149353
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.6448876857757568
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.637658417224884
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6279319524765015
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.9320533275604248
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6379021406173706
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.8854064345359802
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.884337306022644
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6498440504074097
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.7001504302024841
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.671299397945404
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6627852916717529
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.8286927342414856
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6524122953414917
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.8566685318946838
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.871708869934082
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6627236604690552
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.721619188785553
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.6999168992042542
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6948396563529968
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.8526843190193176
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6631850004196167
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.917796790599823
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.9722124338150024
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6348428726196289
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.8093224763870239
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.8401486873626709
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.806574285030365
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.8820452094078064
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6354957818984985
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.6810814142227173
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.6766508221626282
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.5967484712600708
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.5712875127792358
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.5958617329597473
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.5517253279685974
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.6496001482009888
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.5933756232261658
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.9119202494621277
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.9237984418869019
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.7335233092308044
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.91798996925354
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.860447347164154
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.8660927414894104
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.9608411192893982
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.7335272431373596
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.6997399926185608
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.7072612643241882
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6670029163360596
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.7020030617713928
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.6582337617874146
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6517893671989441
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.6726502180099487
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6643022894859314
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.5282658934593201
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.5675317645072937
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6691523790359497
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.648613691329956
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.6634917259216309
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6379225850105286
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.6111422777175903
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6731898784637451
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.5906640291213989
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.5935781002044678
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6872015595436096
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.6781857013702393
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.6426501274108887
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6373213529586792
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.6277294158935547
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6875662803649902
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 1.056298851966858
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 1.0147629976272583
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.8989733457565308
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.8409804701805115
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.9666686654090881
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.7954332828521729
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 1.0627191066741943
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.8900763988494873
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.9939354062080383
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 1.0413450002670288
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.8637966513633728
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.7834163308143616
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.838182806968689
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.7799144983291626
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 1.0081162452697754
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.8677297234535217
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.9851043224334717
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.964155375957489
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.7998265027999878
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.8382922410964966
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.8132826089859009
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.7951350212097168
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.9382672309875488
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.7978894114494324
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 1.0012654066085815
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 1.0824062824249268
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.8672946095466614
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.9315367937088013
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.9224070906639099
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.8987312912940979
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 1.0514439344406128
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.8679599761962891
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.9148687720298767
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.9882237315177917
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.5870401859283447
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.6978393197059631
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.7098029255867004
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.6826084852218628
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.8765358924865723
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.5884465575218201
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.8832687735557556
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.8474709391593933
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.8029503226280212
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.8175970315933228
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.8013469576835632
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.7801839113235474
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.8704589009284973
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.803737461566925
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.9047306776046753
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.9188383221626282
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.6616368293762207
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.7590813040733337
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.7164259552955627
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.7609353065490723
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.9147782921791077
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.6614750623703003
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "L10-ICA-MaxAbs-4to1",
+    "prompt_relative_l2": 0.8199292421340942
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "L10-ICA-TopK256-4to1",
+    "prompt_relative_l2": 0.8053469657897949
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "FA-NaiveMean-KV-4to1",
+    "prompt_relative_l2": 0.8347588777542114
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-MaxAbs-KV-4to1",
+    "prompt_relative_l2": 0.8463504910469055
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-TopK256-KV-4to1",
+    "prompt_relative_l2": 0.7794131636619568
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "FA-ICA-Power-KV-4to1",
+    "prompt_relative_l2": 0.8131387233734131
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "L10-Mean-RadiusMatched-4to1",
+    "prompt_relative_l2": 0.7782390117645264
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "FA-Mean-RadiusMatched-KV-4to1",
+    "prompt_relative_l2": 0.8342971801757812
+  }
+]

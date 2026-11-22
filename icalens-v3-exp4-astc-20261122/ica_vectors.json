@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.08770424127578735
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.24751843512058258
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.19239957630634308
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.18816153705120087
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.08207549154758453
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.24587887525558472
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.18706905841827393
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.18497468531131744
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.09218154847621918
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.23243866860866547
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.2087852656841278
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.20091916620731354
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.09549535065889359
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.23352056741714478
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.19386057555675507
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.19122295081615448
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.09138622134923935
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.23566211760044098
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.18886679410934448
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.1980375498533249
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.09523457288742065
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.23688539862632751
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.19580143690109253
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.19474199414253235
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.06906218826770782
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.15164212882518768
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.16897282004356384
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.1647152453660965
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.07184793055057526
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.16228435933589935
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.1822003722190857
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.18938826024532318
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.06629610806703568
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.15663859248161316
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.15976469218730927
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.17650099098682404
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.07006048411130905
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.1582009196281433
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.1748548150062561
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.19559739530086517
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.28569257259368896
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.553703248500824
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.37939968705177307
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.41802293062210083
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.2716108560562134
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.569803774356842
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.3925275504589081
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.4123677909374237
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.2466246485710144
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.7002324461936951
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.5518210530281067
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5584938526153564
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.3346022665500641
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.7132368683815002
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.53939288854599
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5618981122970581
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.4449395537376404
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.6563563942909241
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.49800169467926025
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5794326066970825
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.4434551000595093
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.7137648463249207
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.5263317823410034
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5427817702293396
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.39070814847946167
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.6356799006462097
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.6847140192985535
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.7831125259399414
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.2959800064563751
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.6139722466468811
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.46191686391830444
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5637168884277344
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.6285540461540222
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.673663318157196
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.6714109182357788
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.8260617256164551
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.3022365868091583
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.6028359532356262
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.46998268365859985
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5812084078788757
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.5051727294921875
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.9050797820091248
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.5743585228919983
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5707600712776184
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.5091323852539062
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.9220442771911621
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.6065316796302795
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5691831111907959
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.5832527279853821
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 1.0207912921905518
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.903308629989624
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.8702646493911743
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.6096780896186829
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 1.0579661130905151
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.9312847256660461
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.8584070205688477
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.7169942855834961
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.975469708442688
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.8301054239273071
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.8191485404968262
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.7080146074295044
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 1.047890305519104
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.8587386012077332
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.821970522403717
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.4288448989391327
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.8845286965370178
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.8792593479156494
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.9867274761199951
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.4230802059173584
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.7785951495170593
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.65031898021698
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.8089189529418945
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.6622880697250366
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.8887906074523926
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.9581685066223145
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.9959069490432739
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.41685569286346436
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.8134756684303284
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.6764304637908936
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.9007258415222168
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.5599287152290344
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.840535581111908
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.6107153296470642
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5619150996208191
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.5404015183448792
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.8545272350311279
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.628354549407959
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.5550898909568787
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.7748530507087708
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 1.1048887968063354
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 1.0600734949111938
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.9641762971878052
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.7132596969604492
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 1.1070173978805542
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 1.0122895240783691
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 1.0399553775787354
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.9288550615310669
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 1.0284559726715088
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.9431744813919067
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.9892463088035583
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.886364758014679
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 1.1456623077392578
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 1.0540629625320435
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 1.0809892416000366
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.3981207311153412
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.9471820592880249
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.8737192749977112
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.99843430519104
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.36696428060531616
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.9807530641555786
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.8592782616615295
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.9693177342414856
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.5562248826026917
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.9108426570892334
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.913349986076355
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 0.997153103351593
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "ASTC-Native",
+    "prompt_relative_l2": 0.4607592523097992
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "ASTC-GDN-25%",
+    "prompt_relative_l2": 0.9860233068466187
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "L10-Forced-4to1-Merge",
+    "prompt_relative_l2": 0.7756159901618958
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "L10-Eviction-25%",
+    "prompt_relative_l2": 1.0398387908935547
+  }
+]

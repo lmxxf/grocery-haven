@@ -1,0 +1,83 @@
+{
+  "FA-ICA-MaxAbs-KV-4to1": {
+    "raw_unit_norm_mean": 1.3838161299937877,
+    "mean_output_radius_ratio": 0.9999975219967491,
+    "topk_union_mean": 848.117998123169,
+    "post_norm_signed_peak_ratio": 0.7651062720124917,
+    "post_norm_abs_peak_ratio": 0.7652156297128658,
+    "post_norm_peak_sign_agreement": 0.9998037960380316,
+    "max_actual_roundtrip_relative_error": 3.569715215958126e-13
+  },
+  "FA-ICA-MaxAbs-MatchedSite-KV-4to1": {
+    "raw_unit_norm_mean": 1.3735558398985683,
+    "mean_output_radius_ratio": 0.9999941427767496,
+    "topk_union_mean": 850.1359584808349,
+    "post_norm_signed_peak_ratio": 0.7597001060878605,
+    "post_norm_abs_peak_ratio": 0.759829810910783,
+    "post_norm_peak_sign_agreement": 0.9996870264410973,
+    "max_actual_roundtrip_relative_error": 3.6477267340167804e-13
+  },
+  "FA-ICA-Power-KV-4to1": {
+    "raw_unit_norm_mean": 1.2196773516401973,
+    "mean_output_radius_ratio": 0.9999948175134314,
+    "topk_union_mean": 848.117998123169,
+    "post_norm_signed_peak_ratio": 0.6961531523547057,
+    "post_norm_abs_peak_ratio": 0.6971641630330027,
+    "post_norm_peak_sign_agreement": 0.9953313201665879,
+    "max_actual_roundtrip_relative_error": 3.569715215958126e-13
+  },
+  "FA-ICA-TopK256-KV-4to1": {
+    "raw_unit_norm_mean": 1.248133347535381,
+    "mean_output_radius_ratio": 0.9999916394486696,
+    "topk_union_mean": 848.117998123169,
+    "post_norm_signed_peak_ratio": 0.8431403280134363,
+    "post_norm_abs_peak_ratio": 0.8431708227087883,
+    "post_norm_peak_sign_agreement": 0.9999392032623291,
+    "max_actual_roundtrip_relative_error": 3.569715215958126e-13
+  },
+  "FA-Mean-RadiusMatched-KV-4to1": {
+    "raw_unit_norm_mean": 0.8929911387166264,
+    "mean_output_radius_ratio": 1.0000012524711694,
+    "topk_union_mean": 848.117998123169,
+    "post_norm_signed_peak_ratio": 0.4852096481533888,
+    "post_norm_abs_peak_ratio": 0.4905045025091751,
+    "post_norm_peak_sign_agreement": 0.9757860761135817,
+    "max_actual_roundtrip_relative_error": 3.569715215958126e-13
+  },
+  "FA-NaiveMean-KV-4to1": {
+    "raw_unit_norm_mean": 0.8929911387166264,
+    "mean_output_radius_ratio": 0.8929831331287641,
+    "topk_union_mean": 848.117998123169,
+    "post_norm_signed_peak_ratio": 0.4851885740022654,
+    "post_norm_abs_peak_ratio": 0.49048351550638863,
+    "post_norm_peak_sign_agreement": 0.9757917083799839,
+    "max_actual_roundtrip_relative_error": 3.569715215958126e-13
+  },
+  "L10-ICA-MaxAbs-4to1": {
+    "raw_unit_norm_mean": 1.1111725070876963,
+    "mean_output_radius_ratio": 0.9999674205177792,
+    "topk_union_mean": 851.2427673339844,
+    "post_norm_signed_peak_ratio": 0.8866526211823749,
+    "post_norm_abs_peak_ratio": 0.8866722899911148,
+    "post_norm_peak_sign_agreement": 0.9999133765697479,
+    "max_actual_roundtrip_relative_error": 1.2206170777273756e-13
+  },
+  "L10-ICA-TopK256-4to1": {
+    "raw_unit_norm_mean": 1.076077920625569,
+    "mean_output_radius_ratio": 0.9999614499244884,
+    "topk_union_mean": 851.2427673339844,
+    "post_norm_signed_peak_ratio": 0.9284882026511116,
+    "post_norm_abs_peak_ratio": 0.9284882026511116,
+    "post_norm_peak_sign_agreement": 0.9999999821186065,
+    "max_actual_roundtrip_relative_error": 1.2206170777273756e-13
+  },
+  "L10-Mean-RadiusMatched-4to1": {
+    "raw_unit_norm_mean": 0.9813972731139449,
+    "mean_output_radius_ratio": 1.0000305606482187,
+    "topk_union_mean": 851.2427673339844,
+    "post_norm_signed_peak_ratio": 0.4186605781657503,
+    "post_norm_abs_peak_ratio": 0.42497061442769046,
+    "post_norm_peak_sign_agreement": 0.9679354310035706,
+    "max_actual_roundtrip_relative_error": 1.2206170777273756e-13
+  }
+}

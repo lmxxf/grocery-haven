@@ -1,0 +1,25 @@
+{
+  "documents": 8,
+  "questions": 10,
+  "new_measurements": 60,
+  "reused_Full_reference_records": 10,
+  "source_cases_byte_identical": true,
+  "fresh_Full_first_token_logprob_max_gap": 0.0,
+  "all_tokens_preserved": true,
+  "GDN_states_preserved": true,
+  "all_kl_finite": true,
+  "per_matrix_storage_checks": 1920,
+  "strict_per_matrix_checks": 960,
+  "strict_max_byte_ratio": 0.1247425195143105,
+  "question_blind_checks": [
+    {
+      "document": 0,
+      "same_input_and_compressed_payload_across_questions": true
+    },
+    {
+      "document": 1,
+      "same_input_and_compressed_payload_across_questions": true
+    }
+  ],
+  "truncated_outputs": []
+}

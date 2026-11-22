@@ -1,0 +1,13 @@
+{
+  "method": "leading eigenvectors of mean trace-normalized L10 endpoint S S^T",
+  "documents": 4,
+  "tokens_per_document": 768,
+  "evaluation_used": false,
+  "gradient_updates": 0,
+  "heads": 48,
+  "key_dim": 128,
+  "slots": 16,
+  "input_digest": "7bb0bbaa2c991e4e05243428afa48e66063f74f281b09c7fc666dad5ea6e4819",
+  "upstream": "cbb6eef1e3f9feb86136ebbef4e869b3bc50be46",
+  "transfer": "Independent v3 train articles replace unavailable model-specific AppWorld Train/Dev calibration; model weights frozen"
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "max_git_file_bytes": 500000,
+  "heavy_root": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp7_svd_quant",
+  "files": {
+    "ica_readouts.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp7_svd_quant/archive_exports/ica_readouts.json",
+      "bytes": 3331331,
+      "sha256": "cb52067c30f1f00216b240fcab0dc75e2d1cccbd19801ac367668d4fbb6447cc"
+    },
+    "results.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp7_svd_quant/archive_exports/results.json",
+      "bytes": 1972587,
+      "sha256": "dfc5838e16a7fce3ff2929e4612588c04c57e638e5c81e0f040acca91a16b786"
+    },
+    "storage_checks.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp7_svd_quant/archive_exports/storage_checks.json",
+      "bytes": 1437076,
+      "sha256": "352fb8256357aac744bc4ba0b9026b90598c176e32791087961c57d2ee5f2dbb"
+    },
+    "ica_semantic.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp7_svd_quant/archive_exports/ica_semantic.json",
+      "bytes": 389750,
+      "sha256": "73621dcef55e3989c58aff6e0f21601460fecbaa0cb2fbaa57cf02f36b91e81b"
+    }
+  }
+}

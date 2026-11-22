@@ -1,0 +1,86 @@
+{
+  "materials": 8,
+  "questions": 10,
+  "branches": 50,
+  "checks": [
+    {
+      "id": "dense_svg0",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_svg1",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa0",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa1",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa2",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_qa3",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory0_exact",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory0_semantic",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory1_exact",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    },
+    {
+      "id": "dense_memory1_semantic",
+      "same_prefill_as_selkv": true,
+      "full_output_identical_to_selkv": true,
+      "full_max_target_logprob_gap": 0.0
+    }
+  ],
+  "max_full_target_logprob_gap_to_exp3b": 0.0,
+  "all_full_outputs_match_exp3b": true,
+  "native_protection_and_error_bounds_pass": true,
+  "all_kl_finite": true,
+  "truncated_outputs": [],
+  "source_cases_byte_identical": true,
+  "question_blind_pair_checks": [
+    {
+      "document": 0,
+      "prefill_and_selection_identical_across_questions": true
+    },
+    {
+      "document": 1,
+      "prefill_and_selection_identical_across_questions": true
+    }
+  ],
+  "max_local_scan_final_state_relative_error": 0.0017938443925231695,
+  "distribution_files": 50,
+  "full_axis_files": 40
+}

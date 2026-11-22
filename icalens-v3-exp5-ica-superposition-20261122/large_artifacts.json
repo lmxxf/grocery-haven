@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "max_git_file_bytes": 500000,
+  "heavy_root": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp5_ica_superposition",
+  "files": {
+    "ica_readouts.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp5_ica_superposition/archive_exports/ica_readouts.json",
+      "bytes": 4060540,
+      "sha256": "a34ffb0d5974632e175b43b3a0d5596ad3c8d6c17519c227c45dc8e6661a564a"
+    },
+    "ica_readouts_matched_site.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp5_ica_superposition/archive_exports/ica_readouts_matched_site.json",
+      "bytes": 1643481,
+      "sha256": "ebb5c635a03395985fe8988d1a47a42a5481aade4c0373a755a2b0df044209d7"
+    },
+    "ica_semantic.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp5_ica_superposition/archive_exports/ica_semantic.json",
+      "bytes": 477050,
+      "sha256": "fd563bcd438ab45cf4de88524e80aa3eff033170b54e52a66b956f79ed086e37"
+    },
+    "ica_semantic_matched_site.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp5_ica_superposition/archive_exports/ica_semantic_matched_site.json",
+      "bytes": 201396,
+      "sha256": "e5f9b3e8ae33291a6b2f6917e70696ecd7848f0118b993f6317bf5a4c484143c"
+    },
+    "results.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp5_ica_superposition/archive_exports/results.json",
+      "bytes": 323102,
+      "sha256": "6fab0cd8c2cb44aa6e780af09c682cd8a8df0cf99c1d1a66eeb734a5228db6a7"
+    },
+    "results_matched_site.json": {
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/exp5_ica_superposition/archive_exports/results_matched_site.json",
+      "bytes": 74523,
+      "sha256": "354d1857699a1a3598d6673fe5f00a2e113cde0909f4e07b312ff19566790aad"
+    }
+  }
+}

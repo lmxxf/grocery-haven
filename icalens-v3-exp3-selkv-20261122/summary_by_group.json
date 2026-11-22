@@ -1,0 +1,190 @@
+{
+  "exact": {
+    "Full-KV": {
+      "mean_kl": 0.0,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 1.0,
+      "exact_match": 1.0,
+      "first_probability_ratio_to_full": 1.0,
+      "geometric_mean_probability_ratio_to_full": 1.0
+    },
+    "Pure-Eviction": {
+      "mean_kl": 4.933870712875432e-05,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 1.0,
+      "exact_match": 1.0,
+      "first_probability_ratio_to_full": 1.0006501821359113,
+      "geometric_mean_probability_ratio_to_full": 0.9999705234258677
+    },
+    "Naive-Merge": {
+      "mean_kl": 4.908039278461729e-05,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 1.0,
+      "exact_match": 1.0,
+      "first_probability_ratio_to_full": 1.000871226412144,
+      "geometric_mean_probability_ratio_to_full": 0.999980387110291
+    },
+    "SelKV-a0.5": {
+      "mean_kl": 4.269544655244317e-05,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 1.0,
+      "exact_match": 1.0,
+      "first_probability_ratio_to_full": 1.0007194295014905,
+      "geometric_mean_probability_ratio_to_full": 0.9999807682849786
+    },
+    "SelKV-a1.0": {
+      "mean_kl": 4.5665868270816645e-05,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 1.0,
+      "exact_match": 1.0,
+      "first_probability_ratio_to_full": 1.0007012547215153,
+      "geometric_mean_probability_ratio_to_full": 0.9999769993491591
+    }
+  },
+  "qa": {
+    "Full-KV": {
+      "mean_kl": 0.0,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.4948370257193786,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 1.0,
+      "geometric_mean_probability_ratio_to_full": 1.0
+    },
+    "Pure-Eviction": {
+      "mean_kl": 0.0003727256607817253,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.4948370257193786,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 1.0623969138761014,
+      "geometric_mean_probability_ratio_to_full": 1.0035682817317941
+    },
+    "Naive-Merge": {
+      "mean_kl": 0.00034487611264921725,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.44704290807231983,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.9912732332907168,
+      "geometric_mean_probability_ratio_to_full": 0.9937408370043304
+    },
+    "SelKV-a0.5": {
+      "mean_kl": 0.00034281538682989776,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.44704290807231983,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.9706957926175729,
+      "geometric_mean_probability_ratio_to_full": 0.9932640901304255
+    },
+    "SelKV-a1.0": {
+      "mean_kl": 0.00029181261834310135,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.4948370257193786,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.965734961593028,
+      "geometric_mean_probability_ratio_to_full": 0.9986785149805056
+    }
+  },
+  "semantic": {
+    "Full-KV": {
+      "mean_kl": 0.0,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.7856085144666958,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 1.0,
+      "geometric_mean_probability_ratio_to_full": 1.0
+    },
+    "Pure-Eviction": {
+      "mean_kl": 0.0003297079565527383,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.7799266962848777,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.9632132781842395,
+      "geometric_mean_probability_ratio_to_full": 1.0000245200825744
+    },
+    "Naive-Merge": {
+      "mean_kl": 0.00040806972538121045,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.7799266962848777,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.9540984475991424,
+      "geometric_mean_probability_ratio_to_full": 0.9996877923538676
+    },
+    "SelKV-a0.5": {
+      "mean_kl": 0.0004392871560412459,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.7799266962848777,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.9678310554871882,
+      "geometric_mean_probability_ratio_to_full": 0.9988671211255706
+    },
+    "SelKV-a1.0": {
+      "mean_kl": 0.0004187493832432665,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.7799266962848777,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.9550693233790041,
+      "geometric_mean_probability_ratio_to_full": 0.9984481797000598
+    }
+  },
+  "svg": {
+    "Full-KV": {
+      "mean_kl": 0.0,
+      "keyword_hit_rate": 1.0,
+      "all_keywords": 1.0,
+      "edit_similarity": 0.6295096000978354,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 1.0,
+      "geometric_mean_probability_ratio_to_full": 1.0
+    },
+    "Pure-Eviction": {
+      "mean_kl": 0.028904327176860534,
+      "keyword_hit_rate": 0.8999999999999999,
+      "all_keywords": 0.5,
+      "edit_similarity": 0.5867168073050426,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 0.9879909639546426,
+      "geometric_mean_probability_ratio_to_full": 0.9690244471956524
+    },
+    "Naive-Merge": {
+      "mean_kl": 0.02943858895014273,
+      "keyword_hit_rate": 0.8999999999999999,
+      "all_keywords": 0.5,
+      "edit_similarity": 0.5867168073050426,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 1.0056104974239877,
+      "geometric_mean_probability_ratio_to_full": 0.9663734994465627
+    },
+    "SelKV-a0.5": {
+      "mean_kl": 0.029614512488478795,
+      "keyword_hit_rate": 0.8999999999999999,
+      "all_keywords": 0.5,
+      "edit_similarity": 0.5867168073050426,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 1.007548932354231,
+      "geometric_mean_probability_ratio_to_full": 0.9664141034143656
+    },
+    "SelKV-a1.0": {
+      "mean_kl": 0.029622245638165623,
+      "keyword_hit_rate": 0.8999999999999999,
+      "all_keywords": 0.5,
+      "edit_similarity": 0.5867168073050426,
+      "exact_match": 0.0,
+      "first_probability_ratio_to_full": 1.0090751907878859,
+      "geometric_mean_probability_ratio_to_full": 0.9706004311318888
+    }
+  }
+}

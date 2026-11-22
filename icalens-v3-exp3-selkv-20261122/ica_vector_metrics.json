@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "svg0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg0",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03967777138739436,
+    "all_positions_relative_l2": 0.12453617756462992
+  },
+  {
+    "id": "svg0",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03882468022003149,
+    "all_positions_relative_l2": 0.12677650003748253
+  },
+  {
+    "id": "svg0",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03665396959432712,
+    "all_positions_relative_l2": 0.12359298482076755
+  },
+  {
+    "id": "svg0",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03372400216037556,
+    "all_positions_relative_l2": 0.12227568725023366
+  },
+  {
+    "id": "svg0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg0",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04179626258856872,
+    "all_positions_relative_l2": 0.09177293433174333
+  },
+  {
+    "id": "svg0",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.041002745329183965,
+    "all_positions_relative_l2": 0.0942962889753074
+  },
+  {
+    "id": "svg0",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03997207034836223,
+    "all_positions_relative_l2": 0.09365453798304652
+  },
+  {
+    "id": "svg0",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03880927768151344,
+    "all_positions_relative_l2": 0.0922356254488843
+  },
+  {
+    "id": "svg0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg0",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05502923346866322,
+    "all_positions_relative_l2": 0.09125519350540828
+  },
+  {
+    "id": "svg0",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.05361468920871458,
+    "all_positions_relative_l2": 0.0925123769188966
+  },
+  {
+    "id": "svg0",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.053499457236231625,
+    "all_positions_relative_l2": 0.09251170770169388
+  },
+  {
+    "id": "svg0",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.050532951296687396,
+    "all_positions_relative_l2": 0.09300244280095252
+  },
+  {
+    "id": "svg0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg0",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05433477212437037,
+    "all_positions_relative_l2": 0.11505701456410157
+  },
+  {
+    "id": "svg0",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.05215620004323898,
+    "all_positions_relative_l2": 0.11630340700290366
+  },
+  {
+    "id": "svg0",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.05120084385191601,
+    "all_positions_relative_l2": 0.11574622076562521
+  },
+  {
+    "id": "svg0",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0479577527607704,
+    "all_positions_relative_l2": 0.11517767738698456
+  },
+  {
+    "id": "svg1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg1",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.0295319892374008,
+    "all_positions_relative_l2": 0.4359538134570942
+  },
+  {
+    "id": "svg1",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03493705413066767,
+    "all_positions_relative_l2": 0.4355433604033365
+  },
+  {
+    "id": "svg1",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03281163767561649,
+    "all_positions_relative_l2": 0.4347486967160767
+  },
+  {
+    "id": "svg1",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.027137869658931883,
+    "all_positions_relative_l2": 0.4376630117283998
+  },
+  {
+    "id": "svg1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg1",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03635842052733989,
+    "all_positions_relative_l2": 0.4288047709803335
+  },
+  {
+    "id": "svg1",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04077859826185579,
+    "all_positions_relative_l2": 0.43570141049545885
+  },
+  {
+    "id": "svg1",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03737015671342317,
+    "all_positions_relative_l2": 0.43536770646571377
+  },
+  {
+    "id": "svg1",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.035658939608885123,
+    "all_positions_relative_l2": 0.43027846663739655
+  },
+  {
+    "id": "svg1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg1",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.06362480906315239,
+    "all_positions_relative_l2": 0.4258431125497107
+  },
+  {
+    "id": "svg1",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.06829718633857931,
+    "all_positions_relative_l2": 0.4750576585991152
+  },
+  {
+    "id": "svg1",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.06699159501470024,
+    "all_positions_relative_l2": 0.42965747203479493
+  },
+  {
+    "id": "svg1",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.06519326971525549,
+    "all_positions_relative_l2": 0.47782894915969776
+  },
+  {
+    "id": "svg1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg1",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.048982982834968804,
+    "all_positions_relative_l2": 0.3795461955792516
+  },
+  {
+    "id": "svg1",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.054454284299475755,
+    "all_positions_relative_l2": 0.4102862789266162
+  },
+  {
+    "id": "svg1",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.05155219867243022,
+    "all_positions_relative_l2": 0.37070621037519313
+  },
+  {
+    "id": "svg1",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.05068677554429582,
+    "all_positions_relative_l2": 0.41149358502983185
+  },
+  {
+    "id": "svg2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg2",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.02772037935192543,
+    "all_positions_relative_l2": 0.26427542458182895
+  },
+  {
+    "id": "svg2",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.0268915963101088,
+    "all_positions_relative_l2": 0.26266263249558897
+  },
+  {
+    "id": "svg2",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.02732865526325295,
+    "all_positions_relative_l2": 0.26341612104651846
+  },
+  {
+    "id": "svg2",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.023624516649117105,
+    "all_positions_relative_l2": 0.26967806572672837
+  },
+  {
+    "id": "svg2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg2",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03805747528901977,
+    "all_positions_relative_l2": 0.3835919648782053
+  },
+  {
+    "id": "svg2",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.041459544998743304,
+    "all_positions_relative_l2": 0.38290277733353223
+  },
+  {
+    "id": "svg2",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.035469945044172134,
+    "all_positions_relative_l2": 0.3830482666244081
+  },
+  {
+    "id": "svg2",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.033083496072355736,
+    "all_positions_relative_l2": 0.38628125982227446
+  },
+  {
+    "id": "svg2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg2",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.06844691329419249,
+    "all_positions_relative_l2": 0.3734771925723267
+  },
+  {
+    "id": "svg2",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.06602525195535236,
+    "all_positions_relative_l2": 0.3696006653588659
+  },
+  {
+    "id": "svg2",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.06565491067599032,
+    "all_positions_relative_l2": 0.3704033408049116
+  },
+  {
+    "id": "svg2",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.06587233931586506,
+    "all_positions_relative_l2": 0.37943515359145585
+  },
+  {
+    "id": "svg2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg2",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.0494093583217944,
+    "all_positions_relative_l2": 0.3242845492398888
+  },
+  {
+    "id": "svg2",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.05509299235839185,
+    "all_positions_relative_l2": 0.3228531520556887
+  },
+  {
+    "id": "svg2",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.0515834119531086,
+    "all_positions_relative_l2": 0.32333065733852495
+  },
+  {
+    "id": "svg2",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.05135562912894587,
+    "all_positions_relative_l2": 0.32782298459326936
+  },
+  {
+    "id": "svg3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg3",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.030028789448429075,
+    "all_positions_relative_l2": 0.43544777414592106
+  },
+  {
+    "id": "svg3",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03179247703598956,
+    "all_positions_relative_l2": 0.4343264923431802
+  },
+  {
+    "id": "svg3",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03357978215830689,
+    "all_positions_relative_l2": 0.4344170298704133
+  },
+  {
+    "id": "svg3",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.028343095403699788,
+    "all_positions_relative_l2": 0.4367347276768316
+  },
+  {
+    "id": "svg3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg3",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04435690111400246,
+    "all_positions_relative_l2": 0.4432419896440169
+  },
+  {
+    "id": "svg3",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.043685072884779845,
+    "all_positions_relative_l2": 0.43776978724480425
+  },
+  {
+    "id": "svg3",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04081475505542477,
+    "all_positions_relative_l2": 0.43985570387274886
+  },
+  {
+    "id": "svg3",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03633346117055784,
+    "all_positions_relative_l2": 0.44233400903068326
+  },
+  {
+    "id": "svg3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg3",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.061406158263274564,
+    "all_positions_relative_l2": 0.41863317665352445
+  },
+  {
+    "id": "svg3",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.06134748185690924,
+    "all_positions_relative_l2": 0.41519573447805574
+  },
+  {
+    "id": "svg3",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.05719737980756655,
+    "all_positions_relative_l2": 0.4161114273840998
+  },
+  {
+    "id": "svg3",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.05822414860005541,
+    "all_positions_relative_l2": 0.41707159424225587
+  },
+  {
+    "id": "svg3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "svg3",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04351104158723662,
+    "all_positions_relative_l2": 0.3864579328890342
+  },
+  {
+    "id": "svg3",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.047577829724189794,
+    "all_positions_relative_l2": 0.3842058472610138
+  },
+  {
+    "id": "svg3",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04382441020399239,
+    "all_positions_relative_l2": 0.3854605490555961
+  },
+  {
+    "id": "svg3",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04358917682645808,
+    "all_positions_relative_l2": 0.3858378518302208
+  },
+  {
+    "id": "qa0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa0",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.0385658815039782,
+    "all_positions_relative_l2": 0.06091145957836648
+  },
+  {
+    "id": "qa0",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.041094591344679965,
+    "all_positions_relative_l2": 0.06127488894001704
+  },
+  {
+    "id": "qa0",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.038961786481796865,
+    "all_positions_relative_l2": 0.060355049508851816
+  },
+  {
+    "id": "qa0",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03590542036626724,
+    "all_positions_relative_l2": 0.05915233202482403
+  },
+  {
+    "id": "qa0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa0",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03115077692542392,
+    "all_positions_relative_l2": 0.07486404855553491
+  },
+  {
+    "id": "qa0",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.031725904152756994,
+    "all_positions_relative_l2": 0.07813079221433855
+  },
+  {
+    "id": "qa0",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03170446830660046,
+    "all_positions_relative_l2": 0.07831632315084698
+  },
+  {
+    "id": "qa0",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.029268354344484045,
+    "all_positions_relative_l2": 0.07424592546695272
+  },
+  {
+    "id": "qa0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa0",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.030643969606251792,
+    "all_positions_relative_l2": 0.06721037616660722
+  },
+  {
+    "id": "qa0",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.030759511624632706,
+    "all_positions_relative_l2": 0.06780597642608104
+  },
+  {
+    "id": "qa0",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.0303862925759837,
+    "all_positions_relative_l2": 0.06802239885182339
+  },
+  {
+    "id": "qa0",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0300859401627684,
+    "all_positions_relative_l2": 0.06664593159846562
+  },
+  {
+    "id": "qa0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa0",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03356207419385183,
+    "all_positions_relative_l2": 0.1329762664250809
+  },
+  {
+    "id": "qa0",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.034262266505421225,
+    "all_positions_relative_l2": 0.1327360876891084
+  },
+  {
+    "id": "qa0",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.034303085389014276,
+    "all_positions_relative_l2": 0.13264407129684705
+  },
+  {
+    "id": "qa0",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0349279648617022,
+    "all_positions_relative_l2": 0.13231233704718726
+  },
+  {
+    "id": "qa1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa1",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04356600541606927,
+    "all_positions_relative_l2": 0.05528726235128277
+  },
+  {
+    "id": "qa1",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.0424828317949536,
+    "all_positions_relative_l2": 0.05454555867611928
+  },
+  {
+    "id": "qa1",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.040818000005673524,
+    "all_positions_relative_l2": 0.053351856735656324
+  },
+  {
+    "id": "qa1",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.035609450582361694,
+    "all_positions_relative_l2": 0.05083203931621712
+  },
+  {
+    "id": "qa1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa1",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03459416798147744,
+    "all_positions_relative_l2": 0.04605103320755793
+  },
+  {
+    "id": "qa1",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03216429817101635,
+    "all_positions_relative_l2": 0.047445562159642456
+  },
+  {
+    "id": "qa1",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03129766217699418,
+    "all_positions_relative_l2": 0.045708626697292934
+  },
+  {
+    "id": "qa1",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0295638438955968,
+    "all_positions_relative_l2": 0.0470889596843479
+  },
+  {
+    "id": "qa1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa1",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03187397024208379,
+    "all_positions_relative_l2": 0.050823815134985316
+  },
+  {
+    "id": "qa1",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03268147684190477,
+    "all_positions_relative_l2": 0.05186091046220953
+  },
+  {
+    "id": "qa1",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03293316510557415,
+    "all_positions_relative_l2": 0.05097808266275583
+  },
+  {
+    "id": "qa1",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03538920803949634,
+    "all_positions_relative_l2": 0.051805045944789165
+  },
+  {
+    "id": "qa1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa1",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.029968089304133444,
+    "all_positions_relative_l2": 0.059290698251301406
+  },
+  {
+    "id": "qa1",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.033364584222652025,
+    "all_positions_relative_l2": 0.05941048267630507
+  },
+  {
+    "id": "qa1",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.030002363191836582,
+    "all_positions_relative_l2": 0.05868194186932788
+  },
+  {
+    "id": "qa1",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03063375598282669,
+    "all_positions_relative_l2": 0.05996623839457852
+  },
+  {
+    "id": "qa2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa2",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.038562270846455166,
+    "all_positions_relative_l2": 0.0610380692543661
+  },
+  {
+    "id": "qa2",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03984652319489118,
+    "all_positions_relative_l2": 0.06186171244322232
+  },
+  {
+    "id": "qa2",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.038607328603868875,
+    "all_positions_relative_l2": 0.059955442353926594
+  },
+  {
+    "id": "qa2",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03295099451615967,
+    "all_positions_relative_l2": 0.058963305959350384
+  },
+  {
+    "id": "qa2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa2",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03083954579692977,
+    "all_positions_relative_l2": 0.050939845214146406
+  },
+  {
+    "id": "qa2",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03244095482389607,
+    "all_positions_relative_l2": 0.051969334436211316
+  },
+  {
+    "id": "qa2",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.031645344770243014,
+    "all_positions_relative_l2": 0.05071148366456549
+  },
+  {
+    "id": "qa2",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.029321113684152945,
+    "all_positions_relative_l2": 0.05016977305610928
+  },
+  {
+    "id": "qa2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa2",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03013899395649796,
+    "all_positions_relative_l2": 0.05233652384014571
+  },
+  {
+    "id": "qa2",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03439966407953908,
+    "all_positions_relative_l2": 0.05293432581654718
+  },
+  {
+    "id": "qa2",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.032153630147336805,
+    "all_positions_relative_l2": 0.052275979091645906
+  },
+  {
+    "id": "qa2",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.032581957548809666,
+    "all_positions_relative_l2": 0.05268106586678844
+  },
+  {
+    "id": "qa2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa2",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.030405326313424717,
+    "all_positions_relative_l2": 0.05629264825848506
+  },
+  {
+    "id": "qa2",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.037817560261139825,
+    "all_positions_relative_l2": 0.056942502075396785
+  },
+  {
+    "id": "qa2",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.0335469256896312,
+    "all_positions_relative_l2": 0.05951281773498916
+  },
+  {
+    "id": "qa2",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.036075149109988616,
+    "all_positions_relative_l2": 0.07071236280269558
+  },
+  {
+    "id": "qa3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa3",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04713174927599863,
+    "all_positions_relative_l2": 0.05888894817140668
+  },
+  {
+    "id": "qa3",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04571983177043081,
+    "all_positions_relative_l2": 0.05873207143960389
+  },
+  {
+    "id": "qa3",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.040485755123374614,
+    "all_positions_relative_l2": 0.057135331554253495
+  },
+  {
+    "id": "qa3",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03735272091814266,
+    "all_positions_relative_l2": 0.05523812522837695
+  },
+  {
+    "id": "qa3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa3",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.032877128687680696,
+    "all_positions_relative_l2": 0.05101470233356522
+  },
+  {
+    "id": "qa3",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.0343524337513149,
+    "all_positions_relative_l2": 0.052265721476058694
+  },
+  {
+    "id": "qa3",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03144053563470978,
+    "all_positions_relative_l2": 0.05151000713664866
+  },
+  {
+    "id": "qa3",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03100509133596463,
+    "all_positions_relative_l2": 0.05104407158829303
+  },
+  {
+    "id": "qa3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa3",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.029967958365143398,
+    "all_positions_relative_l2": 0.058133656060632345
+  },
+  {
+    "id": "qa3",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03176035621594733,
+    "all_positions_relative_l2": 0.060706667244421135
+  },
+  {
+    "id": "qa3",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.030300445121768053,
+    "all_positions_relative_l2": 0.05986825438845377
+  },
+  {
+    "id": "qa3",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03071568234045742,
+    "all_positions_relative_l2": 0.05738865475743147
+  },
+  {
+    "id": "qa3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa3",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.029693182343263114,
+    "all_positions_relative_l2": 0.0799971029318622
+  },
+  {
+    "id": "qa3",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.029536093224416214,
+    "all_positions_relative_l2": 0.08133929194539499
+  },
+  {
+    "id": "qa3",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.028294897478440217,
+    "all_positions_relative_l2": 0.08095355946673735
+  },
+  {
+    "id": "qa3",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.028883655375248778,
+    "all_positions_relative_l2": 0.07914793830093281
+  },
+  {
+    "id": "qa4",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa4",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.0393998548325318,
+    "all_positions_relative_l2": 0.05793647379111569
+  },
+  {
+    "id": "qa4",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04060843236926426,
+    "all_positions_relative_l2": 0.05804514272047035
+  },
+  {
+    "id": "qa4",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03860224217936179,
+    "all_positions_relative_l2": 0.057386536672099864
+  },
+  {
+    "id": "qa4",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03347011790970934,
+    "all_positions_relative_l2": 0.056142763160304324
+  },
+  {
+    "id": "qa4",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa4",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.031014246157414438,
+    "all_positions_relative_l2": 0.06154078163054081
+  },
+  {
+    "id": "qa4",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.032948245533117405,
+    "all_positions_relative_l2": 0.06216521210384219
+  },
+  {
+    "id": "qa4",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.031826571207593475,
+    "all_positions_relative_l2": 0.06196201379509905
+  },
+  {
+    "id": "qa4",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.030760151014049417,
+    "all_positions_relative_l2": 0.0602524951383154
+  },
+  {
+    "id": "qa4",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa4",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03254631900013712,
+    "all_positions_relative_l2": 0.060108460542893476
+  },
+  {
+    "id": "qa4",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03357923054422604,
+    "all_positions_relative_l2": 0.06109514915009663
+  },
+  {
+    "id": "qa4",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.0319272123979095,
+    "all_positions_relative_l2": 0.06053272850874694
+  },
+  {
+    "id": "qa4",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.031890401083446096,
+    "all_positions_relative_l2": 0.06006463817488392
+  },
+  {
+    "id": "qa4",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa4",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.033878712155142446,
+    "all_positions_relative_l2": 0.058924294200217144
+  },
+  {
+    "id": "qa4",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03394809813116043,
+    "all_positions_relative_l2": 0.0595290870133614
+  },
+  {
+    "id": "qa4",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03237494515975327,
+    "all_positions_relative_l2": 0.05894986931765338
+  },
+  {
+    "id": "qa4",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.035274620766154986,
+    "all_positions_relative_l2": 0.058254645478508484
+  },
+  {
+    "id": "qa5",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa5",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04050800971767075,
+    "all_positions_relative_l2": 0.04757675083824152
+  },
+  {
+    "id": "qa5",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03945643982166089,
+    "all_positions_relative_l2": 0.047332993682691026
+  },
+  {
+    "id": "qa5",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.038200543656198106,
+    "all_positions_relative_l2": 0.046302159576637004
+  },
+  {
+    "id": "qa5",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03366516372693602,
+    "all_positions_relative_l2": 0.04361070349134535
+  },
+  {
+    "id": "qa5",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa5",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03288942922146608,
+    "all_positions_relative_l2": 0.048843081727903644
+  },
+  {
+    "id": "qa5",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.033584379355384344,
+    "all_positions_relative_l2": 0.04994704496358013
+  },
+  {
+    "id": "qa5",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03253752164973846,
+    "all_positions_relative_l2": 0.049202259212923614
+  },
+  {
+    "id": "qa5",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.02921463929352629,
+    "all_positions_relative_l2": 0.04802764600575755
+  },
+  {
+    "id": "qa5",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa5",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03126350798877469,
+    "all_positions_relative_l2": 0.056827821830319626
+  },
+  {
+    "id": "qa5",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.031606471805638685,
+    "all_positions_relative_l2": 0.05603401918307236
+  },
+  {
+    "id": "qa5",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03086651419733474,
+    "all_positions_relative_l2": 0.05594048227401674
+  },
+  {
+    "id": "qa5",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.02931776904972169,
+    "all_positions_relative_l2": 0.05636201285179802
+  },
+  {
+    "id": "qa5",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa5",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.030471649177742754,
+    "all_positions_relative_l2": 0.06226563096075708
+  },
+  {
+    "id": "qa5",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03245398423154203,
+    "all_positions_relative_l2": 0.062072054303728974
+  },
+  {
+    "id": "qa5",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.02971565061297105,
+    "all_positions_relative_l2": 0.061250968643393196
+  },
+  {
+    "id": "qa5",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.030341566228070747,
+    "all_positions_relative_l2": 0.06269328995880263
+  },
+  {
+    "id": "qa6",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa6",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.039060911856648915,
+    "all_positions_relative_l2": 0.04831519389988506
+  },
+  {
+    "id": "qa6",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.039754713268780856,
+    "all_positions_relative_l2": 0.048115743604672065
+  },
+  {
+    "id": "qa6",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.038323400834206524,
+    "all_positions_relative_l2": 0.046843407276727006
+  },
+  {
+    "id": "qa6",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03282040804698304,
+    "all_positions_relative_l2": 0.04554642728444411
+  },
+  {
+    "id": "qa6",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa6",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.032434789292341976,
+    "all_positions_relative_l2": 0.05254331752183428
+  },
+  {
+    "id": "qa6",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03222659152699236,
+    "all_positions_relative_l2": 0.06724255223202197
+  },
+  {
+    "id": "qa6",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03331707134637782,
+    "all_positions_relative_l2": 0.05151911613967554
+  },
+  {
+    "id": "qa6",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0316454636002161,
+    "all_positions_relative_l2": 0.05290556338968661
+  },
+  {
+    "id": "qa6",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa6",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03039271989364236,
+    "all_positions_relative_l2": 0.051628573150098236
+  },
+  {
+    "id": "qa6",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03765143591235721,
+    "all_positions_relative_l2": 0.058673744241837515
+  },
+  {
+    "id": "qa6",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.037765021239327415,
+    "all_positions_relative_l2": 0.052421601586109
+  },
+  {
+    "id": "qa6",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.038677540408636586,
+    "all_positions_relative_l2": 0.052772902484753755
+  },
+  {
+    "id": "qa6",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa6",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03007422964803951,
+    "all_positions_relative_l2": 0.08956446813658867
+  },
+  {
+    "id": "qa6",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.033685743830566474,
+    "all_positions_relative_l2": 0.09175324109888823
+  },
+  {
+    "id": "qa6",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03241297428107491,
+    "all_positions_relative_l2": 0.08957636756050688
+  },
+  {
+    "id": "qa6",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0343246201501784,
+    "all_positions_relative_l2": 0.09004401389813524
+  },
+  {
+    "id": "qa7",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa7",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.040658376787659864,
+    "all_positions_relative_l2": 0.05110143959779456
+  },
+  {
+    "id": "qa7",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03875340966859477,
+    "all_positions_relative_l2": 0.050419965043548565
+  },
+  {
+    "id": "qa7",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03778183051245564,
+    "all_positions_relative_l2": 0.04954207934890141
+  },
+  {
+    "id": "qa7",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.034838787560433404,
+    "all_positions_relative_l2": 0.04770817434197053
+  },
+  {
+    "id": "qa7",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa7",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.031464620967267105,
+    "all_positions_relative_l2": 0.05164557353303036
+  },
+  {
+    "id": "qa7",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03158098821968987,
+    "all_positions_relative_l2": 0.052587429227011824
+  },
+  {
+    "id": "qa7",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.031219899922222044,
+    "all_positions_relative_l2": 0.0524851267645725
+  },
+  {
+    "id": "qa7",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.02878864747256507,
+    "all_positions_relative_l2": 0.05188553846266141
+  },
+  {
+    "id": "qa7",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa7",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.029333194025981477,
+    "all_positions_relative_l2": 0.04938957552713198
+  },
+  {
+    "id": "qa7",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.031595287919516137,
+    "all_positions_relative_l2": 0.0504150994689848
+  },
+  {
+    "id": "qa7",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.031840526432277715,
+    "all_positions_relative_l2": 0.050391075436642924
+  },
+  {
+    "id": "qa7",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.033783196648269655,
+    "all_positions_relative_l2": 0.05084237611588697
+  },
+  {
+    "id": "qa7",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "qa7",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03049576812859123,
+    "all_positions_relative_l2": 0.05589580120015821
+  },
+  {
+    "id": "qa7",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03427153348975753,
+    "all_positions_relative_l2": 0.05594434017638989
+  },
+  {
+    "id": "qa7",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03258847850740493,
+    "all_positions_relative_l2": 0.05579387469804525
+  },
+  {
+    "id": "qa7",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03566990281151664,
+    "all_positions_relative_l2": 0.08270572821030849
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03029551576784161,
+    "all_positions_relative_l2": 0.30264300466800137
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.029801562393530295,
+    "all_positions_relative_l2": 0.30554598508986897
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.028953365758436114,
+    "all_positions_relative_l2": 0.30464782682811575
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.02682798145694719,
+    "all_positions_relative_l2": 0.30430751072149353
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04679477531829867,
+    "all_positions_relative_l2": 0.3013750250992946
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.0451069410452551,
+    "all_positions_relative_l2": 0.31433105402129274
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04359291409841654,
+    "all_positions_relative_l2": 0.3056955508961294
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04329277635044413,
+    "all_positions_relative_l2": 0.31649800468745465
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.045178401385707494,
+    "all_positions_relative_l2": 0.16308175329160118
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.045345770501215896,
+    "all_positions_relative_l2": 0.1661401750668058
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04343033379848869,
+    "all_positions_relative_l2": 0.1640557548939411
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.044285880964145465,
+    "all_positions_relative_l2": 0.16651363010838224
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03577985788356499,
+    "all_positions_relative_l2": 0.21308149683013633
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03956790650954805,
+    "all_positions_relative_l2": 0.21420068308912488
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03701350453445782,
+    "all_positions_relative_l2": 0.21364558353653018
+  },
+  {
+    "id": "memory0_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04159299473212046,
+    "all_positions_relative_l2": 0.21653670067307576
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03137304578349529,
+    "all_positions_relative_l2": 0.14051875530329483
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03325352498807796,
+    "all_positions_relative_l2": 0.1425599061387169
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03328018386664208,
+    "all_positions_relative_l2": 0.1430272796544503
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.029679544969909814,
+    "all_positions_relative_l2": 0.14221475699871008
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04108223029872228,
+    "all_positions_relative_l2": 0.22760967850269442
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04158901222059938,
+    "all_positions_relative_l2": 0.22797596395406206
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.040413314502406414,
+    "all_positions_relative_l2": 0.22783916338584886
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03976065214109713,
+    "all_positions_relative_l2": 0.22388429851017336
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05246214923571117,
+    "all_positions_relative_l2": 0.13459599044201503
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.05256353276569095,
+    "all_positions_relative_l2": 0.13565820263592399
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.05399038552455222,
+    "all_positions_relative_l2": 0.13439260625807287
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.05298644405724235,
+    "all_positions_relative_l2": 0.13408502977307382
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04245015740499017,
+    "all_positions_relative_l2": 0.13593737405798303
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04176638025342757,
+    "all_positions_relative_l2": 0.13857234884407835
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04252667236515207,
+    "all_positions_relative_l2": 0.13670107925539604
+  },
+  {
+    "id": "memory0_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04326261516178912,
+    "all_positions_relative_l2": 0.13725657229737614
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.032736089101882526,
+    "all_positions_relative_l2": 0.14751275276122972
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.032733617543923954,
+    "all_positions_relative_l2": 0.1455067455590878
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03321538129646971,
+    "all_positions_relative_l2": 0.1434702630735615
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.030141292708143835,
+    "all_positions_relative_l2": 0.1420904579136979
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05174799619149043,
+    "all_positions_relative_l2": 0.17984624203506386
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04998800756985731,
+    "all_positions_relative_l2": 0.17868803801884775
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04771017153760416,
+    "all_positions_relative_l2": 0.17513302565754976
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04554672387579115,
+    "all_positions_relative_l2": 0.1752998182567697
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05108822091050887,
+    "all_positions_relative_l2": 0.10755166474445753
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.048325475180987544,
+    "all_positions_relative_l2": 0.1072213307394759
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.049731638996972985,
+    "all_positions_relative_l2": 0.10610387944785024
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04899426117489383,
+    "all_positions_relative_l2": 0.10531399433860288
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.045261488946747315,
+    "all_positions_relative_l2": 0.1255939866799353
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.0454759745797014,
+    "all_positions_relative_l2": 0.1252697015225052
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04689795521087507,
+    "all_positions_relative_l2": 0.12484806548716956
+  },
+  {
+    "id": "memory1_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.0475114576010429,
+    "all_positions_relative_l2": 0.12396594662181565
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.034146664208015785,
+    "all_positions_relative_l2": 0.08511552800600178
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.037279711371781314,
+    "all_positions_relative_l2": 0.08547319697014948
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.033610367201315335,
+    "all_positions_relative_l2": 0.08402626925047109
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.031462116300650024,
+    "all_positions_relative_l2": 0.08241258428542425
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04089893343276936,
+    "all_positions_relative_l2": 0.17035165607599567
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04308055105303423,
+    "all_positions_relative_l2": 0.16975923807503948
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.041220542956483926,
+    "all_positions_relative_l2": 0.16543698795198228
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03966116405509184,
+    "all_positions_relative_l2": 0.16379969094937802
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04541081155883845,
+    "all_positions_relative_l2": 0.09328484530714332
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.042558319633981406,
+    "all_positions_relative_l2": 0.09317191468123102
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.042805718434252724,
+    "all_positions_relative_l2": 0.09158084569691927
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04308824593921772,
+    "all_positions_relative_l2": 0.09255953227066606
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03546872973343745,
+    "all_positions_relative_l2": 0.09439514665110606
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.033882497581491595,
+    "all_positions_relative_l2": 0.0950910339648979
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03354502879721882,
+    "all_positions_relative_l2": 0.09338843619414126
+  },
+  {
+    "id": "memory1_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03643730145340063,
+    "all_positions_relative_l2": 0.0939821358946833
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03306817265559729,
+    "all_positions_relative_l2": 0.13155931543425958
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03229025227068513,
+    "all_positions_relative_l2": 0.1312819004576468
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03064579009630333,
+    "all_positions_relative_l2": 0.13055722032469264
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.028291672477703842,
+    "all_positions_relative_l2": 0.12741680964836005
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05303014275641206,
+    "all_positions_relative_l2": 0.19126220883859715
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.05123348324488833,
+    "all_positions_relative_l2": 0.18589780653138718
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.05083380819900065,
+    "all_positions_relative_l2": 0.18673847749151395
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.049883712981655746,
+    "all_positions_relative_l2": 0.18350305254384017
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.06165864519938469,
+    "all_positions_relative_l2": 0.11660345012894853
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.06286771177398283,
+    "all_positions_relative_l2": 0.11460303001611626
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.06584480783078064,
+    "all_positions_relative_l2": 0.1151553892392651
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.06913855439822231,
+    "all_positions_relative_l2": 0.11550319311819549
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04826083345725409,
+    "all_positions_relative_l2": 0.09626677975761805
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04838887300653182,
+    "all_positions_relative_l2": 0.09501163332244007
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.05445172158608943,
+    "all_positions_relative_l2": 0.09474670090257488
+  },
+  {
+    "id": "memory2_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.06112836693166407,
+    "all_positions_relative_l2": 0.09849118715963544
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03335929040275001,
+    "all_positions_relative_l2": 0.07575503052862859
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03322753146531146,
+    "all_positions_relative_l2": 0.07520658440678368
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03237308075264944,
+    "all_positions_relative_l2": 0.07347449509627195
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03014649276382343,
+    "all_positions_relative_l2": 0.0706341449637761
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03874975939733533,
+    "all_positions_relative_l2": 0.08890313744367365
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04328365923702862,
+    "all_positions_relative_l2": 0.08919877619546995
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.04201441306679369,
+    "all_positions_relative_l2": 0.08834686955206755
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04154905371134931,
+    "all_positions_relative_l2": 0.09178262028850316
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05440901517220798,
+    "all_positions_relative_l2": 0.07486305230472706
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.056166808127573804,
+    "all_positions_relative_l2": 0.07606420865664087
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.054566680425159546,
+    "all_positions_relative_l2": 0.07555325175237373
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.05423796894008184,
+    "all_positions_relative_l2": 0.07848880510465629
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.045594253713722346,
+    "all_positions_relative_l2": 0.07567019644369505
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04601377474171941,
+    "all_positions_relative_l2": 0.07824683537654703
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.044881309560593226,
+    "all_positions_relative_l2": 0.07687300788954021
+  },
+  {
+    "id": "memory2_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04476369153480065,
+    "all_positions_relative_l2": 0.0789978909956261
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.031147365416141395,
+    "all_positions_relative_l2": 0.2677193877156723
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.029228518473881835,
+    "all_positions_relative_l2": 0.2731883997484888
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.029106176343095567,
+    "all_positions_relative_l2": 0.2752112699067274
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.026255377836613775,
+    "all_positions_relative_l2": 0.2765164088227804
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05395604463111475,
+    "all_positions_relative_l2": 0.42094021183810804
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.05259847845508281,
+    "all_positions_relative_l2": 0.4262614445941548
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.05093691843801901,
+    "all_positions_relative_l2": 0.4301204537826107
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04892391442545869,
+    "all_positions_relative_l2": 0.44113037203652317
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.05291992040954097,
+    "all_positions_relative_l2": 0.41417569178151215
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.051526670330155164,
+    "all_positions_relative_l2": 0.41462041256197724
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.049862279372992785,
+    "all_positions_relative_l2": 0.41075415998734915
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04862311887623257,
+    "all_positions_relative_l2": 0.42048599601918707
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.041985664674088236,
+    "all_positions_relative_l2": 0.4013283088906404
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04173168956710832,
+    "all_positions_relative_l2": 0.40096846194047675
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.040051336436419914,
+    "all_positions_relative_l2": 0.3985002322976441
+  },
+  {
+    "id": "memory3_exact",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04006537586841338,
+    "all_positions_relative_l2": 0.4033637072144873
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 31,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.03385129754320038,
+    "all_positions_relative_l2": 0.2609947878326323
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 31,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03414893927012539,
+    "all_positions_relative_l2": 0.2632990897904873
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 31,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.032802423761381344,
+    "all_positions_relative_l2": 0.2640352002030172
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 31,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.030404775003766198,
+    "all_positions_relative_l2": 0.26474197262755106
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 47,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.039808511382603474,
+    "all_positions_relative_l2": 0.2753257784554873
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 47,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.03981769348549311,
+    "all_positions_relative_l2": 0.27681468220519995
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 47,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.03947098909121521,
+    "all_positions_relative_l2": 0.2815503025630146
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 47,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.03802267464056882,
+    "all_positions_relative_l2": 0.28302797935026835
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 55,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.045220015032733915,
+    "all_positions_relative_l2": 0.1467691999432422
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 55,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04892453317282854,
+    "all_positions_relative_l2": 0.147542245186228
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 55,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.047781162291393994,
+    "all_positions_relative_l2": 0.1492068863693547
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 55,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.04727028270956494,
+    "all_positions_relative_l2": 0.1497625823120623
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0,
+    "all_positions_relative_l2": 0.0
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 63,
+    "branch": "Pure-Eviction",
+    "prompt_relative_l2": 0.04058466418822668,
+    "all_positions_relative_l2": 0.19486920238938174
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 63,
+    "branch": "Naive-Merge",
+    "prompt_relative_l2": 0.04265364912031216,
+    "all_positions_relative_l2": 0.1963574126368271
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 63,
+    "branch": "SelKV-a0.5",
+    "prompt_relative_l2": 0.0416561297529001,
+    "all_positions_relative_l2": 0.19614298733005023
+  },
+  {
+    "id": "memory3_semantic",
+    "layer": 63,
+    "branch": "SelKV-a1.0",
+    "prompt_relative_l2": 0.042906471366906465,
+    "all_positions_relative_l2": 0.1978608828004838
+  }
+]

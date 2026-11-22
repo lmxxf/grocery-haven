@@ -1,0 +1,155 @@
+[
+  {
+    "method": "SelKV-Blind-SelKV",
+    "branch": "Full-KV",
+    "mean_kl": 0.0,
+    "keyword_hit_rate": 1.0,
+    "fact_hit_rate": 1.0,
+    "all_facts_correct": 1.0,
+    "doc_phase_total_FA_KV_retention": 1.0
+  },
+  {
+    "method": "SelKV-Blind-SelKV",
+    "branch": "Pure-Eviction",
+    "mean_kl": 0.9576708813197911,
+    "keyword_hit_rate": 0.4666666666666666,
+    "fact_hit_rate": 0.54,
+    "all_facts_correct": 0.3,
+    "doc_phase_total_FA_KV_retention": 0.2552917647915828
+  },
+  {
+    "method": "SelKV-Blind-SelKV",
+    "branch": "Naive-Merge",
+    "mean_kl": 0.9767618033103644,
+    "keyword_hit_rate": 0.4666666666666666,
+    "fact_hit_rate": 0.54,
+    "all_facts_correct": 0.3,
+    "doc_phase_total_FA_KV_retention": 0.2552917647915828
+  },
+  {
+    "method": "SelKV-Blind-SelKV",
+    "branch": "SelKV-a0.5",
+    "mean_kl": 0.9741713070310652,
+    "keyword_hit_rate": 0.4666666666666666,
+    "fact_hit_rate": 0.54,
+    "all_facts_correct": 0.3,
+    "doc_phase_total_FA_KV_retention": 0.2552917647915828
+  },
+  {
+    "method": "SelKV-Blind-SelKV",
+    "branch": "SelKV-a1.0",
+    "mean_kl": 0.9835967042483389,
+    "keyword_hit_rate": 0.4666666666666666,
+    "fact_hit_rate": 0.54,
+    "all_facts_correct": 0.3,
+    "doc_phase_total_FA_KV_retention": 0.2552917647915828
+  },
+  {
+    "method": "SelKV-Blind-SelKV",
+    "branch": "SelKV-Clipped",
+    "mean_kl": 0.971725865919143,
+    "keyword_hit_rate": 0.4666666666666666,
+    "fact_hit_rate": 0.54,
+    "all_facts_correct": 0.3,
+    "doc_phase_total_FA_KV_retention": 0.2552917647915828
+  },
+  {
+    "method": "SelKV-Forced-4to1",
+    "branch": "Full-KV",
+    "mean_kl": 0.0,
+    "keyword_hit_rate": 1.0,
+    "fact_hit_rate": 1.0,
+    "all_facts_correct": 1.0,
+    "doc_phase_total_FA_KV_retention": 1.0
+  },
+  {
+    "method": "SelKV-Forced-4to1",
+    "branch": "Pure-Eviction",
+    "mean_kl": 0.9157379984855651,
+    "keyword_hit_rate": 0.25,
+    "fact_hit_rate": 0.31333333333333335,
+    "all_facts_correct": 0.1,
+    "doc_phase_total_FA_KV_retention": 0.25477948710129394
+  },
+  {
+    "method": "SelKV-Forced-4to1",
+    "branch": "Naive-Merge",
+    "mean_kl": 1.2395058512687682,
+    "keyword_hit_rate": 0.15833333333333333,
+    "fact_hit_rate": 0.23333333333333334,
+    "all_facts_correct": 0.0,
+    "doc_phase_total_FA_KV_retention": 0.25477948710129394
+  },
+  {
+    "method": "SelKV-Forced-4to1",
+    "branch": "SelKV-a0.5",
+    "mean_kl": 1.2291674971580506,
+    "keyword_hit_rate": 0.15833333333333333,
+    "fact_hit_rate": 0.21333333333333332,
+    "all_facts_correct": 0.0,
+    "doc_phase_total_FA_KV_retention": 0.25477948710129394
+  },
+  {
+    "method": "SelKV-Forced-4to1",
+    "branch": "SelKV-a1.0",
+    "mean_kl": 1.2513753592967987,
+    "keyword_hit_rate": 0.13333333333333333,
+    "fact_hit_rate": 0.1733333333333333,
+    "all_facts_correct": 0.0,
+    "doc_phase_total_FA_KV_retention": 0.25477948710129394
+  },
+  {
+    "method": "SelKV-Forced-4to1",
+    "branch": "SelKV-Clipped",
+    "mean_kl": 1.2163492739200592,
+    "keyword_hit_rate": 0.15833333333333333,
+    "fact_hit_rate": 0.23333333333333334,
+    "all_facts_correct": 0.0,
+    "doc_phase_total_FA_KV_retention": 0.25477948710129394
+  },
+  {
+    "method": "L10-ASTC-transfer",
+    "branch": "Full-KV",
+    "mean_kl": 0.0,
+    "keyword_hit_rate": 1.0,
+    "fact_hit_rate": 1.0,
+    "all_facts_correct": 1.0,
+    "doc_phase_total_FA_KV_retention": 1.0
+  },
+  {
+    "method": "L10-ASTC-transfer",
+    "branch": "ASTC-Native",
+    "mean_kl": 0.7776127178000024,
+    "keyword_hit_rate": 0.55,
+    "fact_hit_rate": 0.4800000000000001,
+    "all_facts_correct": 0.2,
+    "doc_phase_total_FA_KV_retention": 0.6070416608094985
+  },
+  {
+    "method": "L10-ASTC-transfer",
+    "branch": "ASTC-GDN-25%",
+    "mean_kl": 3.6594521760940553,
+    "keyword_hit_rate": 0.1,
+    "fact_hit_rate": 0.0,
+    "all_facts_correct": 0.0,
+    "doc_phase_total_FA_KV_retention": 0.34838029419263494
+  },
+  {
+    "method": "L10-ASTC-transfer",
+    "branch": "L10-Forced-4to1-Merge",
+    "mean_kl": 2.596294903755188,
+    "keyword_hit_rate": 0.025,
+    "fact_hit_rate": 0.02,
+    "all_facts_correct": 0.0,
+    "doc_phase_total_FA_KV_retention": 0.3479320512136322
+  },
+  {
+    "method": "L10-ASTC-transfer",
+    "branch": "L10-Eviction-25%",
+    "mean_kl": 3.278090739250183,
+    "keyword_hit_rate": 0.03333333333333333,
+    "fact_hit_rate": 0.03333333333333333,
+    "all_facts_correct": 0.0,
+    "doc_phase_total_FA_KV_retention": 0.3479320512136322
+  }
+]

@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.02838069014251232
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.02995484322309494
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.739160418510437
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.02797950804233551
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.02996397204697132
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.06095070391893387
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.02514990046620369
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.031079117208719254
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.7005209922790527
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.02755768597126007
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.02727712132036686
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.05285752937197685
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.013639700599014759
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.016784803941845894
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.5433130860328674
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.022198006510734558
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.022634373977780342
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.05222684517502785
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.015848606824874878
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.01497009489685297
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.4201640784740448
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.02173999883234501
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.02235371433198452
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.048181384801864624
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.013140021823346615
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.016080737113952637
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.505692720413208
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.0219517033547163
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.023098595440387726
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.0525178536772728
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.012835223227739334
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.01406102068722248
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.5431007146835327
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.021875081583857536
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.024328939616680145
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.05532371625304222
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.01560076791793108
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.01872401125729084
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.44191744923591614
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.023783065378665924
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.026238717138767242
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.04294367507100105
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.012781986966729164
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.014115484431385994
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.4840904474258423
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.02715953066945076
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.03079105168581009
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.040113866329193115
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.019087819382548332
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.017484715208411217
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.5289586782455444
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.024498529732227325
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.02434414066374302
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.03810056298971176
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.019571946933865547
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.01871594600379467
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 0.48587948083877563
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.0272563137114048
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.02813822403550148
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 31,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.04183957725763321
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.02479649893939495
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.035602960735559464
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.718021035194397
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.046316683292388916
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.04728727042675018
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.10859411954879761
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.02631286159157753
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.03644256293773651
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.6597615480422974
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.048586927354335785
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.048491980880498886
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.10603642463684082
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.016778165474534035
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.02872968465089798
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.6637547016143799
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.04237643629312515
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.04090755432844162
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.1107904464006424
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.01642858237028122
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.027846483513712883
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.7689731121063232
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.04650743678212166
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.047679007053375244
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.12749125063419342
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.018668096512556076
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.028250528499484062
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.699294090270996
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.04435990750789642
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.04792645946145058
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.10928540676832199
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.015920177102088928
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.027365615591406822
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.715959072113037
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.049182549118995667
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.04828042536973953
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.10805349797010422
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.025182262063026428
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.04420782998204231
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.8878315687179565
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.087624691426754
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.09207736700773239
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.18745630979537964
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.02312862128019333
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.03415904566645622
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.5901838541030884
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.06504186987876892
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.06442317366600037
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.1309633105993271
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.022131027653813362
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.040137503296136856
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.899214506149292
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.07052204012870789
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.07210849225521088
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2079971879720688
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.025553299114108086
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.033911291509866714
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.618860125541687
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.06415042281150818
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.06525071710348129
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 47,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.14064985513687134
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.027370141819119453
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.041816793382167816
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.5557656288146973
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.07439851015806198
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.07428497076034546
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.21132616698741913
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.028576627373695374
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.043048195540905
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.5311286449432373
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.07437054812908173
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.07773996144533157
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.1616726815700531
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.021409474313259125
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.05562351644039154
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.818755865097046
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.16569848358631134
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.17143021523952484
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2758924663066864
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.0204477496445179
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.05981237441301346
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.8207570314407349
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.1242990642786026
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.11854038387537003
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2632085382938385
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.026842841878533363
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.06232117861509323
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.6958563327789307
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.11435963213443756
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.11440306156873703
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.25996968150138855
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.021476678550243378
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.06819945573806763
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.7472425699234009
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.1378183215856552
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.14300063252449036
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.26307550072669983
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.028274497017264366
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.07944190502166748
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.9414393901824951
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.15457676351070404
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.15888358652591705
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.37618330121040344
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.022630752995610237
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.05186159163713455
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.6220344305038452
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.12160684168338776
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.11992429941892624
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2748163938522339
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.027284370735287666
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.0798756554722786
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.9997369050979614
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.13469691574573517
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.1384282112121582
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.320900559425354
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.024869905784726143
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.06114096939563751
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.7608211040496826
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.11815334856510162
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.1258930116891861
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 55,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.28785762190818787
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.04536430165171623
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.05938142538070679
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.6875356435775757
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.0981510728597641
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.09699344635009766
+  },
+  {
+    "id": "dense_svg0",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2696080505847931
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.04373332858085632
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.056995559483766556
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.6886861324310303
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.10555075854063034
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.10891494899988174
+  },
+  {
+    "id": "dense_svg1",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2249143421649933
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.03558998554944992
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.0703815147280693
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.9003487825393677
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.15649327635765076
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.16086536645889282
+  },
+  {
+    "id": "dense_qa0",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.3170830011367798
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.030791105702519417
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.06593085080385208
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.9578242301940918
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.1346324384212494
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.12416597455739975
+  },
+  {
+    "id": "dense_qa1",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2785622179508209
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.038329511880874634
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.07212096452713013
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.696252465248108
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.1357710063457489
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.1365678757429123
+  },
+  {
+    "id": "dense_qa2",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.2923969328403473
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.032025277614593506
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.06948952376842499
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.9711873531341553
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.15266132354736328
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.15107572078704834
+  },
+  {
+    "id": "dense_qa3",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.30185580253601074
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.032243385910987854
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.09164221584796906
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.661365270614624
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.16117075085639954
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.15991000831127167
+  },
+  {
+    "id": "dense_memory0_exact",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.3650434911251068
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.02931995317339897
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.06536419689655304
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.871828317642212
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.14051128923892975
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.13790981471538544
+  },
+  {
+    "id": "dense_memory0_semantic",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.29670530557632446
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.03131872043013573
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.08734449744224548
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.79293954372406
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.14629288017749786
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.1421789824962616
+  },
+  {
+    "id": "dense_memory1_exact",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.37018465995788574
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Full-KV",
+    "prompt_relative_l2": 0.0
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Quant-Only-INT8",
+    "prompt_relative_l2": 0.028371747583150864
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Quant-Only-INT4",
+    "prompt_relative_l2": 0.07180672883987427
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "Quant-Only-INT2",
+    "prompt_relative_l2": 1.8921512365341187
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SVD-INT8-Strict12.5%",
+    "prompt_relative_l2": 0.14266103506088257
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SVD-FP8-Strict12.5%",
+    "prompt_relative_l2": 0.1467304825782776
+  },
+  {
+    "id": "dense_memory1_semantic",
+    "layer": 63,
+    "branch": "SVD-INT4-Strict12.5%",
+    "prompt_relative_l2": 0.35171136260032654
+  }
+]

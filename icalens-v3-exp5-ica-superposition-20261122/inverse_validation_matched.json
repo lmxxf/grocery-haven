@@ -1,0 +1,122 @@
+[
+  {
+    "layer": 2,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00016871714615263045,
+    "max_random_roundtrip_relative_error": 3.194098413277278e-13,
+    "seconds": 5.158659219741821,
+    "source": "artifacts/resid_post/layer_02.safetensors"
+  },
+  {
+    "layer": 6,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00017811819270718843,
+    "max_random_roundtrip_relative_error": 3.3852141316440684e-13,
+    "seconds": 1.5250029563903809,
+    "source": "artifacts/resid_post/layer_06.safetensors"
+  },
+  {
+    "layer": 14,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00020737772865686566,
+    "max_random_roundtrip_relative_error": 3.929186227924047e-13,
+    "seconds": 2.9006223678588867,
+    "source": "artifacts/resid_post/layer_14.safetensors"
+  },
+  {
+    "layer": 18,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00020237689022906125,
+    "max_random_roundtrip_relative_error": 3.966894515802828e-13,
+    "seconds": 2.881136178970337,
+    "source": "artifacts/resid_post/layer_18.safetensors"
+  },
+  {
+    "layer": 22,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00018140283646062016,
+    "max_random_roundtrip_relative_error": 3.4069959561802784e-13,
+    "seconds": 2.86283278465271,
+    "source": "artifacts/resid_post/layer_22.safetensors"
+  },
+  {
+    "layer": 26,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.0001850706757977605,
+    "max_random_roundtrip_relative_error": 3.714500436942497e-13,
+    "seconds": 2.8937249183654785,
+    "source": "artifacts/resid_post/layer_26.safetensors"
+  },
+  {
+    "layer": 30,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.0002063255087705329,
+    "max_random_roundtrip_relative_error": 3.9905963770399535e-13,
+    "seconds": 2.901397943496704,
+    "source": "artifacts/resid_post/layer_30.safetensors"
+  },
+  {
+    "layer": 34,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00019598653307184577,
+    "max_random_roundtrip_relative_error": 3.7856427592775364e-13,
+    "seconds": 2.9220211505889893,
+    "source": "artifacts/resid_post/layer_34.safetensors"
+  },
+  {
+    "layer": 38,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00017798630869947374,
+    "max_random_roundtrip_relative_error": 3.4491153554829645e-13,
+    "seconds": 2.9434635639190674,
+    "source": "artifacts/resid_post/layer_38.safetensors"
+  },
+  {
+    "layer": 42,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.0001895840687211603,
+    "max_random_roundtrip_relative_error": 3.699620572045003e-13,
+    "seconds": 2.8772451877593994,
+    "source": "artifacts/resid_post/layer_42.safetensors"
+  },
+  {
+    "layer": 46,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.0001916658948175609,
+    "max_random_roundtrip_relative_error": 3.7651028366327024e-13,
+    "seconds": 3.074371576309204,
+    "source": "artifacts/resid_post/layer_46.safetensors"
+  },
+  {
+    "layer": 50,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.0001963243557838723,
+    "max_random_roundtrip_relative_error": 3.783600066963381e-13,
+    "seconds": 3.008903741836548,
+    "source": "artifacts/resid_post/layer_50.safetensors"
+  },
+  {
+    "layer": 54,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00018056805129162967,
+    "max_random_roundtrip_relative_error": 3.51372068554539e-13,
+    "seconds": 2.9514360427856445,
+    "source": "artifacts/resid_post/layer_54.safetensors"
+  },
+  {
+    "layer": 58,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00016171489551197737,
+    "max_random_roundtrip_relative_error": 3.1576135422611687e-13,
+    "seconds": 2.973271608352661,
+    "source": "artifacts/resid_post/layer_58.safetensors"
+  },
+  {
+    "layer": 62,
+    "dtype": "float64",
+    "max_float32_roundtrip_relative_error": 0.00015830794291105121,
+    "max_random_roundtrip_relative_error": 3.0738355434989417e-13,
+    "seconds": 2.953207015991211,
+    "source": "artifacts/resid_post/layer_62.safetensors"
+  }
+]
