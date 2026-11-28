@@ -67,3 +67,7 @@ icalens-v3-exp1b-archaic-nucai-20261116/sources/*.raw
 icalens-v3-exp1b-archaic-nucai-20261116/sources/honglou/
 icalens-v3-exp2-cot-navigation-20261117/island_labels/
 icalens-v3-exp2-cot-navigation-20261117/traces/
+
+# hongguo-manju-noad (single >100MB APK stays local; split <45MB parts in apk_parts/ are tracked in git)
+hongguo-manju-noad-20261128/*.apk
+hongguo-manju-noad-20261128/.apksigner_cache/
