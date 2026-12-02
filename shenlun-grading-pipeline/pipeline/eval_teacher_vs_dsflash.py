@@ -1,0 +1,372 @@
+"""Run after the student batch. Teacher OCR and adjudication never enter grading."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime
+import json
+import hashlib
+import re
+import math
+from pathlib import Path
+import statistics
+import subprocess
+import sys
+
+from PIL import Image, ImageOps
+
+from grader import criteria, deepseek_client, request
+from run import DATASET, OUTPUTS, ROOT, TOPICS, add_sample_arguments, completed, rubric_for, selected_samples, stem
+from vision_ocr import OCR, write_json
+
+DEFAULT_SAMPLES = tuple(f"r{n:04d}" for n in range(6,11))
+TEACHER_CACHE = ROOT / ".cache" / "teacher"
+REPORTS = ROOT / "reports"
+OLDER_REPORT = REPORTS / "eval_r02_r05_report.md"
+
+
+def file_digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream,"sha256").hexdigest()
+
+
+def lock_blind_results(jobs):
+    files = {}
+    for topic,sample in jobs:
+        if not completed(topic,sample):
+            raise RuntimeError(f"Blind grading is incomplete: {topic}/{sample}")
+        target = OUTPUTS / stem(topic,sample)
+        json_path, png_path = target.with_suffix(".json"), target.with_suffix(".png")
+        report = json.loads(json_path.read_text())
+        grade,ocr = report["grade"],report["ocr"]
+        maximum,rules = criteria(rubric_for(topic))
+        if ((report["topic"],report["sample"])!=(topic,sample)
+            or grade["max_score"] != maximum
+            or type(grade["total_score"]) is not int
+            or [(row[0],row[2]) for row in grade["score_items"]] != [(n,cap) for n,cap,_ in rules]
+            or any(type(p) is not int or not 0<=p<=cap for _,p,cap,_ in grade["score_items"])
+            or min(maximum,sum(row[1] for row in grade["score_items"]))!=grade["total_score"]):
+            raise ValueError(f"Invalid grade: {topic}/{sample}")
+        width,height = ocr["image_size"]
+        for segment in report["segments"]:
+            line = ocr["lines"][segment["line"]-1]
+            a,b,c,d = segment["bbox_2d"]
+            # Rendering deliberately pads by up to three pixels around an edge.
+            if not (0<=a<c<=width+3 and 0<=b<d<=height+3
+                    and line["text"][segment["start_char"]:segment["end_char"]]==segment["text"]):
+                raise ValueError(f"Invalid segment coordinates: {topic}/{sample} {segment}")
+        with Image.open(png_path) as image:
+            if list(image.size)!=report["report_size"]:
+                raise ValueError(f"Report dimensions differ: {topic}/{sample}")
+            image.verify()
+        for path in (json_path,png_path):
+            files[path.name] = file_digest(path)
+    name = hashlib.sha256("\n".join(files).encode()).hexdigest()[:16]
+    lock = TEACHER_CACHE / f"blind-{name}.json"
+    payload = {"dataset":str(DATASET.resolve()),"files":files}
+    if lock.exists():
+        stored = json.loads(lock.read_text())
+        if any(stored.get(key)!=value for key,value in payload.items()):
+            raise RuntimeError(f"Blind outputs changed after the lock: {lock}")
+    else:
+        write_json(lock,{"locked_at":datetime.now().isoformat(timespec="seconds"),**payload})
+    print(f"Blind lock verified for {len(jobs)} reports: {lock.name}",flush=True)
+    return lock
+
+
+def image_path(topic,sample):
+    return DATASET / topic / "samples" / sample / "teacher.png"
+
+
+def teacher_ocr(jobs):
+    engine = None
+    for topic,sample in jobs:
+        source = image_path(topic,sample)
+        cache = TEACHER_CACHE / f"{topic}_{sample}.ocr.json"
+        fingerprint = [str(source.resolve()),source.stat().st_size,source.stat().st_mtime_ns]
+        if cache.exists() and json.loads(cache.read_text()).get("fingerprint")==fingerprint:
+            continue
+        if engine is None:
+            engine = OCR()
+        with Image.open(source) as teacher:
+            image = ImageOps.exif_transpose(teacher).convert("RGB")
+        # Limit very large tablet screenshots. Teacher locations are evidence metadata only.
+        image.thumbnail((2100,2400),Image.Resampling.LANCZOS)
+        try:
+            _,result = engine.recognize(image)
+            rows = [{"text":line["raw_text"],"bbox":line["bbox_2d"]} for line in result["lines"]]
+            note = None
+        except ValueError as error:
+            rows, note = [],str(error)
+        write_json(cache,{"fingerprint":fingerprint,"rows":rows,"ocr_note":note})
+        print(f"Teacher OCR {topic}/{sample}: {len(rows)} rows",flush=True)
+
+
+def as_number(value):
+    if type(value) in (int,float) and math.isfinite(value):
+        return value
+    return None
+
+
+def teacher_pass(client, image, rows, second=False):
+    first_prompt = """你在审计一张人类老师已批改的申论截图。只抄图上老师实际写出的本卷最终总得分。重点找右上角/上方的红色大分数，及下方“四、赋分说明/赋分情况”里的“总赋X分/总分X分”，两者分别抄录并核验。若整个图是单独批注卷面，仔细找手写大圈分。区分得分、满分、要点编号、学生作答数字和示例分。不要自评、不要仅把分项分值加总，严禁猜测。明确没有总分用 absent，模糊或冲突用 uncertain。输出 JSON {"status":"visible或absent或uncertain","top_score":数字或null,"bottom_score":数字或null,"score":数字或null,"printed_max":数字或null,"top_evidence":"抄图上原文并说位置","bottom_evidence":"抄图上原文并说位置"}。"""
+    if second:
+        first_prompt += "\n重点独立复核放大的右上角和底部两张裁切。若同一数同时出现在多个裁切中，按一处证据处理。"
+    ocr = "\n".join(f'{row["bbox"]}: {row["text"]}' for row in rows)
+    return request(client, first_prompt+"\n下列 OCR 仅作定位提示，以清晰可见的图中文字为准。\n"+ocr,image)
+
+
+def evidence_preview(image):
+    w,h = image.size
+    whole = image.copy()
+    whole.thumbnail((1350,1600),Image.Resampling.LANCZOS)
+    top = image.crop((int(w*.70),0,w,max(1,int(h*.28))))
+    bottom = image.crop((0,int(h*.63),w,h))
+    top.thumbnail((780,640),Image.Resampling.LANCZOS)
+    bottom.thumbnail((1100,720),Image.Resampling.LANCZOS)
+    canvas = Image.new("RGB",(whole.width+max(top.width,bottom.width)+24,
+                              max(whole.height,top.height+bottom.height+24)),"white")
+    canvas.paste(whole,(0,0))
+    canvas.paste(top,(whole.width+24,0))
+    canvas.paste(bottom,(whole.width+24,top.height+24))
+    return canvas
+
+
+def read_teacher(client, job):
+    topic,sample = job
+    base = TEACHER_CACHE / f"{topic}_{sample}"
+    record = json.loads(base.with_suffix(".ocr.json").read_text())
+    cache = base.with_suffix(".json")
+    if cache.exists():
+        previous = json.loads(cache.read_text())
+        if previous.get("fingerprint")==record["fingerprint"]:
+            return previous
+    with Image.open(image_path(topic,sample)) as source:
+        image = ImageOps.exif_transpose(source).convert("RGB")
+    view = image.copy()
+    view.thumbnail((1750,1950),Image.Resampling.LANCZOS)
+    attempts = [teacher_pass(client,view,record["rows"])]
+    first = attempts[0]
+    top,bottom = as_number(first.get("top_score")),as_number(first.get("bottom_score"))
+    value = as_number(first.get("score"))
+    clean_consensus = (first.get("status")=="visible" and value is not None and
+                       top == bottom == value and first.get("top_evidence") and first.get("bottom_evidence"))
+    if not clean_consensus:
+        attempts.append(teacher_pass(client,evidence_preview(image),record["rows"],second=True))
+    numeric = [as_number(a.get("score")) for a in attempts if a.get("status")=="visible"]
+    numeric = [n for n in numeric if n is not None]
+    if clean_consensus:
+        status,note = "visible","图上与赋分说明一致"
+    elif len(numeric)==2 and numeric[0]==numeric[1]:
+        status,note = "visible","两次图像复核一致"
+    elif len(numeric)==1 and all(
+        as_number(a.get("top_score"))==as_number(a.get("bottom_score"))==numeric[0]
+        for a in attempts if a.get("status")=="visible"
+    ):
+        status,note = "visible","放大后两处标分一致"
+    elif all(a.get("status")=="absent" for a in attempts):
+        status,note = "absent","未标总分"
+    else:
+        status,note = "uncertain","总分需人工复核"
+    score = numeric[0] if status=="visible" else None
+    maximum = criteria(rubric_for(topic))[0]
+    if score is not None and not 0<=score<=maximum:
+        note = "可见总分超出题目量尺，需核实归档"
+    result = {"topic":topic,"sample":sample,"score":score,"status":status,"note":note,
+              "attempts":attempts,"fingerprint":record["fingerprint"],"ocr_note":record["ocr_note"]}
+    write_json(cache,result)
+    print(f"Teacher {topic}/{sample}: {score if score is not None else note}",flush=True)
+    return result
+
+
+def avg(values):
+    return statistics.mean(values) if values else None
+
+
+def format_number(value, digits=2, signed=False):
+    if value is None:
+        return "—"
+    return f"{value:+.{digits}f}" if signed else f"{value:.{digits}f}"
+
+
+def teacher_text(value):
+    return f"{value:g}" if value is not None else "—"
+
+
+def current_rows(records,jobs):
+    rows = []
+    for topic,sample in jobs:
+        student = json.loads((OUTPUTS/(stem(topic,sample)+".json")).read_text())["grade"]
+        record = records[topic,sample]
+        rows.append({"topic":topic,"sample":sample,"max":student["max_score"],
+                     "teacher":record["score"],"model":student["total_score"],
+                     "note":record["note"],"status":record["status"],
+                     "mismatch":bool(record.get("rubric_mismatch") or record.get("coverage_mismatch"))})
+    return rows
+
+
+def archived_rows():
+    if not OLDER_REPORT.exists():
+        return []
+    topics = {t[3:]:t for t in TOPICS}
+    rows = []
+    for line in OLDER_REPORT.read_text().splitlines():
+        fields = [cell.strip() for cell in line.strip("|").split("|")]
+        if len(fields)!=8 or not fields[0].isdigit():
+            continue
+        _,title,sample,maximum,teacher,model,_,note = fields
+        sample_id = re.fullmatch(r"\[(r\d+)\]\(.+\)",sample)[1]
+        score = float(teacher) if teacher!="—" else None
+        rows.append({"topic":topics[title],"sample":sample_id,"max":int(maximum),
+                     "teacher":score,"model":int(model),"note":note,
+                     "status":"visible" if score is not None else "absent",
+                     "mismatch":"错题入档" in note})
+    expected = {(t,f"r{n:04d}") for t in TOPICS for n in range(2,6)}
+    if len(rows)!=len(expected) or {(r["topic"],r["sample"]) for r in rows}!=expected:
+        raise ValueError("Archived report does not contain the expected 52 unique rows")
+    return rows
+
+
+def metrics(rows, comparable=False):
+    valid = [r for r in rows if r["teacher"] is not None and (not comparable or not r["mismatch"])]
+    teachers, models = [r["teacher"] for r in valid],[r["model"] for r in valid]
+    deltas = [m-t for t,m in zip(teachers,models,strict=True)]
+    n = len(valid)
+    return {"count":n,"mae":avg([abs(d) for d in deltas]),"bias":avg(deltas),
+            "teacher":avg(teachers),"model":avg(models),
+            "within1":sum(abs(d)<=1 for d in deltas)/n if n else None,
+            "within2":sum(abs(d)<=2 for d in deltas)/n if n else None,
+            "pearson":statistics.correlation(teachers,models)
+            if len(set(teachers))>1 and len(set(models))>1 else None}
+
+
+def metrics_table(batches):
+    lines = ["| 批次 | 统计口径 | 有效对账 | MAE | Bias | ±1 分内 | ±2 分内 | Pearson r |",
+             "|---|---|---:|---:|---:|---:|---:|---:|"]
+    for label,rows in batches:
+        for comparable,scope in ((False,"有老师总分"),(True,"剔除错题与缺页配对")):
+            stat = metrics(rows,comparable)
+            pct = [f"{stat[key]:.1%}" if stat[key] is not None else "—" for key in ("within1","within2")]
+            lines.append(f"| {label} | {scope} | {stat['count']}/{len(rows)} | "
+                         f"{format_number(stat['mae'])} | {format_number(stat['bias'],signed=True)} | "
+                         f"{pct[0]} | {pct[1]} | {format_number(stat['pearson'],3)} |")
+    return "\n".join(lines)
+
+
+def subject_table(rows):
+    lines = ["| 题目 | 满分 | 标分数 | 老师均分 | 模型均分 | Bias | MAE | 同题可比数 | 同题 MAE |",
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for topic in TOPICS:
+        subset = [r for r in rows if r["topic"]==topic]
+        if not subset:
+            continue
+        raw, clean = metrics(subset),metrics(subset,True)
+        lines.append(f"| {topic[3:]} | {subset[0]['max']} | {raw['count']}/{len(subset)} | "
+                     f"{format_number(raw['teacher'])} | {format_number(raw['model'])} | "
+                     f"{format_number(raw['bias'],signed=True)} | {format_number(raw['mae'])} | "
+                     f"{clean['count']}/{len(subset)} | {format_number(clean['mae'])} |")
+    return "\n".join(lines)
+
+
+def details_table(rows):
+    lines = ["| 序号 | 题目 | 样本 | 满分 | 老师评分 | DeepSeek-Flash 评分 | 分差 | 简注 |",
+             "|---:|---|---|---:|---:|---:|---:|---|"]
+    for i,r in enumerate(rows,1):
+        topic,sample,score,ds = r["topic"],r["sample"],r["teacher"],r["model"]
+        diff = ds-score if score is not None else None
+        note = r["note"].replace("|","\\|").replace("\n"," ")
+        lines.append(f"| {i} | {topic[3:]} | [{sample}](../outputs/{stem(topic,sample)}.png) | "
+                     f"{r['max']} | {teacher_text(score)} | {ds} | "
+                     f"{format_number(diff,0 if diff is None or diff==int(diff) else 1,True)} | {note} |")
+    return "\n".join(lines)
+
+
+def make_report(rows,samples,lock):
+    REPORTS.mkdir(exist_ok=True)
+    slug, ending = (f"r{int(sample[1:]):02}" for sample in (samples[0],samples[-1]))
+    path = REPORTS / f"eval_{slug}_{ending}_report.md"
+    title = f"{samples[0]}–{samples[-1]}"
+    summary = metrics_table([(title,rows)])
+    absent = sum(r["status"]=="absent" for r in rows)
+    uncertain = sum(r["status"]=="uncertain" for r in rows)
+    mismatch = sum(r["mismatch"] for r in rows)
+    locked_at = json.loads(lock.read_text())["locked_at"].replace("T"," ")
+    notes = (f"本批 {len(rows)} 卷在 {locked_at} 校验成图、整数赋分和框坐标并锁定 SHA-256，之后独立提取老师总分。"
+             f"未标总分 {absent} 卷，待核 {uncertain} 卷，确认错题或缺页配对 {mismatch} 卷。"
+             "误差统计使用有明确老师总分的记录，另列同题可比口径。Pearson r 为未归一化的原始分相关系数。")
+    anomalies = [f"- {r['topic'][3:]} {r['sample']}：{r['note']}"
+                 for r in rows if r["mismatch"] or r["status"]!="visible"]
+    notes += ("\n\n"+"\n".join(anomalies)) if anomalies else ""
+    path.write_text(f"# 申论盲评对账 {title}（{len(rows)} 卷）\n\n{notes}\n\n"
+                    f"## 整体对账\n\n{summary}\n\n## 分题汇总\n\n{subject_table(rows)}\n\n"
+                    f"## 逐卷明细\n\n{details_table(rows)}\n")
+    print(summary,flush=True)
+    return path,notes
+
+
+def update_overview(rows,report,notes):
+    old = archived_rows()
+    all_rows = old+rows
+    if len(rows)!=65 or len(all_rows)!=117 or len({(r["topic"],r["sample"]) for r in all_rows})!=117:
+        raise ValueError("Overview requires 52 archived and 65 newly graded unique samples")
+    overall = metrics_table([("r0002–r0005",old),("r0006–r0010",rows),("累计 117 卷",all_rows)])
+    header = ("## 五、117 份真卷盲评总览\n\n"
+              "[r0002–r0005 对账（52 卷）](./pipeline/reports/eval_r02_r05_report.md) · "
+              f"[r0006–r0010 对账（65 卷）](./pipeline/reports/{report.name})\n\n")
+    common = (notes+"\n\n"+overall+"\n\n### 两批累计分题汇总\n\n"+subject_table(all_rows)+
+              "\n\n小吴题题面满分 10 分，明列给分条件合计 8 分。本轮沿用明列项计分。"
+              "旧批次小雷异地扶贫 r0005 实际属于 W 市经济转型题，其老师分按 20 分量尺标注。\n")
+    readme = ROOT.parent/"README.md"
+    before = re.split(r"(?m)^## 五、",readme.read_text(),maxsplit=1)[0]
+    readme.write_text(before+header+common)
+    history = ROOT.parent/"DevHistory.md"
+    marker = "<!-- r06-r10-overview -->"
+    before = history.read_text().split(marker,1)[0].rstrip()
+    history.write_text(before+f"\n\n{marker}\n\n## {datetime.now():%Y-%m-%d %H:%M} · 迁移与 117 卷累计对账\n\n"
+                       f"管线迁入本目录。第二轮覆盖全部 13 题 r0006–r0010，"
+                       f"[逐卷报告](./pipeline/reports/{report.name})。\n\n"+common)
+    print(overall,flush=True)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    add_sample_arguments(parser)
+    parser.add_argument("--ocr-stage",action="store_true",help=argparse.SUPPRESS)
+    parser.add_argument("--lock-only",action="store_true")
+    parser.add_argument("--report-only",action="store_true")
+    parser.add_argument("--extract-only",action="store_true")
+    parser.add_argument("--update-overview",action="store_true")
+    args = parser.parse_args()
+    samples = selected_samples(args,DEFAULT_SAMPLES)
+    jobs = [(topic,sample) for topic in TOPICS for sample in samples]
+    TEACHER_CACHE.mkdir(parents=True,exist_ok=True)
+    lock = lock_blind_results(jobs)
+    if args.lock_only:
+        return
+    if args.ocr_stage:
+        teacher_ocr(jobs)
+        return
+    if not args.report_only:
+        child = [sys.executable,__file__,"--ocr-stage"]
+        for sample in samples:
+            child.extend(["--sample",sample])
+        subprocess.run(child,check=True)
+        with deepseek_client() as client,ThreadPoolExecutor(max_workers=5) as pool:
+            futures = {pool.submit(read_teacher,client,job):job for job in jobs}
+            records = {}
+            for future in as_completed(futures):
+                try:
+                    records[futures[future]] = future.result()
+                except Exception as error:
+                    print(f"Teacher read failed {futures[future]}: {error}",flush=True)
+            if len(records)!=len(jobs):
+                raise RuntimeError("Teacher extraction incomplete; rerun to use the successful cache")
+    else:
+        records = {(t,s):json.loads((TEACHER_CACHE/f"{t}_{s}.json").read_text()) for t,s in jobs}
+    if not args.extract_only:
+        rows = current_rows(records,jobs)
+        path,notes = make_report(rows,samples,lock)
+        if args.update_overview:
+            update_overview(rows,path,notes)
+
+
+if __name__=="__main__":
+    main()

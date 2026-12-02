@@ -1,0 +1,6 @@
+# Whitelist: only track Python programs in git
+*
+!.gitignore
+!*.py
+!pipeline/
+!pipeline/*.py
