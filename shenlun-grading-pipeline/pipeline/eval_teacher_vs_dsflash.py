@@ -286,6 +286,55 @@ def details_table(rows):
     return "\n".join(lines)
 
 
+
+def prior_batches():
+    return [
+        ("r0002–r0005", archived_rows()),
+        ("r0006–r0010", archived_rows(REPORTS/"eval_r06_r10_report.md",6,10)),
+        ("r0011–r0015", archived_rows(REPORTS/"eval_r11_r15_report.md",11,15)),
+    ]
+
+
+def rule_comparison(old, new):
+    a,b = metrics(old,True),metrics(new,True)
+    metrics_change = (
+        f"同题可比口径下，新批较旧批 MAE {b['mae']-a['mae']:+.2f} 分，"
+        f"Bias {b['bias']-a['bias']:+.2f} 分，±1 分内 {100*(b['within1']-a['within1']):+.1f} 个百分点，"
+        f"±2 分内 {100*(b['within2']-a['within2']):+.1f} 个百分点，"
+        f"Pearson r {b['pearson']-a['pearson']:+.3f}。")
+    lines = [
+        "## 旧规则与四轴新规则对照",
+        "",
+        "前三批旧规则覆盖 182 卷，第四批新规则覆盖 65 卷。新规则按党建术语、国家大政方针专业术语、日常政务民生实务设置三级松紧度。"
+        "两批使用不同样本，差值反映本次跨批观察，不能单独归因于提示词升级。",
+        "",
+        metrics_table([("前三批旧规则",old),("第四批新规则",new),("累计 247 卷",old+new)]),
+        "",
+        metrics_change,
+        "",
+        "下表使用同题可比卷。ΔBias 为新减旧，Δ|Bias| 小于零表示绝对偏差缩小。",
+        "",
+        "| 题目 | 旧可比数 | 新可比数 | 旧 Bias | 新 Bias | ΔBias | Δ｜Bias｜ |",
+        "|---|---:|---:|---:|---:|---:|---:|",
+    ]
+    gaps = []
+    for topic in TOPICS:
+        before = metrics([r for r in old if r["topic"]==topic],True)
+        after = metrics([r for r in new if r["topic"]==topic],True)
+        a,b = before["bias"],after["bias"]
+        change = b-a if a is not None and b is not None else None
+        magnitude = abs(b)-abs(a) if change is not None else None
+        if magnitude is not None:
+            gaps.append(magnitude)
+        lines.append(f"| {topic[3:]} | {before['count']} | {after['count']} | "
+                     f"{format_number(a,signed=True)} | {format_number(b,signed=True)} | "
+                     f"{format_number(change,signed=True)} | {format_number(magnitude,signed=True)} |")
+    smaller = sum(gap < -1e-10 for gap in gaps)
+    larger = sum(gap > 1e-10 for gap in gaps)
+    lines.extend(["",f"{len(gaps)} 道可比题中，绝对 Bias 缩小 {smaller} 题、扩大 {larger} 题、持平 {len(gaps)-smaller-larger} 题。"])
+    return "\n".join(lines)
+
+
 def make_report(rows,samples,lock):
     REPORTS.mkdir(exist_ok=True)
     slug, ending = (f"r{int(sample[1:]):02}" for sample in (samples[0],samples[-1]))
@@ -303,9 +352,13 @@ def make_report(rows,samples,lock):
     anomalies = [f"- {r['topic'][3:]} {r['sample']}：{r['note']}"
                  for r in rows if r["mismatch"] or r["status"]!="visible" or r["model"] is None]
     notes += ("\n\n"+"\n".join(anomalies)) if anomalies else ""
+    comparison = ""
+    if tuple(samples)==tuple(f"r{n:04d}" for n in range(16,21)):
+        old = [r for _,batch in prior_batches() for r in batch]
+        comparison = rule_comparison(old,rows)+"\n\n"
     path.write_text(f"# 申论盲评对账 {title}（{len(rows)} 卷）\n\n{notes}\n\n"
                     f"## 整体对账\n\n{summary}\n\n## 分题汇总\n\n{subject_table(rows)}\n\n"
-                    f"## 逐卷明细\n\n{details_table(rows)}\n")
+                    f"{comparison}## 逐卷明细\n\n{details_table(rows)}\n")
     print(summary,flush=True)
     return path,notes
 
@@ -330,10 +383,10 @@ def refresh_opinion(opinion, rows, latest):
 
     replace(r"^1\. \*\*Zero-Shot[^\n]*",
             f"1. **Zero-Shot 基线已打通盲评闭环，{clean['count']} 份同题可比卷的平均偏差为 `{bias} 分`**")
-    replace(r"^   - (?:在完全未看过|三批累计)[^\n]*",
-            f"   - 三批累计 {total} 卷，{clean['count']} 份同题可比卷的 **MAE 为 `{mae} 分`**，"
+    replace(r"^   - (?:在完全未看过|三批累计|四批累计)[^\n]*",
+            f"   - 四批累计 {total} 卷，{clean['count']} 份同题可比卷的 **MAE 为 `{mae} 分`**，"
             f"**`{clean['within2']:.1%}`** 的分差在 ±2 分内，Pearson r 为 **`{clean['pearson']:.3f}`**。"
-            f"第三批 {newest['count']} 份同题可比卷的 MAE 为 `{newest['mae']:.2f} 分`，"
+            f"第四批 {newest['count']} 份同题可比卷的 MAE 为 `{newest['mae']:.2f} 分`，"
             f"±2 分内一致率为 `{newest['within2']:.1%}`。")
     replace(r"^2\. \*\*(?:剩余|累计净)[^\n]*",
             f"2. **累计净 MAE 为 `{mae} 分`，题级误差仍与近义表达和评分松紧度有关**")
@@ -371,38 +424,41 @@ def refresh_opinion(opinion, rows, latest):
 
 
 def update_overview(rows,report,notes):
-    old = archived_rows()
-    second = archived_rows(REPORTS/"eval_r06_r10_report.md",6,10)
-    all_rows = old+second+rows
-    expected = {(t,f"r{n:04d}") for t in TOPICS for n in range(2,16)}
+    batches = prior_batches()
+    old = [r for _,batch in batches for r in batch]
+    all_rows = old+rows
+    expected = {(t,f"r{n:04d}") for t in TOPICS for n in range(2,21)}
     if len(rows)!=65 or len(all_rows)!=len(expected) or {(r["topic"],r["sample"]) for r in all_rows}!=expected:
-        raise ValueError("Overview requires 117 archived and 65 newly graded unique samples")
-    batches = [("r0002–r0005",old),("r0006–r0010",second),("r0011–r0015",rows)]
-    overall = metrics_table([*batches,("累计 182 卷",all_rows)])
+        raise ValueError("Overview requires 182 archived and 65 newly graded unique samples")
+    batches.append(("r0016–r0020",rows))
+    overall = metrics_table([*batches,("累计 247 卷",all_rows)])
     readme = ROOT.parent/"README.md"
     reports_link = os.path.relpath(REPORTS.resolve(),readme.resolve().parent)
-    links = " · ".join(f"[{label} 对账]({reports_link}/{name})" for label,name in (
-        (batches[0][0],"eval_r02_r05_report.md"),
-        (batches[1][0],"eval_r06_r10_report.md"),(batches[2][0],report.name)))
-    common = (notes+"\n\n"+overall+"\n\n#### 第三批分题汇总\n\n"+subject_table(rows)+
-              "\n\n#### 三批累计分题汇总\n\n"+subject_table(all_rows)+"\n")
+    names = ("eval_r02_r05_report.md","eval_r06_r10_report.md","eval_r11_r15_report.md",report.name)
+    links = " · ".join(f"[{label} 对账]({reports_link}/{name})"
+                       for (label,_),name in zip(batches,names,strict=True))
+    comparison = rule_comparison(old,rows).replace("## 旧规则", "#### 旧规则",1)
+    common = (notes+"\n\n"+comparison+"\n\n#### 四批统计\n\n"+overall+
+              "\n\n#### 第四批分题汇总\n\n"+subject_table(rows)+
+              "\n\n#### 四批累计分题汇总\n\n"+subject_table(all_rows)+"\n")
     content = readme.read_text()
     before = re.split(r"(?m)^## 五、",content,maxsplit=1)[0]
+    before = before.replace("**三轴高维判分**：", "**四轴高维判分**：按党建术语、国家大政方针专业术语、日常政务民生实务设置三级松紧度。")
     opinion = re.search(r"(?ms)^### 5\.2 .*?(?=^## |\Z)",content)
     if not opinion:
         raise ValueError("README section 5.2 could not be found")
     refreshed = refresh_opinion(opinion[0],all_rows,rows)
     remainder = content[opinion.end():]
-    readme.write_text(before+"## 五、182 份真卷（三批次）盲评对账与对评分的总体评估意见\n\n"
-                      "按 13 道题目的 r0002–r0015 独立盲评并汇总。"+links+
-                      "\n\n### 5.1 三批盲测与累计 182 卷核心对账指标\n\n"+common+
+    readme.write_text(before+"## 五、247 份真卷（四批次）盲评对账与对评分的总体评估意见\n\n"
+                      "按 13 道题目的 r0002–r0020 独立盲评并汇总。"+links+
+                      "\n\n### 5.1 旧规则、新规则与累计 247 卷核心对账指标\n\n"+common+
                       "\n---\n\n"+refreshed+remainder)
     history = ROOT.parent/"DevHistory.md"
-    marker = "<!-- r11-r15-overview -->"
+    marker = "<!-- r16-r20-overview -->"
     prefix = history.read_text().split(marker,1)[0].rstrip()
-    history.write_text(prefix+f"\n\n{marker}\n\n## {datetime.now():%Y-%m-%d %H:%M} · 第三轮验证与累计 182 卷\n\n"
-                       f"从归拢后的管线目录续跑，保留前两批 117 卷。{links}\n\n"+common)
-    print(overall,flush=True)
+    history.write_text(prefix+f"\n\n{marker}\n\n## {datetime.now():%Y-%m-%d %H:%M} · 第四轮盲评与累计 247 卷\n\n"
+                       f"续跑保留前三批 182 卷，第四批使用三级松紧准则。{links}\n\n"+common)
+    print(comparison,flush=True)
 
 
 def main():
