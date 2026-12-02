@@ -94,3 +94,8 @@ oneplus13-macos-droidvm-20261202/logs/*.json
 oneplus13-macos-droidvm-20261202/logs/*.ips
 oneplus13-macos-droidvm-20261202/logs/*.png
 !oneplus13-macos-droidvm-20261202/logs/wV_phone_restored_login.png
+!oneplus13-macos-droidvm-20261202/logs/wW_macos_27_2_finder_desktop.png
+!oneplus13-macos-droidvm-20261202/logs/wW_macos_27_2_spotlight.png
+!oneplus13-macos-droidvm-20261202/logs/wW_finder_window_live.png
+!oneplus13-macos-droidvm-20261202/logs/wW_terminal_shell.png
+!oneplus13-macos-droidvm-20261202/logs/wW_network_live_verified.png
