@@ -6,6 +6,7 @@ import json
 import hashlib
 import re
 import math
+import os
 from pathlib import Path
 import statistics
 import subprocess
@@ -38,9 +39,14 @@ def lock_blind_results(jobs):
         report = json.loads(json_path.read_text())
         grade,ocr = report["grade"],report["ocr"]
         maximum,rules = criteria(rubric_for(topic))
+        unscorable = (grade.get("status")=="unscorable" and grade["total_score"] is None
+                      and not grade["score_items"] and not report["segments"]
+                      and ocr.get("ocr_status")=="insufficient_resolution"
+                      and ocr.get("legibility_review",{}).get("legible") is False)
         if ((report["topic"],report["sample"])!=(topic,sample)
-            or grade["max_score"] != maximum
-            or type(grade["total_score"]) is not int
+            or grade["max_score"] != maximum):
+            raise ValueError(f"Invalid report metadata: {topic}/{sample}")
+        if not unscorable and (type(grade["total_score"]) is not int
             or [(row[0],row[2]) for row in grade["score_items"]] != [(n,cap) for n,cap,_ in rules]
             or any(type(p) is not int or not 0<=p<=cap for _,p,cap,_ in grade["score_items"])
             or min(maximum,sum(row[1] for row in grade["score_items"]))!=grade["total_score"]):
@@ -198,17 +204,17 @@ def current_rows(records,jobs):
         record = records[topic,sample]
         rows.append({"topic":topic,"sample":sample,"max":student["max_score"],
                      "teacher":record["score"],"model":student["total_score"],
-                     "note":record["note"],"status":record["status"],
+                     "note":record["note"] + ("；学生图分辨率不足，模型未评分"
+                                                if student["total_score"] is None else ""),
+                     "status":record["status"],
                      "mismatch":bool(record.get("rubric_mismatch") or record.get("coverage_mismatch"))})
     return rows
 
 
-def archived_rows():
-    if not OLDER_REPORT.exists():
-        return []
+def archived_rows(path=OLDER_REPORT, first=2, last=5):
     topics = {t[3:]:t for t in TOPICS}
     rows = []
-    for line in OLDER_REPORT.read_text().splitlines():
+    for line in path.read_text().splitlines():
         fields = [cell.strip() for cell in line.strip("|").split("|")]
         if len(fields)!=8 or not fields[0].isdigit():
             continue
@@ -216,17 +222,17 @@ def archived_rows():
         sample_id = re.fullmatch(r"\[(r\d+)\]\(.+\)",sample)[1]
         score = float(teacher) if teacher!="—" else None
         rows.append({"topic":topics[title],"sample":sample_id,"max":int(maximum),
-                     "teacher":score,"model":int(model),"note":note,
+                     "teacher":score,"model":int(model) if model!="—" else None,"note":note,
                      "status":"visible" if score is not None else "absent",
-                     "mismatch":"错题入档" in note})
-    expected = {(t,f"r{n:04d}") for t in TOPICS for n in range(2,6)}
+                     "mismatch": "错题入档" in note or "缺页配对" in note})
+    expected = {(t,f"r{n:04d}") for t in TOPICS for n in range(first,last+1)}
     if len(rows)!=len(expected) or {(r["topic"],r["sample"]) for r in rows}!=expected:
-        raise ValueError("Archived report does not contain the expected 52 unique rows")
+        raise ValueError(f"Archived report {path} does not contain the expected {len(expected)} unique rows")
     return rows
 
 
 def metrics(rows, comparable=False):
-    valid = [r for r in rows if r["teacher"] is not None and (not comparable or not r["mismatch"])]
+    valid = [r for r in rows if r["teacher"] is not None and r["model"] is not None and (not comparable or not r["mismatch"])]
     teachers, models = [r["teacher"] for r in valid],[r["model"] for r in valid]
     deltas = [m-t for t,m in zip(teachers,models,strict=True)]
     n = len(valid)
@@ -242,7 +248,7 @@ def metrics_table(batches):
     lines = ["| 批次 | 统计口径 | 有效对账 | MAE | Bias | ±1 分内 | ±2 分内 | Pearson r |",
              "|---|---|---:|---:|---:|---:|---:|---:|"]
     for label,rows in batches:
-        for comparable,scope in ((False,"有老师总分"),(True,"剔除错题与缺页配对")):
+        for comparable,scope in ((False,"双方均有分"),(True,"剔除错题与缺页配对")):
             stat = metrics(rows,comparable)
             pct = [f"{stat[key]:.1%}" if stat[key] is not None else "—" for key in ("within1","within2")]
             lines.append(f"| {label} | {scope} | {stat['count']}/{len(rows)} | "
@@ -269,12 +275,13 @@ def subject_table(rows):
 def details_table(rows):
     lines = ["| 序号 | 题目 | 样本 | 满分 | 老师评分 | DeepSeek-Flash 评分 | 分差 | 简注 |",
              "|---:|---|---|---:|---:|---:|---:|---|"]
+    outputs_link = os.path.relpath(REPORTS.resolve().parent / "pipeline" / "outputs", REPORTS.resolve()) if REPORTS.is_symlink() else "../outputs"
     for i,r in enumerate(rows,1):
         topic,sample,score,ds = r["topic"],r["sample"],r["teacher"],r["model"]
-        diff = ds-score if score is not None else None
+        diff = ds-score if score is not None and ds is not None else None
         note = r["note"].replace("|","\\|").replace("\n"," ")
-        lines.append(f"| {i} | {topic[3:]} | [{sample}](../outputs/{stem(topic,sample)}.png) | "
-                     f"{r['max']} | {teacher_text(score)} | {ds} | "
+        lines.append(f"| {i} | {topic[3:]} | [{sample}]({outputs_link}/{stem(topic,sample)}.png) | "
+                     f"{r['max']} | {teacher_text(score)} | {teacher_text(ds)} | "
                      f"{format_number(diff,0 if diff is None or diff==int(diff) else 1,True)} | {note} |")
     return "\n".join(lines)
 
@@ -288,12 +295,13 @@ def make_report(rows,samples,lock):
     absent = sum(r["status"]=="absent" for r in rows)
     uncertain = sum(r["status"]=="uncertain" for r in rows)
     mismatch = sum(r["mismatch"] for r in rows)
+    unscorable = sum(r["model"] is None for r in rows)
     locked_at = json.loads(lock.read_text())["locked_at"].replace("T"," ")
     notes = (f"本批 {len(rows)} 卷在 {locked_at} 校验成图、整数赋分和框坐标并锁定 SHA-256，之后独立提取老师总分。"
-             f"未标总分 {absent} 卷，待核 {uncertain} 卷，确认错题或缺页配对 {mismatch} 卷。"
-             "误差统计使用有明确老师总分的记录，另列同题可比口径。Pearson r 为未归一化的原始分相关系数。")
+             f"教师未标总分 {absent} 卷，待核 {uncertain} 卷，模型无法评分 {unscorable} 卷，确认错题或缺页配对 {mismatch} 卷。"
+             "误差统计使用双方均有明确分数的记录，另列同题可比口径。Pearson r 为未归一化的原始分相关系数。")
     anomalies = [f"- {r['topic'][3:]} {r['sample']}：{r['note']}"
-                 for r in rows if r["mismatch"] or r["status"]!="visible"]
+                 for r in rows if r["mismatch"] or r["status"]!="visible" or r["model"] is None]
     notes += ("\n\n"+"\n".join(anomalies)) if anomalies else ""
     path.write_text(f"# 申论盲评对账 {title}（{len(rows)} 卷）\n\n{notes}\n\n"
                     f"## 整体对账\n\n{summary}\n\n## 分题汇总\n\n{subject_table(rows)}\n\n"
@@ -302,27 +310,98 @@ def make_report(rows,samples,lock):
     return path,notes
 
 
+def refresh_opinion(opinion, rows, latest):
+    clean = metrics(rows,True)
+    newest = metrics(latest,True)
+    total = len(rows)
+    bias, mae = format_number(clean["bias"],signed=True),format_number(clean["mae"])
+    anomalies = [r for r in rows if r["teacher"] is None or r["model"] is None or r["mismatch"]]
+    wrong = [r for r in rows if r["mismatch"] and "错题入档" in r["note"]]
+    coverage = [r for r in rows if r["mismatch"] and "缺页配对" in r["note"]]
+    missing = [r for r in rows if r["status"]=="absent"]
+    uncertain = [r for r in rows if r["status"]=="uncertain"]
+    topic = {t:metrics([r for r in rows if r["topic"]==t],True) for t in TOPICS}
+
+    def replace(pattern,value):
+        nonlocal opinion
+        opinion, count = re.subn(pattern,lambda _:value,opinion,count=1,flags=re.M)
+        if count!=1:
+            raise ValueError(f"README 5.2 heading or paragraph not found: {pattern}")
+
+    replace(r"^1\. \*\*Zero-Shot[^\n]*",
+            f"1. **Zero-Shot 基线已打通盲评闭环，{clean['count']} 份同题可比卷的平均偏差为 `{bias} 分`**")
+    replace(r"^   - (?:在完全未看过|三批累计)[^\n]*",
+            f"   - 三批累计 {total} 卷，{clean['count']} 份同题可比卷的 **MAE 为 `{mae} 分`**，"
+            f"**`{clean['within2']:.1%}`** 的分差在 ±2 分内，Pearson r 为 **`{clean['pearson']:.3f}`**。"
+            f"第三批 {newest['count']} 份同题可比卷的 MAE 为 `{newest['mae']:.2f} 分`，"
+            f"±2 分内一致率为 `{newest['within2']:.1%}`。")
+    replace(r"^2\. \*\*(?:剩余|累计净)[^\n]*",
+            f"2. **累计净 MAE 为 `{mae} 分`，题级误差仍与近义表达和评分松紧度有关**")
+    replace(r"^   - (?:观察 [^\n]*累计分题|\d+ 卷累计的同题可比分数)[^\n]*",
+            f"   - {total} 卷累计的同题可比分数显示，各题存在方向不同的偏差，全局偏差为 `{bias} 分`。")
+    replace(r"^     - (?:\*\*导氮严卡|《07_L省政治引领》)[^\n]*",
+            f"     - 《07_L省政治引领》的同题 Bias 为 `{topic['07_L省政治引领']['bias']:+.2f}`。"
+            "此前抽查发现，老师对规范政治词的要求比模型对近义表达的处理更严格。")
+    replace(r"^     - (?:\*\*导氮实操|《19_N市惠企》)[^\n]*",
+            f"     - 《19_N市惠企》与《14_窑洞修复》的同题 Bias 分别为 "
+            f"`{topic['19_N市惠企']['bias']:+.2f}` 和 `{topic['14_窑洞修复']['bias']:+.2f}`。"
+            "题级评估仍需对照实际踩点和扣分尺度。")
+    replace(r"^3\. \*\*历史数据[^\n]*",
+            f"3. **历史数据存在错题入档、缺页配对、漏标总分及规则缺项。"
+            f"累计 {total} 卷中有 {len(anomalies)} 卷无法纳入同题可比统计（{len(anomalies)/total:.1%}）**")
+
+    def listing(group):
+        return "、".join(f"`{r['topic']} / {r['sample']}`" for r in group) or "无"
+
+    replace(r"^   - \*\*错题入档[^\n]*",
+            f"   - **错题入档（{len(wrong)} 卷）**：{listing(wrong)}。")
+    replace(r"^   - \*\*学生与教师图缺页配对[^\n]*",
+            f"   - **学生与教师图缺页配对（{len(coverage)} 卷）**：{listing(coverage)}。")
+    replace(r"^   - \*\*老师漏标总分[^\n]*",
+            f"   - **老师漏标总分（{len(missing)} 卷）**：{listing(missing)}。"
+            + (f"另有待核 {len(uncertain)} 卷：{listing(uncertain)}。" if uncertain else ""))
+    model_missing = [r for r in rows if r["model"] is None]
+    if model_missing:
+        detail = f"   - **学生图无法评分（{len(model_missing)} 卷）**：{listing(model_missing)}。\n"
+        opinion = re.sub(r"(?m)^   - \*\*学生图无法评分[^\n]*\n","",opinion)
+        opinion = opinion.replace("   - **PDF 赋分细则残缺**",detail+"   - **PDF 赋分细则残缺**",1)
+    opinion = re.sub(r"将净 MAE 从 `[0-9.]+`",f"将净 MAE 从 `{mae}`",opinion)
+    opinion = re.sub(r"上述约 `[0-9.]+%`",f"上述约 `{len(anomalies)/total:.1%}`",opinion)
+    return opinion
+
+
 def update_overview(rows,report,notes):
     old = archived_rows()
-    all_rows = old+rows
-    if len(rows)!=65 or len(all_rows)!=117 or len({(r["topic"],r["sample"]) for r in all_rows})!=117:
-        raise ValueError("Overview requires 52 archived and 65 newly graded unique samples")
-    overall = metrics_table([("r0002–r0005",old),("r0006–r0010",rows),("累计 117 卷",all_rows)])
-    header = ("## 五、117 份真卷盲评总览\n\n"
-              "[r0002–r0005 对账（52 卷）](./pipeline/reports/eval_r02_r05_report.md) · "
-              f"[r0006–r0010 对账（65 卷）](./pipeline/reports/{report.name})\n\n")
-    common = (notes+"\n\n"+overall+"\n\n### 两批累计分题汇总\n\n"+subject_table(all_rows)+
-              "\n\n小吴题题面满分 10 分，明列给分条件合计 8 分。本轮沿用明列项计分。"
-              "旧批次小雷异地扶贫 r0005 实际属于 W 市经济转型题，其老师分按 20 分量尺标注。\n")
+    second = archived_rows(REPORTS/"eval_r06_r10_report.md",6,10)
+    all_rows = old+second+rows
+    expected = {(t,f"r{n:04d}") for t in TOPICS for n in range(2,16)}
+    if len(rows)!=65 or len(all_rows)!=len(expected) or {(r["topic"],r["sample"]) for r in all_rows}!=expected:
+        raise ValueError("Overview requires 117 archived and 65 newly graded unique samples")
+    batches = [("r0002–r0005",old),("r0006–r0010",second),("r0011–r0015",rows)]
+    overall = metrics_table([*batches,("累计 182 卷",all_rows)])
     readme = ROOT.parent/"README.md"
-    before = re.split(r"(?m)^## 五、",readme.read_text(),maxsplit=1)[0]
-    readme.write_text(before+header+common)
+    reports_link = os.path.relpath(REPORTS.resolve(),readme.resolve().parent)
+    links = " · ".join(f"[{label} 对账]({reports_link}/{name})" for label,name in (
+        (batches[0][0],"eval_r02_r05_report.md"),
+        (batches[1][0],"eval_r06_r10_report.md"),(batches[2][0],report.name)))
+    common = (notes+"\n\n"+overall+"\n\n#### 第三批分题汇总\n\n"+subject_table(rows)+
+              "\n\n#### 三批累计分题汇总\n\n"+subject_table(all_rows)+"\n")
+    content = readme.read_text()
+    before = re.split(r"(?m)^## 五、",content,maxsplit=1)[0]
+    opinion = re.search(r"(?ms)^### 5\.2 .*?(?=^## |\Z)",content)
+    if not opinion:
+        raise ValueError("README section 5.2 could not be found")
+    refreshed = refresh_opinion(opinion[0],all_rows,rows)
+    remainder = content[opinion.end():]
+    readme.write_text(before+"## 五、182 份真卷（三批次）盲评对账与对评分的总体评估意见\n\n"
+                      "按 13 道题目的 r0002–r0015 独立盲评并汇总。"+links+
+                      "\n\n### 5.1 三批盲测与累计 182 卷核心对账指标\n\n"+common+
+                      "\n---\n\n"+refreshed+remainder)
     history = ROOT.parent/"DevHistory.md"
-    marker = "<!-- r06-r10-overview -->"
-    before = history.read_text().split(marker,1)[0].rstrip()
-    history.write_text(before+f"\n\n{marker}\n\n## {datetime.now():%Y-%m-%d %H:%M} · 迁移与 117 卷累计对账\n\n"
-                       f"管线迁入本目录。第二轮覆盖全部 13 题 r0006–r0010，"
-                       f"[逐卷报告](./pipeline/reports/{report.name})。\n\n"+common)
+    marker = "<!-- r11-r15-overview -->"
+    prefix = history.read_text().split(marker,1)[0].rstrip()
+    history.write_text(prefix+f"\n\n{marker}\n\n## {datetime.now():%Y-%m-%d %H:%M} · 第三轮验证与累计 182 卷\n\n"
+                       f"从归拢后的管线目录续跑，保留前两批 117 卷。{links}\n\n"+common)
     print(overall,flush=True)
 
 

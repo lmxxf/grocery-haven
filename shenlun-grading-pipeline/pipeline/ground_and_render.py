@@ -180,7 +180,7 @@ def render(image, ocr, grade, segments, title, path):
                 cursor += 39
             cursor += 10
     draw.rounded_rectangle((2084, 120, 2352, 262), radius=15, fill="white", outline=RED, width=3)
-    draw.text((2108, 121), str(grade["total_score"]), font=score, fill=RED)
+    draw.text((2108, 121), ("—" if grade["total_score"] is None else str(grade["total_score"])), font=score, fill=RED)
     draw.line((2108, 239, 2210, 224), fill=RED, width=4)
     draw.line((2110, 247, 2212, 232), fill=RED, width=3)
     draw.text((2230, 199), f'/ {grade["max_score"]} 分', font=body, fill=RED)

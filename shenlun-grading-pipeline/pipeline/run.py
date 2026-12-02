@@ -10,9 +10,9 @@ import subprocess
 import sys
 from time import perf_counter
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 
-from grader import MODEL, calibrate, criteria, deepseek_client, grade
+from grader import MODEL, calibrate, criteria, deepseek_client, grade, request
 from ground_and_render import locate, render
 from vision_ocr import OCR, align_lines, write_json
 
@@ -120,7 +120,24 @@ def ocr_stage(jobs):
             try:
                 pages.append(engine.recognize(image))
             except ValueError as error:
-                raise ValueError(f"{topic}/{sample}/{p.name}: {error}") from error
+                if len(paths) != 1 or min(image.size)>=250:
+                    raise ValueError(f"{topic}/{sample}/{p.name}: {error}") from error
+                diagnostics = []
+                for scale in (3,6):
+                    large = image.resize((image.width*scale,image.height*scale),Image.Resampling.LANCZOS)
+                    enhanced = ImageOps.autocontrast(large).filter(ImageFilter.UnsharpMask(
+                        radius=scale,percent=180,threshold=2))
+                    try:
+                        _, probe = engine.recognize(enhanced)
+                        diagnostics.append(sum(len(line["chars"]) for line in probe["lines"]))
+                    except ValueError:
+                        diagnostics.append(0)
+                if max(diagnostics)>=12:
+                    raise ValueError(f"{topic}/{sample}: enhanced OCR has text; inspect the original before scoring")
+                pages.append((image,{"lines":[],"image_size":list(image.size),
+                                     "coordinate_space":"original_pixels",
+                                     "ocr_status":"insufficient_resolution",
+                                     "enhanced_character_counts":diagnostics,"device":engine.device}))
         if len(pages) == 1:
             deskewed, raw = pages[0]
         else:
@@ -159,26 +176,44 @@ def finish(client, topic, sample):
     with Image.open(cached.with_suffix(".png")) as source:
         image = source.convert("RGB")
     raw = local["raw"]
-    started = perf_counter()
-    cal_path = CACHE / (name + ".calibration.json")
-    cal = json.loads(cal_path.read_text()) if cal_path.exists() else {}
-    if cal.get("signature") == local["signature"]:
-        ocr, cal_seconds = cal["ocr"], cal["seconds"]
-    else:
-        for attempt in range(3):
-            try:
-                ocr = align_lines(raw,calibrate(client,image,raw["lines"]))
-                break
-            except (ValueError,KeyError,TypeError) as error:
-                if attempt == 2:
-                    raise
-                print(f"Calibration retry {topic}/{sample}: {error}",flush=True)
+    if raw.get("ocr_status") == "insufficient_resolution":
+        started = perf_counter()
+        enlarged = image.resize((image.width*6,image.height*6),Image.Resampling.LANCZOS)
+        evidence = request(client,
+            '只判断这张低分辨率答卷的手写字迹能否可靠识读。不要补写、不要依据上下文猜测。'
+            '如果多数文字无法逐字辨读，返回 {"legible":false,"reason":"简述原因"}；可可靠识读时 legible 为 true。',
+            enlarged)
+        if evidence.get("legible") is not False:
+            raise ValueError(f"{topic}/{sample}: cloud legibility review did not confirm unreadability")
+        ocr = {**raw,"answer_region_bbox":[0,0,image.width,image.height],"legibility_review":evidence}
+        result = {"status":"unscorable","total_score":None,"max_score":criteria(rubric_for(topic))[0],
+                  "score_items":[],"red_items":[],"green_spans":[],
+                  "overall_eval":[f"学生图仅 {image.width} × {image.height} 像素，手写内容无法可靠辨读。"],
+                  "score_breakdown":"未给分。","diagnosis":"需原始清晰学生图才能完成评分和画框。"}
         cal_seconds = perf_counter()-started
-        write_json(cal_path,{"signature":local["signature"],"ocr":ocr,"seconds":cal_seconds})
-    start = perf_counter()
-    result = grade(client,rubric_for(topic),ocr["lines"])
-    scored = perf_counter()
-    segments = locate(ocr["lines"],result)
+        start = scored = perf_counter()
+        segments = []
+    else:
+        started = perf_counter()
+        cal_path = CACHE / (name + ".calibration.json")
+        cal = json.loads(cal_path.read_text()) if cal_path.exists() else {}
+        if cal.get("signature") == local["signature"]:
+            ocr, cal_seconds = cal["ocr"], cal["seconds"]
+        else:
+            for attempt in range(3):
+                try:
+                    ocr = align_lines(raw,calibrate(client,image,raw["lines"]))
+                    break
+                except (ValueError,KeyError,TypeError) as error:
+                    if attempt == 2:
+                        raise
+                    print(f"Calibration retry {topic}/{sample}: {error}",flush=True)
+            cal_seconds = perf_counter()-started
+            write_json(cal_path,{"signature":local["signature"],"ocr":ocr,"seconds":cal_seconds})
+        start = perf_counter()
+        result = grade(client,rubric_for(topic),ocr["lines"])
+        scored = perf_counter()
+        segments = locate(ocr["lines"],result)
     out = OUTPUTS / name
     size = render(image,ocr,result,segments,f"{topic[3:]} · {sample} · DeepSeek Flash",out.with_suffix(".png"))
     timing = {"ocr":local["seconds"],"calibration":cal_seconds,
