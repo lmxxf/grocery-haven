@@ -71,3 +71,26 @@ icalens-v3-exp2-cot-navigation-20261117/traces/
 # hongguo-manju-noad (single >100MB APK stays local; split <45MB parts in apk_parts/ are tracked in git)
 hongguo-manju-noad-20261128/*.apk
 hongguo-manju-noad-20261128/.apksigner_cache/
+
+# oneplus13-macos-droidvm-20261202 (heavy IPSW/APFS images, toolchains, cloned upstream repos & APKs stay local)
+oneplus13-macos-droidvm-20261202/macos/
+oneplus13-macos-droidvm-20261202/host-phone/repos/
+oneplus13-macos-droidvm-20261202/host-phone/downloads/
+oneplus13-macos-droidvm-20261202/host-phone/built-kmods/.work/
+oneplus13-macos-droidvm-20261202/host-phone/runtime-a15/graphics/cpu-metal/
+oneplus13-macos-droidvm-20261202/**/*.apk
+oneplus13-macos-droidvm-20261202/**/*.img
+oneplus13-macos-droidvm-20261202/**/*.raw
+oneplus13-macos-droidvm-20261202/**/*.dmg
+oneplus13-macos-droidvm-20261202/**/*.aea
+oneplus13-macos-droidvm-20261202/**/*.bin
+oneplus13-macos-droidvm-20261202/**/*.fd
+oneplus13-macos-droidvm-20261202/**/*.dtb
+oneplus13-macos-droidvm-20261202/**/*.tar.*
+oneplus13-macos-droidvm-20261202/**/*.zip
+oneplus13-macos-droidvm-20261202/**/*.log
+oneplus13-macos-droidvm-20261202/logs/*.txt
+oneplus13-macos-droidvm-20261202/logs/*.json
+oneplus13-macos-droidvm-20261202/logs/*.ips
+oneplus13-macos-droidvm-20261202/logs/*.png
+!oneplus13-macos-droidvm-20261202/logs/wV_phone_restored_login.png

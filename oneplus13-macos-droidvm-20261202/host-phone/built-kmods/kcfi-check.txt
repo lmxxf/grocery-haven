@@ -1,0 +1,38 @@
+cfi/reserve.o alloc_contig_pages 0xb4427d90 OK
+cfi/reserve.o alloc_contig_range 0x71e54f27 OK
+cfi/reserve.o delayed_work_timer_fn 0x91b4a83a OK
+cfi/reserve.o drain_all_pages 0x5ca323b9 OK
+cfi/reserve.o drop_slab 0xa540670c OK
+cfi/reserve.o folio_isolate_lru 0xa6acf117 OK
+cfi/reserve.o get_pfnblock_flags_mask 0xc9856b7f OK
+cfi/reserve.o kallsyms_lookup_name 0xaa7e236f OK
+cfi/reserve.o lru_add_drain_all 0xa540670c OK
+cfi/reserve.o mem_cgroup_from_task 0xeb76f90e OK
+cfi/reserve.o noop_llseek 0xe61887de OK
+cfi/reserve.o prep_compound_page 0xa1c9a8cb OK
+cfi/reserve.o reclaim_pages 0xe521311f OK
+cfi/reserve.o set_pageblock_migratetype 0x47c1a187 OK
+cfi/reserve.o static_key_disable 0x59828db8 OK
+cfi/reserve.o static_key_enable 0x59828db8 OK
+cfi/reserve.o try_to_free_mem_cgroup_pages 0x1f851cce OK
+cfi/reserve.o walk_system_ram_range 0x60861d4d OK
+cfi/share.o __fput_sync 0x254e9702 OK
+cfi/share.o delayed_work_timer_fn 0x91b4a83a OK
+cfi/share.o gunyah_rm_get 0x96d35cb2 OK
+cfi/share.o gunyah_rm_get_vmid 0xcc771e07 OK
+cfi/share.o gunyah_rm_mem_reclaim 0x0d0e9504 OK
+cfi/share.o gunyah_rm_mem_share 0x0d0e9504 OK
+cfi/share.o gunyah_rm_put 0xbe645776 OK
+gh_hugepage_reserve init_module do_one_initcall 0x36b1c5a6 OK
+gh_hugepage_reserve cleanup_module __arm64_sys_delete_module 0xa540670c OK
+gh_hugepage_reserve gh_serve_entry pre_handler_kretprobe 0x8078be15 OK
+gh_hugepage_reserve gh_serve_ret __kretprobe_trampoline_handler 0x8078be15 OK
+gh_hugepage_reserve gh_vm_create_pre kprobe_breakpoint_handler 0xa6be5dd9 OK
+gh_hugepage_reserve gh_vm_destroy_pre kprobe_breakpoint_handler 0xa6be5dd9 OK
+gh_hugepage_reserve gh_vm_reclaim_pre kprobe_breakpoint_handler 0xa6be5dd9 OK
+gh_hugepage_reserve gh_process_exit_cb __traceiter_sched_process_exit 0x389e96a6 OK
+gh_hugepage_reserve gh_alloc_flags_cma_adjust __traceiter_android_vh_alloc_flags_cma_adjust 0xc45a2e1b OK
+gunyah_host_share init_module do_one_initcall 0x36b1c5a6 OK
+gunyah_host_share cleanup_module __arm64_sys_delete_module 0xa540670c OK
+udmabuf init_module do_one_initcall 0x36b1c5a6 OK
+udmabuf cleanup_module __arm64_sys_delete_module 0xa540670c OK

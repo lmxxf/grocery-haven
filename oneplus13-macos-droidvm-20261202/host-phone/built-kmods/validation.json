@@ -1,0 +1,102 @@
+{
+  "gh_hugepage_reserve": {
+    "sha256": "60c544c1db361acaf76f38390857c878b82c3fed90b4e82af0f735a098fec047",
+    "bytes": 599744,
+    "versions": 73,
+    "system_dlkm_crosschecks": 55,
+    "missing_stock_named_layouts": [
+      "STRUCT gh_adjust_ctx",
+      "STRUCT gh_intake_budget",
+      "STRUCT gh_kapi",
+      "STRUCT gh_owner",
+      "STRUCT gh_owner_row",
+      "STRUCT gh_owner_stats",
+      "STRUCT gh_pinprobe_range",
+      "STRUCT gh_pool_stats",
+      "STRUCT gh_purge_log",
+      "STRUCT gh_purge_rec",
+      "STRUCT gh_ram_range",
+      "STRUCT gh_ram_walk_ctx",
+      "STRUCT gh_slist",
+      "STRUCT gh_slot",
+      "STRUCT gh_targets"
+    ],
+    "matching_named_layouts": 354,
+    "distinct_relocations": [
+      "R_AARCH64_ABS32",
+      "R_AARCH64_ABS64",
+      "R_AARCH64_ADD_ABS_LO12_NC",
+      "R_AARCH64_ADR_PREL_PG_HI21",
+      "R_AARCH64_CALL26",
+      "R_AARCH64_LDST32_ABS_LO12_NC",
+      "R_AARCH64_LDST64_ABS_LO12_NC",
+      "R_AARCH64_LDST8_ABS_LO12_NC",
+      "R_AARCH64_PREL32",
+      "R_AARCH64_PREL64"
+    ],
+    "relocation_types_absent_in_sample_stock_module": [
+      "R_AARCH64_ABS32",
+      "R_AARCH64_LDST32_ABS_LO12_NC",
+      "R_AARCH64_LDST64_ABS_LO12_NC",
+      "R_AARCH64_PREL64"
+    ]
+  },
+  "gunyah_host_share": {
+    "sha256": "f64e2fbef45a77fc26c4773f986631bf628b1e9aa43bb5905f2ca2a9f2ae296e",
+    "bytes": 263280,
+    "versions": 52,
+    "system_dlkm_crosschecks": 40,
+    "missing_stock_named_layouts": [
+      "STRUCT ghsm_map",
+      "STRUCT ghsm_share_blob",
+      "STRUCT ghsm_share_dmabuf",
+      "STRUCT ghsm_unshare_blob"
+    ],
+    "matching_named_layouts": 277,
+    "distinct_relocations": [
+      "R_AARCH64_ABS32",
+      "R_AARCH64_ABS64",
+      "R_AARCH64_ADD_ABS_LO12_NC",
+      "R_AARCH64_ADR_PREL_PG_HI21",
+      "R_AARCH64_CALL26",
+      "R_AARCH64_LDST32_ABS_LO12_NC",
+      "R_AARCH64_LDST64_ABS_LO12_NC",
+      "R_AARCH64_PREL32"
+    ],
+    "relocation_types_absent_in_sample_stock_module": [
+      "R_AARCH64_ABS32",
+      "R_AARCH64_LDST32_ABS_LO12_NC",
+      "R_AARCH64_LDST64_ABS_LO12_NC"
+    ]
+  },
+  "udmabuf": {
+    "sha256": "165a4e4ec518af1177339339a61becaf36bb6dabc57a326934f6f9ca401e3ed4",
+    "bytes": 259176,
+    "versions": 37,
+    "system_dlkm_crosschecks": 25,
+    "missing_stock_named_layouts": [
+      "STRUCT udmabuf",
+      "STRUCT udmabuf_create",
+      "STRUCT udmabuf_create_item",
+      "STRUCT udmabuf_create_list"
+    ],
+    "matching_named_layouts": 369,
+    "distinct_relocations": [
+      "R_AARCH64_ABS32",
+      "R_AARCH64_ABS64",
+      "R_AARCH64_ADD_ABS_LO12_NC",
+      "R_AARCH64_ADR_PREL_PG_HI21",
+      "R_AARCH64_CALL26",
+      "R_AARCH64_LDST32_ABS_LO12_NC",
+      "R_AARCH64_LDST64_ABS_LO12_NC",
+      "R_AARCH64_PREL32",
+      "R_AARCH64_PREL64"
+    ],
+    "relocation_types_absent_in_sample_stock_module": [
+      "R_AARCH64_ABS32",
+      "R_AARCH64_LDST32_ABS_LO12_NC",
+      "R_AARCH64_LDST64_ABS_LO12_NC",
+      "R_AARCH64_PREL64"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+kapi_check: kernel 6.6.66 (0x060642), BTF downloads/oneplus13-kabi/vmlinux.btf
+  alloc_contig_pages               OK    page*(ulong,uint,int,nodemask_t*)
+  alloc_contig_range               OK    int(ulong,ulong,uint,uint)
+  prep_compound_page               OK    void(page*,uint)
+  folio_isolate_lru                OK    bool(folio*)
+  reclaim_pages                    OK    ulong(list_head*,bool)
+  lru_add_drain_all                OK    void(void)
+  drop_slab                        OK    void(void)
+  drain_all_pages                  OK    void(zone*)
+  set_pageblock_migratetype        OK    void(page*,int)
+  get_pfnblock_flags_mask          OK    ulong(page*,ulong,ulong)
+  mem_cgroup_from_task             OK    mem_cgroup*(task_struct*)
+  try_to_free_mem_cgroup_pages     OK    ulong(mem_cgroup*,ulong,uint,uint)
+  android_vh_free_one_page_bypass  not BTF-checkable (hook, runtime-registered by name)
+  static_key_enable                OK    void(static_key*)
+  static_key_disable               OK    void(static_key*)
+  kallsyms_lookup_name             MISMATCH exp ulong(char*) got ulong(uchar*) -> DISABLE
+  android_vh_alloc_flags_cma_adjust not BTF-checkable (hook, runtime-registered by name)
+  android_vh_calc_alloc_flags      no table row for this kver - skip
+kapi_check: MIGRATE_CMA=3
+kapi_check: 1 symbol(s) flagged for disable_kapi

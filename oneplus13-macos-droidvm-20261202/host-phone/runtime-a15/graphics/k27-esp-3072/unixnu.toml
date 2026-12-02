@@ -1,0 +1,15 @@
+version = 1
+[boot]
+timeout = 20
+default = "xnu"
+[kits]
+autoload = false
+[[driver]]
+path = "Payloads/DarwinBoot.efi"
+[[entry]]
+id = "xnu"
+title = "DroidVM: macOS 14.6.1 (23G93) on the DroidVM kernel"
+type = "xnu"
+path = "Payloads/kernel.macho"
+initrd = "Payloads/scratch-data.img"
+args = "debug=0x14e kt_fixed_zones=120 -no_slto_panic ml-timeout-lock-panic-scale=40 tlto_us=0 -apfs_shared_datavolume offline-apfs-load=1 offline-hid-input=1 offline-hid-home=1 sheng-touch-hid=1 offline-key-events=1 sheng-aks=1 sheng-aks-sls=3 sheng-smp=1 droidvm-monitor=1000 droidvm-data-persist=2 owner-staged-apps=1 droidvm-disable-jobs=com.apple.watchdogd,com.apple.identityservicesd,com.apple.locationd,com.apple.CommCenter mac-amfi-launch-permissive=1 malloc-ranges-off=1 arm64_maxoffset=0x7FFE000000 ml-timeout-lock-scale=40 ml-timeout-debug-ack-scale=100 droidvm-timebase-hz=24000000 vm_compression_limit=1572864 rootauth=0 -v"

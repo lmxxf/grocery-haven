@@ -1,0 +1,6 @@
+id=gh-hugepage-reserve
+name=Gunyah Hugepage Reserve (OnePlus 13)
+version=oneplus13-6.6.66
+versionCode=1
+author=Droid-VM
+description=Manual loading only. Checked against the OnePlus 6.6.66 4k kernel.

@@ -1,0 +1,2690 @@
+{
+  "cohorts": {
+    "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": 96,
+    "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": 209,
+    "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": 190
+  },
+  "crc_symbols_per_cohort": {
+    "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": 1675,
+    "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": 3069,
+    "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": 1986
+  },
+  "modules": {
+    "gh_hugepage_reserve": {
+      "inventory": {
+        "elf": [
+          "Class:                             ELF64",
+          "Data:                              2's complement, little endian",
+          "Type:                              REL (Relocatable file)",
+          "Machine:                           AArch64",
+          "Flags:                             0x0"
+        ],
+        "gnu_notes": "Displaying notes found in: .note.Linux\n  Owner                Data size \tDescription\n  Linux                0x00000001\tOPEN\n   description data: 00 \n  Linux                0x00000004\tfunc\n   description data: 00 00 00 00 \n\nDisplaying notes found in: .note.gnu.build-id\n  Owner                Data size \tDescription\n  GNU                  0x00000014\tNT_GNU_BUILD_ID (unique build ID bitstring)\n    Build ID: d9454fc1998fbf1140cce63544f88b708d1a3e09\n\nDisplaying notes found in: .note.gnu.property\n  Owner                Data size \tDescription\n  GNU                  0x00000010\tNT_GNU_PROPERTY_TYPE_0\n      Properties: AArch64 feature: PAC",
+        "kcfi_typeids": {
+          "delayed_work_timer_fn": "0000000091b4a83a",
+          "noop_llseek": "00000000e61887de"
+        },
+        "relocations": {
+          "R_AARCH64_ABS32": 6730,
+          "R_AARCH64_ABS64": 1906,
+          "R_AARCH64_ADD_ABS_LO12_NC": 586,
+          "R_AARCH64_ADR_PREL_PG_HI21": 1411,
+          "R_AARCH64_CALL26": 552,
+          "R_AARCH64_LDST32_ABS_LO12_NC": 510,
+          "R_AARCH64_LDST64_ABS_LO12_NC": 479,
+          "R_AARCH64_LDST8_ABS_LO12_NC": 75,
+          "R_AARCH64_PREL32": 186,
+          "R_AARCH64_PREL64": 4
+        },
+        "sections": {
+          ".BTF": "PROGBITS",
+          ".altinstructions": "PROGBITS",
+          ".bss": "NOBITS",
+          ".comment": "PROGBITS",
+          ".data": "PROGBITS",
+          ".data..once": "PROGBITS",
+          ".debug_abbrev": "PROGBITS",
+          ".debug_addr": "PROGBITS",
+          ".debug_info": "PROGBITS",
+          ".debug_line": "PROGBITS",
+          ".debug_line_str": "PROGBITS",
+          ".debug_loclists": "PROGBITS",
+          ".debug_rnglists": "PROGBITS",
+          ".debug_str": "PROGBITS",
+          ".debug_str_offsets": "PROGBITS",
+          ".exit.data": "PROGBITS",
+          ".exit.text": "PROGBITS",
+          ".gnu.linkonce.this_module": "PROGBITS",
+          ".hyp.bss": "PROGBITS",
+          ".hyp.data": "PROGBITS",
+          ".hyp.event_ids": "PROGBITS",
+          ".hyp.rodata": "PROGBITS",
+          ".hyp.text": "PROGBITS",
+          ".init.data": "PROGBITS",
+          ".init.eh_frame": "PROGBITS",
+          ".init.plt": "PROGBITS",
+          ".init.text": "PROGBITS",
+          ".llvm_addrsig": "LOOS+0xfff4c03",
+          ".modinfo": "PROGBITS",
+          ".note.GNU-stack": "PROGBITS",
+          ".note.Linux": "NOTE",
+          ".note.gnu.build-id": "NOTE",
+          ".note.gnu.property": "NOTE",
+          ".plt": "PROGBITS",
+          ".rela.altinstructions": "RELA",
+          ".rela.data": "RELA",
+          ".rela.debug_addr": "RELA",
+          ".rela.debug_info": "RELA",
+          ".rela.debug_line": "RELA",
+          ".rela.debug_str_offsets": "RELA",
+          ".rela.exit.data": "RELA",
+          ".rela.exit.text": "RELA",
+          ".rela.gnu.linkonce.this_module": "RELA",
+          ".rela.init.data": "RELA",
+          ".rela.init.eh_frame": "RELA",
+          ".rela.init.text": "RELA",
+          ".rela.rodata": "RELA",
+          ".rela.text": "RELA",
+          ".rela__bug_table": "RELA",
+          ".rela__jump_table": "RELA",
+          ".rela__param": "RELA",
+          ".rodata": "PROGBITS",
+          ".rodata.str": "PROGBITS",
+          ".rodata.str1.1": "PROGBITS",
+          ".shstrtab": "STRTAB",
+          ".strtab": "STRTAB",
+          ".symtab": "SYMTAB",
+          ".text": "PROGBITS",
+          ".text.ftrace_trampoline": "PROGBITS",
+          "NULL": "0000000000000000",
+          "__bug_table": "PROGBITS",
+          "__jump_table": "PROGBITS",
+          "__param": "PROGBITS",
+          "__versions": "PROGBITS"
+        }
+      },
+      "layouts": {
+        "different_layouts": {},
+        "missing_named_types": [
+          "STRUCT gh_adjust_ctx",
+          "STRUCT gh_intake_budget",
+          "STRUCT gh_kapi",
+          "STRUCT gh_owner",
+          "STRUCT gh_owner_row",
+          "STRUCT gh_owner_stats",
+          "STRUCT gh_pinprobe_range",
+          "STRUCT gh_pool_stats",
+          "STRUCT gh_purge_log",
+          "STRUCT gh_purge_rec",
+          "STRUCT gh_ram_range",
+          "STRUCT gh_ram_walk_ctx",
+          "STRUCT gh_slist",
+          "STRUCT gh_slot",
+          "STRUCT gh_targets"
+        ],
+        "shared_named_types": 354
+      },
+      "symbols": {
+        "__alloc_pages": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x61efa00f"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x61efa00f"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x61efa00f"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__arch_copy_from_user": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__arch_copy_to_user": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a85eebb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a85eebb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a85eebb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__cpu_online_mask": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xac594e02"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xac594e02"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xac594e02"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__folio_put": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x3ed22562"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x3ed22562"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__free_pages": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2b36c64e"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2b36c64e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2b36c64e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__kmalloc": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__list_add_valid_or_report": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7e19152a"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7e19152a"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7e19152a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__mmdrop": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__msecs_to_jiffies": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7f02188f"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7f02188f"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7f02188f"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__page_pinner_put_page": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xffe585a7"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xffe585a7"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__per_cpu_offset": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x280f9f14"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x280f9f14"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x280f9f14"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__stack_chk_fail": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_printk": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_raw_read_lock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xfe8c61f0"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xfe8c61f0"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xfe8c61f0"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_raw_read_unlock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdd4d55b6"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdd4d55b6"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdd4d55b6"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_raw_spin_lock_irqsave": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x34db050b"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x34db050b"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x34db050b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_raw_spin_unlock_irqrestore": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd35cce70"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd35cce70"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd35cce70"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_raw_write_lock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe68efe41"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe68efe41"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe68efe41"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_raw_write_unlock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x40235c98"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x40235c98"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x40235c98"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_totalram_pages": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x944375db"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "alt_cb_patch_nops": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "cancel_delayed_work_sync": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf8beca97"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf8beca97"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf8beca97"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "contig_page_data": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x936dda11"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x936dda11"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "delayed_work_timer_fn": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x253af43d"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x253af43d"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x253af43d"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "for_each_kernel_tracepoint": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x10a09bd4"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "fortify_panic": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcbd4898c"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcbd4898c"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcbd4898c"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "get_user_pages_fast": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "init_timer_key": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x79cf5987"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x79cf5987"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x79cf5987"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "jiffies": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x15ba50a6"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x15ba50a6"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x15ba50a6"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kfree": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kmalloc_large": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9ed12e20"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9ed12e20"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9ed12e20"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kstrtoint": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x8c8569cb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x8c8569cb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x8c8569cb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kvfree": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aa1756e"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aa1756e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aa1756e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kvmalloc_node": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x599fb41c"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x599fb41c"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x599fb41c"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "mem_section": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6ecc607e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6ecc607e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "memset": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "memstart_addr": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "misc_deregister": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "misc_register": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "mod_delayed_work_on": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc4f47221"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc4f47221"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "module_layout": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "msleep": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf9a482f9"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf9a482f9"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf9a482f9"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "mutex_lock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd5977bfb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd5977bfb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd5977bfb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "mutex_unlock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xed55cabd"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xed55cabd"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xed55cabd"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "noop_llseek": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x58fb8ca8"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x58fb8ca8"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x58fb8ca8"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "page_pinner_inited": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xacfe4142"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xacfe4142"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "param_ops_charp": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2a473df8"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2a473df8"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2a473df8"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "param_ops_int": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "param_ops_uint": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x460da8f5"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x460da8f5"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x460da8f5"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "preempt_schedule": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x43b0c9c3"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x43b0c9c3"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x43b0c9c3"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "register_kprobe": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x0472cf3b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "register_kretprobe": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa608af5e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa608af5e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "si_mem_available": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x785a93b4"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "static_key_count": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strcmp": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe2d5255a"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe2d5255a"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe2d5255a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strcspn": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strlen": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x98cf60b3"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x98cf60b3"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x98cf60b3"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strncmp": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5a921311"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5a921311"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5a921311"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strnlen": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa916b694"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa916b694"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa916b694"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strscpy": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdd64e639"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdd64e639"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdd64e639"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strspn": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc29bf967"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "synchronize_rcu": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6091797f"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6091797f"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6091797f"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "synchronize_srcu": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7a804d19"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7a804d19"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "sysfs_emit": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe783e261"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe783e261"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe783e261"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "sysfs_emit_at": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x99f2d00a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "system_cpucaps": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "system_wq": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2d3385d3"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2d3385d3"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2d3385d3"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "tracepoint_probe_register": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x805e2dd2"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x805e2dd2"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "tracepoint_probe_unregister": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aba1ef6"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aba1ef6"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "tracepoint_srcu": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "unregister_kprobe": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb78b1ed"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "unregister_kretprobe": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5ff55291"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5ff55291"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        }
+      }
+    },
+    "gunyah_host_share": {
+      "inventory": {
+        "elf": [
+          "Class:                             ELF64",
+          "Data:                              2's complement, little endian",
+          "Type:                              REL (Relocatable file)",
+          "Machine:                           AArch64",
+          "Flags:                             0x0"
+        ],
+        "gnu_notes": "Displaying notes found in: .note.Linux\n  Owner                Data size \tDescription\n  Linux                0x00000001\tOPEN\n   description data: 00 \n  Linux                0x00000004\tfunc\n   description data: 00 00 00 00 \n\nDisplaying notes found in: .note.gnu.build-id\n  Owner                Data size \tDescription\n  GNU                  0x00000014\tNT_GNU_BUILD_ID (unique build ID bitstring)\n    Build ID: c3ad8b764ecc2927c8d7e22e6eff800783d6bf09\n\nDisplaying notes found in: .note.gnu.property\n  Owner                Data size \tDescription\n  GNU                  0x00000010\tNT_GNU_PROPERTY_TYPE_0\n      Properties: AArch64 feature: PAC",
+        "kcfi_typeids": {
+          "delayed_work_timer_fn": "0000000091b4a83a"
+        },
+        "relocations": {
+          "R_AARCH64_ABS32": 5144,
+          "R_AARCH64_ABS64": 404,
+          "R_AARCH64_ADD_ABS_LO12_NC": 74,
+          "R_AARCH64_ADR_PREL_PG_HI21": 125,
+          "R_AARCH64_CALL26": 158,
+          "R_AARCH64_LDST32_ABS_LO12_NC": 9,
+          "R_AARCH64_LDST64_ABS_LO12_NC": 62,
+          "R_AARCH64_PREL32": 31
+        },
+        "sections": {
+          ".BTF": "PROGBITS",
+          ".altinstructions": "PROGBITS",
+          ".bss": "NOBITS",
+          ".comment": "PROGBITS",
+          ".data": "PROGBITS",
+          ".debug_abbrev": "PROGBITS",
+          ".debug_addr": "PROGBITS",
+          ".debug_info": "PROGBITS",
+          ".debug_line": "PROGBITS",
+          ".debug_line_str": "PROGBITS",
+          ".debug_loclists": "PROGBITS",
+          ".debug_rnglists": "PROGBITS",
+          ".debug_str": "PROGBITS",
+          ".debug_str_offsets": "PROGBITS",
+          ".exit.data": "PROGBITS",
+          ".exit.text": "PROGBITS",
+          ".gnu.linkonce.this_module": "PROGBITS",
+          ".hyp.bss": "PROGBITS",
+          ".hyp.data": "PROGBITS",
+          ".hyp.event_ids": "PROGBITS",
+          ".hyp.rodata": "PROGBITS",
+          ".hyp.text": "PROGBITS",
+          ".init.data": "PROGBITS",
+          ".init.eh_frame": "PROGBITS",
+          ".init.plt": "PROGBITS",
+          ".init.text": "PROGBITS",
+          ".llvm_addrsig": "LOOS+0xfff4c03",
+          ".modinfo": "PROGBITS",
+          ".note.GNU-stack": "PROGBITS",
+          ".note.Linux": "NOTE",
+          ".note.gnu.build-id": "NOTE",
+          ".note.gnu.property": "NOTE",
+          ".plt": "PROGBITS",
+          ".rela.altinstructions": "RELA",
+          ".rela.data": "RELA",
+          ".rela.debug_addr": "RELA",
+          ".rela.debug_info": "RELA",
+          ".rela.debug_line": "RELA",
+          ".rela.debug_str_offsets": "RELA",
+          ".rela.exit.data": "RELA",
+          ".rela.exit.text": "RELA",
+          ".rela.gnu.linkonce.this_module": "RELA",
+          ".rela.init.data": "RELA",
+          ".rela.init.eh_frame": "RELA",
+          ".rela.init.text": "RELA",
+          ".rela.rodata": "RELA",
+          ".rela.text": "RELA",
+          ".rela__param": "RELA",
+          ".rodata": "PROGBITS",
+          ".rodata.str1.1": "PROGBITS",
+          ".shstrtab": "STRTAB",
+          ".strtab": "STRTAB",
+          ".symtab": "SYMTAB",
+          ".text": "PROGBITS",
+          ".text.ftrace_trampoline": "PROGBITS",
+          "NULL": "0000000000000000",
+          "__param": "PROGBITS",
+          "__versions": "PROGBITS"
+        }
+      },
+      "layouts": {
+        "different_layouts": {},
+        "missing_named_types": [
+          "STRUCT ghsm_map",
+          "STRUCT ghsm_share_blob",
+          "STRUCT ghsm_share_dmabuf",
+          "STRUCT ghsm_unshare_blob"
+        ],
+        "shared_named_types": 277
+      },
+      "symbols": {
+        "__arch_copy_from_user": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__arch_copy_to_user": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a85eebb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a85eebb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a85eebb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__check_object_size": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x88db9f48"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x88db9f48"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x88db9f48"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__kmalloc": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__list_add_valid_or_report": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7e19152a"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7e19152a"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7e19152a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__list_del_entry_valid_or_report": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a835040"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a835040"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9a835040"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__stack_chk_fail": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_printk": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "alt_cb_patch_nops": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "cancel_delayed_work_sync": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf8beca97"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf8beca97"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf8beca97"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "debugfs_create_file": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x44974417"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x44974417"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x44974417"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "debugfs_remove": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x3ef04b32"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x3ef04b32"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x3ef04b32"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "delayed_work_timer_fn": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x253af43d"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x253af43d"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x253af43d"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_attach": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6dbc4f7f"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6dbc4f7f"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_detach": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf4c88ea8"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf4c88ea8"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_get": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf235a8dc"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_map_attachment": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_put": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5e9801c8"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5e9801c8"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_unmap_attachment": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_set_coherent_mask": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xaf521960"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xaf521960"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xaf521960"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_set_mask": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa560fd9f"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa560fd9f"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa560fd9f"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "fget": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x893ea9ef"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x893ea9ef"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "fput": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x46599f31"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x46599f31"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kfree": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kmalloc_caches": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x74661383"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x74661383"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x74661383"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kmalloc_trace": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8541c9b"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8541c9b"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8541c9b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kvfree": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aa1756e"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aa1756e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x7aa1756e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kvmalloc_node": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x599fb41c"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x599fb41c"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x599fb41c"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "memset": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "memstart_addr": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "misc_deregister": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "misc_register": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "module_layout": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "msleep": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf9a482f9"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf9a482f9"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf9a482f9"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "mutex_lock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd5977bfb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd5977bfb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xd5977bfb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "mutex_unlock": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xed55cabd"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xed55cabd"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xed55cabd"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "param_ops_int": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "pin_user_pages_fast": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "queue_delayed_work_on": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xbf57e89e"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xbf57e89e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xbf57e89e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "register_kprobe": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x0472cf3b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "sg_next": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xfbe215e4"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xfbe215e4"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xfbe215e4"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "sscanf": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xbcab6ee6"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xbcab6ee6"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xbcab6ee6"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "strcmp": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe2d5255a"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe2d5255a"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xe2d5255a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "sysfs_emit_at": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x99f2d00a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "system_cpucaps": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "system_wq": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2d3385d3"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2d3385d3"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2d3385d3"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "unpin_user_pages": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2b0fab62"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "unregister_kprobe": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb78b1ed"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "usleep_range_state": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc3055d20"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc3055d20"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc3055d20"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "vfree": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x999e8297"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x999e8297"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x999e8297"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "vmalloc_to_page": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9c8f0f49"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "vmalloc_user": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5635a60a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        }
+      }
+    },
+    "udmabuf": {
+      "inventory": {
+        "elf": [
+          "Class:                             ELF64",
+          "Data:                              2's complement, little endian",
+          "Type:                              REL (Relocatable file)",
+          "Machine:                           AArch64",
+          "Flags:                             0x0"
+        ],
+        "gnu_notes": "Displaying notes found in: .note.Linux\n  Owner                Data size \tDescription\n  Linux                0x00000001\tOPEN\n   description data: 00 \n  Linux                0x00000004\tfunc\n   description data: 00 00 00 00 \n\nDisplaying notes found in: .note.gnu.build-id\n  Owner                Data size \tDescription\n  GNU                  0x00000014\tNT_GNU_BUILD_ID (unique build ID bitstring)\n    Build ID: 9b19e64d6b6d9f0ba0d28ad014c00fb78b3b568b\n\nDisplaying notes found in: .note.gnu.property\n  Owner                Data size \tDescription\n  GNU                  0x00000010\tNT_GNU_PROPERTY_TYPE_0\n      Properties: AArch64 feature: PAC",
+        "kcfi_typeids": {},
+        "relocations": {
+          "R_AARCH64_ABS32": 5792,
+          "R_AARCH64_ABS64": 170,
+          "R_AARCH64_ADD_ABS_LO12_NC": 8,
+          "R_AARCH64_ADR_PREL_PG_HI21": 16,
+          "R_AARCH64_CALL26": 47,
+          "R_AARCH64_LDST32_ABS_LO12_NC": 2,
+          "R_AARCH64_LDST64_ABS_LO12_NC": 6,
+          "R_AARCH64_PREL32": 31,
+          "R_AARCH64_PREL64": 2
+        },
+        "sections": {
+          ".BTF": "PROGBITS",
+          ".altinstructions": "PROGBITS",
+          ".comment": "PROGBITS",
+          ".data": "PROGBITS",
+          ".debug_abbrev": "PROGBITS",
+          ".debug_addr": "PROGBITS",
+          ".debug_info": "PROGBITS",
+          ".debug_line": "PROGBITS",
+          ".debug_line_str": "PROGBITS",
+          ".debug_loclists": "PROGBITS",
+          ".debug_rnglists": "PROGBITS",
+          ".debug_str": "PROGBITS",
+          ".debug_str_offsets": "PROGBITS",
+          ".exit.data": "PROGBITS",
+          ".exit.text": "PROGBITS",
+          ".gnu.linkonce.this_module": "PROGBITS",
+          ".hyp.bss": "PROGBITS",
+          ".hyp.data": "PROGBITS",
+          ".hyp.event_ids": "PROGBITS",
+          ".hyp.rodata": "PROGBITS",
+          ".hyp.text": "PROGBITS",
+          ".init.data": "PROGBITS",
+          ".init.eh_frame": "PROGBITS",
+          ".init.plt": "PROGBITS",
+          ".init.text": "PROGBITS",
+          ".llvm_addrsig": "LOOS+0xfff4c03",
+          ".modinfo": "PROGBITS",
+          ".note.GNU-stack": "PROGBITS",
+          ".note.Linux": "NOTE",
+          ".note.gnu.build-id": "NOTE",
+          ".note.gnu.property": "NOTE",
+          ".plt": "PROGBITS",
+          ".rela.altinstructions": "RELA",
+          ".rela.data": "RELA",
+          ".rela.debug_addr": "RELA",
+          ".rela.debug_info": "RELA",
+          ".rela.debug_line": "RELA",
+          ".rela.debug_str_offsets": "RELA",
+          ".rela.exit.data": "RELA",
+          ".rela.exit.text": "RELA",
+          ".rela.gnu.linkonce.this_module": "RELA",
+          ".rela.init.data": "RELA",
+          ".rela.init.eh_frame": "RELA",
+          ".rela.init.text": "RELA",
+          ".rela.rodata": "RELA",
+          ".rela.text": "RELA",
+          ".rela__jump_table": "RELA",
+          ".rela__param": "RELA",
+          ".rodata": "PROGBITS",
+          ".rodata.str1.1": "PROGBITS",
+          ".shstrtab": "STRTAB",
+          ".strtab": "STRTAB",
+          ".symtab": "SYMTAB",
+          ".text": "PROGBITS",
+          ".text.ftrace_trampoline": "PROGBITS",
+          "NULL": "0000000000000000",
+          "__jump_table": "PROGBITS",
+          "__param": "PROGBITS",
+          "__versions": "PROGBITS"
+        }
+      },
+      "layouts": {
+        "different_layouts": {},
+        "missing_named_types": [
+          "STRUCT udmabuf",
+          "STRUCT udmabuf_create",
+          "STRUCT udmabuf_create_item",
+          "STRUCT udmabuf_create_list"
+        ],
+        "shared_named_types": 369
+      },
+      "symbols": {
+        "__arch_copy_from_user": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2be0c009"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__folio_put": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x3ed22562"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x3ed22562"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__kmalloc": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xeb233a45"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__page_pinner_put_page": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xffe585a7"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xffe585a7"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "__stack_chk_fail": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xf0fdf6cb"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "_printk": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x92997ed8"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "alt_cb_patch_nops": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa65c6def"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_export": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x131f2626"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_buf_fd": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x21d0581a"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_map_sgtable": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x72b949f3"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_set_coherent_mask": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xaf521960"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xaf521960"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xaf521960"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_set_mask": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa560fd9f"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa560fd9f"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa560fd9f"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_sync_sg_for_cpu": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x6252cf1b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_sync_sg_for_device": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xadb4f853"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "dma_unmap_sg_attrs": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xb0a846f0"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xb0a846f0"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "down_write": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x28ed2847"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x28ed2847"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x28ed2847"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "fget": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x893ea9ef"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x893ea9ef"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "fput": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x46599f31"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x46599f31"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kfree": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x037a0cba"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kmalloc_caches": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x74661383"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x74661383"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x74661383"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "kmalloc_trace": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8541c9b"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8541c9b"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8541c9b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "memdup_user": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5dc263fd"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5dc263fd"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x5dc263fd"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "memset": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xdcb764ad"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "memstart_addr": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x9688de8b"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "misc_deregister": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x1a37bf21"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "misc_register": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xcec599bf"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "module_layout": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x4e276f37"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "page_pinner_inited": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xacfe4142"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xacfe4142"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "param_ops_int": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xa8d76d3d"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "sg_alloc_table_from_pages_segment": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xb19b1cf5"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xb19b1cf5"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "sg_free_table": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc8c85086"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0xc8c85086"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "shmem_read_mapping_page_gfp": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x80f8272e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "system_cpucaps": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x2939a88e"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "up_write": {
+          "crc_by_release": {
+            "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": [
+              "0x20d81059"
+            ],
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0x20d81059"
+            ],
+            "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": [
+              "0x20d81059"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "vm_map_ram": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "vm_unmap_ram": {
+          "crc_by_release": {},
+          "in_kallsyms": true,
+          "ksymtab": true
+        },
+        "vmf_insert_pfn": {
+          "crc_by_release": {
+            "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": [
+              "0xbd0c670d"
+            ]
+          },
+          "in_kallsyms": true,
+          "ksymtab": true
+        }
+      }
+    }
+  },
+  "representative_stock_elf": {
+    "6.6.66-android15-8-g29d86c5fc9dd-abogki428889875-4k SMP preempt mod_unload modversions aarch64": {
+      "file": "system_dlkm/lib/modules/6lowpan.ko",
+      "inventory": {
+        "elf": [
+          "Class:                             ELF64",
+          "Data:                              2's complement, little endian",
+          "Type:                              REL (Relocatable file)",
+          "Machine:                           AArch64",
+          "Flags:                             0x0"
+        ],
+        "gnu_notes": "Displaying notes found in: .note.Linux\n  Owner                Data size \tDescription\n  Linux                0x00000001\tOPEN\n   description data: 00 \n  Linux                0x00000004\tfunc\n   description data: 00 00 00 00 \n\nDisplaying notes found in: .note.gnu.build-id\n  Owner                Data size \tDescription\n  GNU                  0x00000014\tNT_GNU_BUILD_ID (unique build ID bitstring)\n    Build ID: ebb10aad7ef7b87a42beb883ffd3520f27779b73\n\nDisplaying notes found in: .note.gnu.property\n  Owner                Data size \tDescription\n  GNU                  0x00000010\tNT_GNU_PROPERTY_TYPE_0\n      Properties: AArch64 feature: PAC",
+        "kcfi_typeids": {},
+        "relocations": {
+          "R_AARCH64_ABS64": 11,
+          "R_AARCH64_ADD_ABS_LO12_NC": 50,
+          "R_AARCH64_ADR_PREL_PG_HI21": 54,
+          "R_AARCH64_CALL26": 136,
+          "R_AARCH64_LDST8_ABS_LO12_NC": 8,
+          "R_AARCH64_PREL32": 70
+        },
+        "sections": {
+          ".BTF": "PROGBITS",
+          ".altinstructions": "PROGBITS",
+          ".bss": "NOBITS",
+          ".comment": "PROGBITS",
+          ".data": "PROGBITS",
+          ".data..once": "PROGBITS",
+          ".exit.data": "PROGBITS",
+          ".exit.text": "PROGBITS",
+          ".gnu.linkonce.this_module": "PROGBITS",
+          ".hyp.bss": "PROGBITS",
+          ".hyp.data": "PROGBITS",
+          ".hyp.event_ids": "PROGBITS",
+          ".hyp.rodata": "PROGBITS",
+          ".hyp.text": "PROGBITS",
+          ".init.data": "PROGBITS",
+          ".init.eh_frame": "PROGBITS",
+          ".init.plt": "PROGBITS",
+          ".init.text": "PROGBITS",
+          ".llvm_addrsig": "LOOS+0xfff4c03",
+          ".modinfo": "PROGBITS",
+          ".note.GNU-stack": "PROGBITS",
+          ".note.Linux": "NOTE",
+          ".note.gnu.build-id": "NOTE",
+          ".note.gnu.property": "NOTE",
+          ".plt": "PROGBITS",
+          ".rela.altinstructions": "RELA",
+          ".rela.data": "RELA",
+          ".rela.eh_frame": "RELA",
+          ".rela.exit.data": "RELA",
+          ".rela.exit.text": "RELA",
+          ".rela.gnu.linkonce.this_module": "RELA",
+          ".rela.init.data": "RELA",
+          ".rela.init.text": "RELA",
+          ".rela.rodata": "RELA",
+          ".rela.text": "RELA",
+          ".rela___ksymtab+lowpan_register_netdevice": "RELA",
+          ".rela___ksymtab_gpl+lowpan_header_decompress": "RELA",
+          ".rela__bug_table": "RELA",
+          ".rodata": "PROGBITS",
+          ".rodata.cst4": "PROGBITS",
+          ".rodata.str": "PROGBITS",
+          ".rodata.str1.1": "PROGBITS",
+          ".shstrtab": "STRTAB",
+          ".strtab": "STRTAB",
+          ".symtab": "SYMTAB",
+          ".text": "PROGBITS",
+          ".text.ftrace_trampoline": "PROGBITS",
+          "NULL": "0000000000000000",
+          "__bug_table": "PROGBITS",
+          "__kcrctab": "PROGBITS",
+          "__kcrctab_gpl": "PROGBITS",
+          "__ksymtab": "PROGBITS",
+          "__ksymtab_gpl": "PROGBITS",
+          "__ksymtab_strings": "PROGBITS",
+          "__versions": "PROGBITS"
+        }
+      }
+    },
+    "6.6.89-android15-8-o-4k SMP preempt mod_unload modversions aarch64": {
+      "file": "vendor_dlkm/lib/modules/adsp_loader_dlkm.ko",
+      "inventory": {
+        "elf": [
+          "Class:                             ELF64",
+          "Data:                              2's complement, little endian",
+          "Type:                              REL (Relocatable file)",
+          "Machine:                           AArch64",
+          "Flags:                             0x0"
+        ],
+        "gnu_notes": "Displaying notes found in: .note.Linux\n  Owner                Data size \tDescription\n  Linux                0x00000001\tOPEN\n   description data: 00 \n  Linux                0x00000004\tfunc\n   description data: 00 00 00 00 \n\nDisplaying notes found in: .note.gnu.build-id\n  Owner                Data size \tDescription\n  GNU                  0x00000014\tNT_GNU_BUILD_ID (unique build ID bitstring)\n    Build ID: a44c259d96b6cc1753bc89fb196a993e57c9120f\n\nDisplaying notes found in: .note.gnu.property\n  Owner                Data size \tDescription\n  GNU                  0x00000010\tNT_GNU_PROPERTY_TYPE_0\n      Properties: AArch64 feature: PAC",
+        "kcfi_typeids": {},
+        "relocations": {
+          "R_AARCH64_ABS64": 23,
+          "R_AARCH64_ADD_ABS_LO12_NC": 97,
+          "R_AARCH64_ADR_PREL_PG_HI21": 111,
+          "R_AARCH64_CALL26": 103,
+          "R_AARCH64_LDST32_ABS_LO12_NC": 3,
+          "R_AARCH64_LDST64_ABS_LO12_NC": 13,
+          "R_AARCH64_PREL32": 12
+        },
+        "sections": {
+          ".bss": "NOBITS",
+          ".comment": "PROGBITS",
+          ".data": "PROGBITS",
+          ".exit.data": "PROGBITS",
+          ".exit.text": "PROGBITS",
+          ".gnu.linkonce.this_module": "PROGBITS",
+          ".hyp.bss": "PROGBITS",
+          ".hyp.data": "PROGBITS",
+          ".hyp.event_ids": "PROGBITS",
+          ".hyp.rodata": "PROGBITS",
+          ".hyp.text": "PROGBITS",
+          ".init.data": "PROGBITS",
+          ".init.eh_frame": "PROGBITS",
+          ".init.plt": "PROGBITS",
+          ".init.text": "PROGBITS",
+          ".llvm_addrsig": "LOOS+0xfff4c03",
+          ".modinfo": "PROGBITS",
+          ".note.GNU-stack": "PROGBITS",
+          ".note.Linux": "NOTE",
+          ".note.gnu.build-id": "NOTE",
+          ".note.gnu.property": "NOTE",
+          ".plt": "PROGBITS",
+          ".rela.data": "RELA",
+          ".rela.eh_frame": "RELA",
+          ".rela.exit.data": "RELA",
+          ".rela.exit.text": "RELA",
+          ".rela.gnu.linkonce.this_module": "RELA",
+          ".rela.init.data": "RELA",
+          ".rela.init.text": "RELA",
+          ".rela.rodata": "RELA",
+          ".rela.text": "RELA",
+          ".rela___ksymtab+oplus_daemon_adsp_ssr": "RELA",
+          ".rodata": "PROGBITS",
+          ".rodata.cst16": "PROGBITS",
+          ".rodata.cst32": "PROGBITS",
+          ".rodata.str1.1": "PROGBITS",
+          ".shstrtab": "STRTAB",
+          ".strtab": "STRTAB",
+          ".symtab": "SYMTAB",
+          ".text": "PROGBITS",
+          ".text.ftrace_trampoline": "PROGBITS",
+          "NULL": "0000000000000000",
+          "__kcrctab": "PROGBITS",
+          "__ksymtab": "PROGBITS",
+          "__ksymtab_strings": "PROGBITS",
+          "__versions": "PROGBITS"
+        }
+      }
+    },
+    "6.6.89-android15-8-o-g3cdaf5228b15-4k SMP preempt mod_unload modversions aarch64": {
+      "file": "vendor_dlkm/lib/modules/adsp_sleepmon.ko",
+      "inventory": {
+        "elf": [
+          "Class:                             ELF64",
+          "Data:                              2's complement, little endian",
+          "Type:                              REL (Relocatable file)",
+          "Machine:                           AArch64",
+          "Flags:                             0x0"
+        ],
+        "gnu_notes": "Displaying notes found in: .note.Linux\n  Owner                Data size \tDescription\n  Linux                0x00000001\tOPEN\n   description data: 00 \n  Linux                0x00000004\tfunc\n   description data: 00 00 00 00 \n\nDisplaying notes found in: .note.gnu.build-id\n  Owner                Data size \tDescription\n  GNU                  0x00000014\tNT_GNU_BUILD_ID (unique build ID bitstring)\n    Build ID: f3a616119c21ef654f92c6f9a04fd84fd9806851\n\nDisplaying notes found in: .note.gnu.property\n  Owner                Data size \tDescription\n  GNU                  0x00000010\tNT_GNU_PROPERTY_TYPE_0\n      Properties: AArch64 feature: PAC",
+        "kcfi_typeids": {
+          "debugfs_attr_write": "000000009a660ea0",
+          "seq_lseek": "00000000e61887de",
+          "seq_read": "00000000e866e2f4",
+          "single_release": "000000008f07ca55"
+        },
+        "relocations": {
+          "R_AARCH64_ABS64": 51,
+          "R_AARCH64_ADD_ABS_LO12_NC": 257,
+          "R_AARCH64_ADR_PREL_PG_HI21": 320,
+          "R_AARCH64_CALL26": 227,
+          "R_AARCH64_LDST32_ABS_LO12_NC": 8,
+          "R_AARCH64_LDST64_ABS_LO12_NC": 74,
+          "R_AARCH64_LDST8_ABS_LO12_NC": 21,
+          "R_AARCH64_PREL32": 63
+        },
+        "sections": {
+          ".BTF": "PROGBITS",
+          ".altinstructions": "PROGBITS",
+          ".bss": "NOBITS",
+          ".comment": "PROGBITS",
+          ".data": "PROGBITS",
+          ".exit.data": "PROGBITS",
+          ".exit.text": "PROGBITS",
+          ".gnu.linkonce.this_module": "PROGBITS",
+          ".hyp.bss": "PROGBITS",
+          ".hyp.data": "PROGBITS",
+          ".hyp.event_ids": "PROGBITS",
+          ".hyp.rodata": "PROGBITS",
+          ".hyp.text": "PROGBITS",
+          ".init.data": "PROGBITS",
+          ".init.eh_frame": "PROGBITS",
+          ".init.plt": "PROGBITS",
+          ".init.text": "PROGBITS",
+          ".llvm_addrsig": "LOOS+0xfff4c03",
+          ".modinfo": "PROGBITS",
+          ".note.GNU-stack": "PROGBITS",
+          ".note.Linux": "NOTE",
+          ".note.gnu.build-id": "NOTE",
+          ".note.gnu.property": "NOTE",
+          ".plt": "PROGBITS",
+          ".rela.altinstructions": "RELA",
+          ".rela.data": "RELA",
+          ".rela.eh_frame": "RELA",
+          ".rela.exit.data": "RELA",
+          ".rela.exit.text": "RELA",
+          ".rela.gnu.linkonce.this_module": "RELA",
+          ".rela.init.data": "RELA",
+          ".rela.init.text": "RELA",
+          ".rela.rodata": "RELA",
+          ".rela.text": "RELA",
+          ".rela___ksymtab_gpl+adsp_sleepmon_log_master_stats": "RELA",
+          ".rodata": "PROGBITS",
+          ".rodata.str1.1": "PROGBITS",
+          ".shstrtab": "STRTAB",
+          ".strtab": "STRTAB",
+          ".symtab": "SYMTAB",
+          ".text": "PROGBITS",
+          ".text.ftrace_trampoline": "PROGBITS",
+          "NULL": "0000000000000000",
+          "__kcrctab_gpl": "PROGBITS",
+          "__ksymtab_gpl": "PROGBITS",
+          "__ksymtab_strings": "PROGBITS",
+          "__versions": "PROGBITS"
+        }
+      }
+    }
+  },
+  "stock_module_layout_crc": [
+    "0x4e276f37"
+  ]
+}
