@@ -1,0 +1,42 @@
+{
+  "torch": {
+    "version": "2.14.1+cu130",
+    "location": "/home/lmxxf/work/interp-curvature-exp/venv/lib/python3.12/site-packages"
+  },
+  "transformers": {
+    "version": "5.25.1",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "accelerate": {
+    "version": "1.16.0",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "safetensors": {
+    "version": "0.8.0",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "huggingface_hub": {
+    "version": "2.5.0",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "numpy": {
+    "version": "2.5.5",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "scipy": {
+    "version": "1.18.1",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "tokenizers": {
+    "version": "0.23.3",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "psutil": {
+    "version": "7.2.2",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  },
+  "requests": {
+    "version": "2.34.2",
+    "location": "/home/lmxxf/work/cellgemma-demo/.venv/lib/python3.12/site-packages"
+  }
+}

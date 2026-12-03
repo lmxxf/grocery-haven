@@ -1,0 +1,17 @@
+PASS 26 result files; float32 reconstruction, finite/nonnegative expression, fixed Source, hashes checked.
+C03 mean_reverse: output cap, diagnostic only
+C05 mean_source: output cap, diagnostic only
+C06 dose_0.1: output cap, diagnostic only
+C10 sample_Pano_draw3: output cap, diagnostic only
+C12 mean_other_cell: output cap, diagnostic only
+C13 noname_Panobinostat: output cap, diagnostic only
+C14 dose_5.0: output cap, diagnostic only
+C15 repeat_greedy: output cap, diagnostic only
+C16 sample_Pano_draw1: output cap, diagnostic only
+C17 mean_empty: output cap, diagnostic only
+C18 mean_shuffled: output cap, diagnostic only
+C21 dose_0.01: output cap, diagnostic only
+C22 screen_Trametinib: output cap, diagnostic only
+C24 screen_Panobinostat: output cap, diagnostic only
+C25 name_Bort_structure_Pano: output cap, diagnostic only
+C26 sample_Pano_draw2: output cap, diagnostic only

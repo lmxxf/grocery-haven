@@ -1,0 +1,679 @@
+{
+  "MDM2": {
+    "name": "MDM2 proto-oncogene",
+    "summary": "This gene encodes a nuclear-localized E3 ubiquitin ligase. The encoded protein can promote tumor formation by targeting tumor suppressor proteins, such as p53, for proteasomal degradation. This gene is itself transcriptionally-regulated by p53. Overexpression or amplification of this locus is detected in a variety of different cancers. There is a pseudogene for this gene on chromosome 2. Alternative splicing results in a multitude of transcript variants, many of which may be expressed only in tumor cells. [provided by RefSeq, Jun 2013]",
+    "ncbi_gene_id": "4193",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4193",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "给 p53 等蛋白打降解标签，调节生长检查点"
+  },
+  "SERPINE1": {
+    "name": "serpin family E member 1",
+    "summary": "This gene encodes a member of the serine proteinase inhibitor (serpin) superfamily. This member is the principal inhibitor of tissue plasminogen activator (tPA) and urokinase (uPA), and hence is an inhibitor of fibrinolysis. The protein also functions as a component of innate antiviral immunity. Defects in this gene are the cause of plasminogen activator inhibitor-1 deficiency (PAI-1 deficiency), and high concentrations of the gene product are associated with thrombophilia. [provided by RefSeq, Aug 2020]",
+    "ncbi_gene_id": "5054",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5054",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "限制纤溶酶系统，参与细胞外环境调节"
+  },
+  "ANXA2": {
+    "name": "annexin A2",
+    "summary": "This gene encodes a member of the annexin family. Members of this calcium-dependent phospholipid-binding protein family play a role in the regulation of cellular growth and in signal transduction pathways. This protein functions as an autocrine factor which heightens osteoclast formation and bone resorption. This gene has three pseudogenes located on chromosomes 4, 9 and 10, respectively. Multiple alternatively spliced transcript variants encoding different isoforms have been found for this gene. Annexin A2 expression has been found to correlate with resistance to treatment against various cancer forms. [provided by RefSeq, Dec 2019]",
+    "ncbi_gene_id": "302",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/302",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "结合膜脂，参与生长和信号传递"
+  },
+  "EEF1A1": {
+    "name": "eukaryotic translation elongation factor 1 alpha 1",
+    "summary": "This gene encodes an isoform of the alpha subunit of the elongation factor-1 complex, which is responsible for the enzymatic delivery of aminoacyl tRNAs to the ribosome. This isoform (alpha 1) is expressed in brain, placenta, lung, liver, kidney, and pancreas, and the other isoform (alpha 2) is expressed in brain, heart and skeletal muscle. This isoform is identified as an autoantigen in 66% of patients with Felty syndrome. This gene has been found to have multiple copies on many chromosomes, some of which, if not all, represent different pseudogenes. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "1915",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/1915",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "把携带氨基酸的 tRNA 送到核糖体"
+  },
+  "GAPDH": {
+    "name": "glyceraldehyde-3-phosphate dehydrogenase",
+    "summary": "This gene encodes a member of the glyceraldehyde-3-phosphate dehydrogenase protein family. The encoded protein has been identified as a moonlighting protein based on its ability to perform mechanistically distinct functions. The product of this gene catalyzes an important energy-yielding step in carbohydrate metabolism, the reversible oxidative phosphorylation of glyceraldehyde-3-phosphate in the presence of inorganic phosphate and nicotinamide adenine dinucleotide (NAD). The encoded protein has additionally been identified to have uracil DNA glycosylase activity in the nucleus. Also, this protein contains a peptide that has antimicrobial activity against E. coli, P. aeruginosa, and C. albicans. Studies of a similar protein in mouse have assigned a variety of additional functions including nitrosylation of nuclear proteins, the regulation of mRNA stability, and acting as a transferrin receptor on the cell surface of macrophage. Many pseudogenes similar to this locus are present in the human genome. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Nov 2014]",
+    "ncbi_gene_id": "2597",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/2597",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "糖代谢供能的一步，也兼任其他任务"
+  },
+  "FTL": {
+    "name": "ferritin light chain",
+    "summary": "This gene encodes the light subunit of the ferritin protein. Ferritin is the major intracellular iron storage protein in prokaryotes and eukaryotes. It is composed of 24 subunits of the heavy and light ferritin chains. Variation in ferritin subunit composition may affect the rates of iron uptake and release in different tissues. A major function of ferritin is the storage of iron in a soluble and nontoxic state. Defects in this light chain ferritin gene are associated with several neurodegenerative diseases and hyperferritinemia-cataract syndrome. This gene has multiple pseudogenes. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "2512",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/2512",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "把铁存起来，减少游离铁的损伤"
+  },
+  "NDRG1": {
+    "name": "N-myc downstream regulated 1",
+    "summary": "This gene is a member of the N-myc downregulated gene family which belongs to the alpha/beta hydrolase superfamily. The protein encoded by this gene is a cytoplasmic protein involved in stress responses, hormone responses, cell growth, and differentiation. The encoded protein is necessary for p53-mediated caspase activation and apoptosis. Mutations in this gene are a cause of Charcot-Marie-Tooth disease type 4D, and expression of this gene may be a prognostic indicator for several types of cancer. Alternatively spliced transcript variants encoding multiple isoforms have been observed for this gene. [provided by RefSeq, May 2012]",
+    "ncbi_gene_id": "10397",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/10397",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "参与应激响应、生长与分化调节"
+  },
+  "SPTBN1": {
+    "name": "spectrin beta, non-erythrocytic 1",
+    "summary": "Spectrin is an actin crosslinking and molecular scaffold protein that links the plasma membrane to the actin cytoskeleton, and functions in the determination of cell shape, arrangement of transmembrane proteins, and organization of organelles. It is composed of two antiparallel dimers of alpha- and beta- subunits. This gene is one member of a family of beta-spectrin genes. The encoded protein contains an N-terminal actin-binding domain, and 17 spectrin repeats which are involved in dimer formation. Multiple transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "6711",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/6711",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "连接细胞膜与骨架，支撑细胞形状"
+  },
+  "FNDC3B": {
+    "name": "fibronectin type III domain containing 3B",
+    "summary": "Enables RNA binding activity. Predicted to act upstream of or within several processes, including negative regulation of osteoblast differentiation; substrate adhesion-dependent cell spreading; and type II pneumocyte differentiation. Predicted to be located in endoplasmic reticulum. [provided by Alliance of Genome Resources, Jul 2025]",
+    "ncbi_gene_id": "64778",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/64778",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "与细胞铺展、黏附及分化相关"
+  },
+  "RPLP1": {
+    "name": "ribosomal protein lateral stalk subunit P1",
+    "summary": "Ribosomes, the organelles that catalyze protein synthesis, consist of a small 40S subunit and a large 60S subunit. Together these subunits are composed of 4 RNA species and approximately 80 structurally distinct proteins. This gene encodes a ribosomal phosphoprotein that is a component of the 60S subunit. The protein, which is a functional equivalent of the E. coli L7/L12 ribosomal protein, belongs to the L12P family of ribosomal proteins. It plays an important role in the elongation step of protein synthesis. Unlike most ribosomal proteins, which are basic, the encoded protein is acidic. Its C-terminal end is nearly identical to the C-terminal ends of the ribosomal phosphoproteins P0 and P2. The P1 protein can interact with P0 and P2 to form a pentameric complex consisting of P1 and P2 dimers, and a P0 monomer. The protein is located in the cytoplasm. Two alternatively spliced transcript variants that encode different proteins have been observed. As is typical for genes encoding ribosomal proteins, there are multiple processed pseudogenes of this gene dispersed through the genome. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "6176",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/6176",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4193%2C5054%2C302%2C1915%2C2597%2C4508%2C2512%2C10397%2C6711%2C4512%2C4538%2C4513%2C64778%2C6176%2C4514%2C107075310&retmode=json",
+    "role": "核糖体组件，参与蛋白质生产"
+  },
+  "MT-ATP6": {
+    "name": "ATP synthase F0 subunit 6",
+    "summary": "Enables proton channel activity. Contributes to proton-transporting ATP synthase activity, rotational mechanism. Involved in proton motive force-driven mitochondrial ATP synthesis and proton transmembrane transport. Located in mitochondrion. Part of proton-transporting ATP synthase complex. Implicated in several diseases, including Leber hereditary optic neuropathy; Leigh disease; NARP syndrome; multiple sclerosis; and systemic lupus erythematosus. [provided by Alliance of Genome Resources, Oct 2026]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4508",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4508,4512,4513,4514,4538&retmode=json",
+    "ncbi_gene_id": "4508",
+    "role": "线粒体呼吸链/ATP合成装置的组件，参与供能",
+    "ncbi_symbol": "ATP6"
+  },
+  "MT-CO1": {
+    "name": "cytochrome c oxidase subunit I",
+    "summary": "Contributes to cytochrome-c oxidase activity. Predicted to be involved in aerobic respiration; positive regulation of vasoconstriction; and respiratory electron transport chain. Located in mitochondrial inner membrane. Part of respiratory chain complex IV. [provided by Alliance of Genome Resources, Oct 2026]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4512",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4508,4512,4513,4514,4538&retmode=json",
+    "ncbi_gene_id": "4512",
+    "role": "线粒体呼吸链/ATP合成装置的组件，参与供能",
+    "ncbi_symbol": "COX1"
+  },
+  "MT-CO2": {
+    "name": "cytochrome c oxidase subunit II",
+    "summary": "Contributes to cytochrome-c oxidase activity. Predicted to be involved in mitochondrial electron transport, cytochrome c to oxygen and positive regulation of vasoconstriction. Located in mitochondrial inner membrane. Part of respiratory chain complex IV. Biomarker of Huntington's disease and stomach cancer. [provided by Alliance of Genome Resources, Jul 2025]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4513",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4508,4512,4513,4514,4538&retmode=json",
+    "ncbi_gene_id": "4513",
+    "role": "线粒体呼吸链/ATP合成装置的组件，参与供能",
+    "ncbi_symbol": "COX2"
+  },
+  "MT-CO3": {
+    "name": "cytochrome c oxidase subunit III",
+    "summary": "Predicted to enable electron transfer activity. Predicted to contribute to cytochrome-c oxidase activity. Involved in respiratory chain complex IV assembly. Located in mitochondrial inner membrane. Part of respiratory chain complex IV. Implicated in MELAS syndrome. [provided by Alliance of Genome Resources, Oct 2026]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4514",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4508,4512,4513,4514,4538&retmode=json",
+    "ncbi_gene_id": "4514",
+    "role": "线粒体呼吸链/ATP合成装置的组件，参与供能",
+    "ncbi_symbol": "COX3"
+  },
+  "MT-ND4": {
+    "name": "NADH dehydrogenase subunit 4",
+    "summary": "Enables NADH dehydrogenase (ubiquinone) activity and identical protein binding activity. Involved in mitochondrial electron transport, NADH to ubiquinone and mitochondrial respiratory chain complex I assembly. Located in extracellular region and mitochondrial inner membrane. Part of respiratory chain complex I. Implicated in Leber hereditary optic neuropathy; Parkinson's disease; macular degeneration; and schizophrenia. Biomarker of Alzheimer's disease. [provided by Alliance of Genome Resources, Oct 2026]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4538",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4508,4512,4513,4514,4538&retmode=json",
+    "ncbi_gene_id": "4538",
+    "role": "线粒体呼吸链/ATP合成装置的组件，参与供能",
+    "ncbi_symbol": "ND4"
+  },
+  "MYC": {
+    "name": "MYC proto-oncogene, bHLH transcription factor",
+    "summary": "This gene is a proto-oncogene and encodes a nuclear phosphoprotein that plays a role in cell cycle progression, apoptosis and cellular transformation. The encoded protein forms a heterodimer with the related transcription factor MAX. This complex binds to the E box DNA consensus sequence and regulates the transcription of specific target genes. Amplification of this gene is frequently observed in numerous human cancers. Translocations involving this gene are associated with Burkitt lymphoma and multiple myeloma in human patients. There is evidence to show that translation initiates both from an upstream, in-frame non-AUG (CUG) and a downstream AUG start site, resulting in the production of two isoforms with distinct N-termini. [provided by RefSeq, Aug 2017]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4609",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4609&retmode=json",
+    "ncbi_gene_id": "4609",
+    "ncbi_symbol": "MYC",
+    "role": "调节一批生长、分裂及代谢基因的转录因子"
+  },
+  "NPM1": {
+    "name": "nucleophosmin 1",
+    "summary": "The protein encoded by this gene is involved in several cellular processes, including centrosome duplication, protein chaperoning, and cell proliferation. The encoded phosphoprotein shuttles between the nucleolus, nucleus, and cytoplasm, chaperoning ribosomal proteins and core histones from the nucleus to the cytoplasm. This protein is also known to sequester the tumor suppressor ARF in the nucleolus, protecting it from degradation until it is needed. Mutations in this gene are associated with acute myeloid leukemia. Dozens of pseudogenes of this gene have been identified. [provided by RefSeq, Aug 2017]",
+    "ncbi_gene_id": "4869",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4869",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4609%2C4869%2C1026%2C983%2C5111%2C4691%2C150383%2C731404%2C729194%2C1202&retmode=json",
+    "role": "参与核糖体组件运输、蛋白伴护和增殖调节"
+  },
+  "CDKN1A": {
+    "name": "cyclin dependent kinase inhibitor 1A",
+    "summary": "This gene encodes a potent cyclin-dependent kinase inhibitor. The encoded protein binds to and inhibits the activity of cyclin-cyclin-dependent kinase2 or -cyclin-dependent kinase4 complexes, and thus functions as a regulator of cell cycle progression at G1. The expression of this gene is tightly controlled by the tumor suppressor protein p53, through which this protein mediates the p53-dependent cell cycle G1 phase arrest in response to a variety of stress stimuli. This protein can interact with proliferating cell nuclear antigen, a DNA polymerase accessory factor, and plays a regulatory role in S phase DNA replication and DNA damage repair. This protein was reported to be specifically cleaved by CASP3-like caspases, which thus leads to a dramatic activation of cyclin-dependent kinase2, and may be instrumental in the execution of apoptosis following caspase activation. Mice that lack this gene have the ability to regenerate damaged or missing tissue. Multiple alternatively spliced variants have been found for this gene. [provided by RefSeq, Sep 2015]",
+    "ncbi_gene_id": "1026",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/1026",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4609%2C4869%2C1026%2C983%2C5111%2C4691%2C150383%2C731404%2C729194%2C1202&retmode=json",
+    "role": "抑制细胞周期激酶，相当于分裂流程的刹车"
+  },
+  "CDK1": {
+    "name": "cyclin dependent kinase 1",
+    "summary": "The protein encoded by this gene is a member of the Ser/Thr protein kinase family. This protein is a catalytic subunit of the highly conserved protein kinase complex known as M-phase promoting factor (MPF), which is essential for G2/M phase transitions of eukaryotic cell cycle. Mitotic cyclins stably associate with this protein and function as regulatory subunits. The kinase activity of this protein is controlled by cyclin accumulation and destruction through the cell cycle. The phosphorylation and dephosphorylation of this protein also play important regulatory roles in cell cycle control. Alternatively spliced transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, May 2023]",
+    "ncbi_gene_id": "983",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/983",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4609%2C4869%2C1026%2C983%2C5111%2C4691%2C150383%2C731404%2C729194%2C1202&retmode=json",
+    "role": "推动细胞从准备阶段进入有丝分裂"
+  },
+  "PCNA": {
+    "name": "proliferating cell nuclear antigen",
+    "summary": "The protein encoded by this gene is found in the nucleus and is a cofactor of DNA polymerase delta. The encoded protein acts as a homotrimer and helps increase the processivity of leading strand synthesis during DNA replication. In response to DNA damage, this protein is ubiquitinated and is involved in the RAD6-dependent DNA repair pathway. Two transcript variants encoding the same protein have been found for this gene. Pseudogenes of this gene have been described on chromosome 4 and on the X chromosome. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "5111",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5111",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4609%2C4869%2C1026%2C983%2C5111%2C4691%2C150383%2C731404%2C729194%2C1202&retmode=json",
+    "role": "帮助DNA复制连续进行，也参与DNA修复"
+  },
+  "NCL": {
+    "name": "nucleolin multifunctional protein",
+    "summary": "Nucleolin (NCL), a eukaryotic nucleolar phosphoprotein, is involved in the synthesis and maturation of ribosomes. It is located mainly in dense fibrillar regions of the nucleolus. Human NCL gene consists of 14 exons with 13 introns and spans approximately 11kb. The intron 11 of the NCL gene encodes a small nucleolar RNA, termed U20. [provided by RefSeq, Jul 2008]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4691",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4691&retmode=json",
+    "ncbi_gene_id": "4691",
+    "role": "参与核糖体合成和成熟，支撑蛋白生产装置"
+  },
+  "CTSL": {
+    "name": "cathepsin L",
+    "summary": "The protein encoded by this gene is a lysosomal cysteine proteinase that plays a major role in intracellular protein catabolism. Its substrates include collagen and elastin, as well as alpha-1 protease inhibitor, a major controlling element of neutrophil elastase activity. The encoded protein has been implicated in several pathologic processes, including myofibril necrosis in myopathies and in myocardial ischemia, and in the renal tubular response to proteinuria. This protein, which is a member of the peptidase C1 family, is a dimer composed of disulfide-linked heavy and light chains, both produced from a single protein precursor. Additionally, this protein cleaves the S1 subunit of the SARS-CoV-2 spike protein, which is necessary for entry of the virus into the cell. [provided by RefSeq, Aug 2020]",
+    "ncbi_gene_id": "1514",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/1514",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "溶酶体内的蛋白降解酶"
+  },
+  "AREG": {
+    "name": "amphiregulin",
+    "summary": "The protein encoded by this gene is a member of the epidermal growth factor family. It is an autocrine growth factor as well as a mitogen for astrocytes, Schwann cells and fibroblasts. It is related to epidermal growth factor (EGF) and transforming growth factor alpha (TGF-alpha). The protein interacts with the EGF/TGF-alpha receptor to promote the growth of normal epithelial cells, and it inhibits the growth of certain aggressive carcinoma cell lines. It also functions in mammary gland, oocyte and bone tissue development. This gene is associated with a psoriasis-like skin phenotype, and is also associated with other pathological disorders, including various types of cancers and inflammatory conditions. [provided by RefSeq, Apr 2014]",
+    "ncbi_gene_id": "374",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/374",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "作用于EGF受体的生长信号分子"
+  },
+  "CALM1": {
+    "name": "calmodulin 1",
+    "summary": "This gene encodes one of three calmodulin proteins which are members of the EF-hand calcium-binding protein family. Calcium-induced activation of calmodulin regulates and modulates the function of cardiac ion channels. Two pseudogenes have been identified on chromosome 7 and X. Multiple transcript variants encoding different isoforms have been found for this gene.A missense mutation in the CALM1 gene has been associated with ventricular tachycardia.[provided by RefSeq, May 2020]",
+    "ncbi_gene_id": "801",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/801",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "钙信号传感/调节蛋白，连接多个下游流程"
+  },
+  "ALAS2": {
+    "name": "5'-aminolevulinate synthase 2",
+    "summary": "The product of this gene specifies an erythroid-specific mitochondrially located enzyme. The encoded protein catalyzes the first step in the heme biosynthetic pathway. Defects in this gene cause X-linked pyridoxine-responsive sideroblastic anemia. Alternatively spliced transcript variants encoding different isoforms have been identified. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "212",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/212",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "红系细胞合成血红素流程的第一步酶"
+  },
+  "CALM2": {
+    "name": "calmodulin 2",
+    "summary": "This gene is a member of the calmodulin gene family. There are three distinct calmodulin genes dispersed throughout the genome that encode the identical protein, but differ at the nucleotide level. Calmodulin is a calcium binding protein that plays a role in signaling pathways, cell cycle progression and proliferation. Several infants with severe forms of long-QT syndrome (LQTS) who displayed life-threatening ventricular arrhythmias together with delayed neurodevelopment and epilepsy were found to have mutations in either this gene or another member of the calmodulin gene family (PMID:23388215). Mutations in this gene have also been identified in patients with less severe forms of LQTS (PMID:24917665), while mutations in another calmodulin gene family member have been associated with catecholaminergic polymorphic ventricular tachycardia (CPVT)(PMID:23040497), a rare disorder thought to be the cause of a significant fraction of sudden cardiac deaths in young individuals. Pseudogenes of this gene are found on chromosomes 10, 13, and 17. Alternative splicing results in multiple transcript variants encoding different isoforms. [provided by RefSeq, Mar 2015]",
+    "ncbi_gene_id": "805",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/805",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "钙信号调节蛋白，也参与增殖相关信号"
+  },
+  "GRB10": {
+    "name": "growth factor receptor bound protein 10",
+    "summary": "The product of this gene belongs to a small family of adapter proteins that are known to interact with a number of receptor tyrosine kinases and signaling molecules. This gene encodes a growth factor receptor-binding protein that interacts with insulin receptors and insulin-like growth-factor receptors. Overexpression of some isoforms of the encoded protein inhibits tyrosine kinase activity and results in growth suppression. This gene is imprinted in a highly isoform- and tissue-specific manner, with expression observed from the paternal allele in the brain, and from the maternal allele in the placental trophoblasts. Alternatively spliced transcript variants encoding different isoforms have been identified. [provided by RefSeq, Oct 2010]",
+    "ncbi_gene_id": "2887",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/2887",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "生长因子受体的接头蛋白，调节信号传递"
+  },
+  "GBE1": {
+    "name": "1,4-alpha-glucan branching enzyme 1",
+    "summary": "The protein encoded by this gene is a glycogen branching enzyme that catalyzes the transfer of alpha-1,4-linked glucosyl units from the outer end of a glycogen chain to an alpha-1,6 position on the same or a neighboring glycogen chain. Branching of the chains is essential to increase the solubility of the glycogen molecule and, consequently, in reducing the osmotic pressure within cells. Highest level of this enzyme are found in liver and muscle. Mutations in this gene are associated with glycogen storage disease IV (also known as Andersen's disease). [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "2632",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/2632",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "给糖原加分支，参与糖的储存管理"
+  },
+  "CA12": {
+    "name": "carbonic anhydrase 12",
+    "summary": "Carbonic anhydrases (CAs) are a large family of zinc metalloenzymes that catalyze the reversible hydration of carbon dioxide. They participate in a variety of biological processes, including respiration, calcification, acid-base balance, bone resorption, and the formation of aqueous humor, cerebrospinal fluid, saliva, and gastric acid. This gene product is a type I membrane protein that is highly expressed in normal tissues, such as kidney, colon and pancreas, and has been found to be overexpressed in 10% of clear cell renal carcinomas. Three transcript variants encoding different isoforms have been identified for this gene. [provided by RefSeq, Jun 2014]",
+    "ncbi_gene_id": "771",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/771",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "参与二氧化碳转换和酸碱平衡"
+  },
+  "CRYM": {
+    "name": "crystallin mu",
+    "summary": "Crystallins are separated into two classes: taxon-specific and ubiquitous. The former class is also called phylogenetically-restricted crystallins. The latter class constitutes the major proteins of vertebrate eye lens and maintains the transparency and refractive index of the lens. This gene encodes a taxon-specific crystallin protein that binds NADPH and has sequence similarity to bacterial ornithine cyclodeaminases. The encoded protein does not perform a structural role in lens tissue, and instead it binds thyroid hormone for possible regulatory or developmental roles. Mutations in this gene have been associated with autosomal dominant non-syndromic deafness. [provided by RefSeq, Sep 2014]",
+    "ncbi_gene_id": "1428",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/1428",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "参与甲状腺激素结合与细胞内调节"
+  },
+  "DHRS2": {
+    "name": "dehydrogenase/reductase 2",
+    "summary": "This gene encodes a member of the short-chain dehydrogenases/reductases (SDR) family, which has over 46,000 members. Members of this family are enzymes that metabolize many different compounds, such as steroid hormones, prostaglandins, retinoids, lipids and xenobiotics. Alternative promoter use and alternative splicing results in multiple transcript variants. [provided by RefSeq, Feb 2017]",
+    "ncbi_gene_id": "10202",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/10202",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "氧化还原酶家族成员，参与化合物代谢"
+  },
+  "EIF2B3": {
+    "name": "eukaryotic translation initiation factor 2B subunit gamma",
+    "summary": "The protein encoded by this gene is one of the subunits of initiation factor eIF2B, which catalyzes the exchange of eukaryotic initiation factor 2-bound GDP for GTP. It has also been found to function as a cofactor of hepatitis C virus internal ribosome entry site-mediated translation. Mutations in this gene have been associated with leukodystrophy with vanishing white matter. Alternatively spliced transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Oct 2009]",
+    "ncbi_gene_id": "8891",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/8891",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "翻译起始装置的组件，参与启动蛋白生产"
+  },
+  "BLVRB": {
+    "name": "biliverdin reductase B",
+    "summary": "Enables biliverdin reductase [NAD(P)H] activity; oxidoreductase activity, acting on the CH-NH group of donors, NAD or NADP as acceptor; and peptidyl-cysteine S-nitrosylase activity. Involved in heme catabolic process; megakaryocyte differentiation; and negative regulation of insulin receptor signaling pathway. Located in cytosol. [provided by Alliance of Genome Resources, Oct 2026]",
+    "ncbi_gene_id": "645",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/645",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "胆绿素还原酶，参与血红素分解相关代谢"
+  },
+  "ARL6IP1": {
+    "name": "ARL6 interacting reticulophagy regulator 1",
+    "summary": "This gene belongs to the ARL6ip family and encodes a transmembrane protein that is predominantly localized to intracytoplasmic membranes. It is highly expressed in early myeloid progenitor cells and thought to be involved in protein transport, membrane trafficking, or cell signaling during hematopoietic maturation. Mutations in this gene are associated with spastic paraplegia 61 (SPG61). Alternatively spliced transcript variants have been found for this gene. [provided by RefSeq, Sep 2015]",
+    "ncbi_gene_id": "23204",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/23204",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "细胞内膜蛋白，参与膜结构、运输及相关调节"
+  },
+  "DCTPP1": {
+    "name": "dCTP pyrophosphatase 1",
+    "summary": "The protein encoded by this gene is dCTP pyrophosphatase, which converts dCTP to dCMP and inorganic pyrophosphate. The encoded protein also displays weak activity against dTTP and dATP, but none against dGTP. This protein may be responsible for eliminating excess dCTP after DNA synthesis and may prevent overmethylation of CpG islands. Three transcript variants, one protein-coding and the other two non-protein coding, have been found for this gene. [provided by RefSeq, Dec 2015]",
+    "ncbi_gene_id": "79077",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/79077",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "处理多余的dCTP，调节DNA原料池"
+  },
+  "CPXM1": {
+    "name": "carboxypeptidase X, M14 family member 1",
+    "summary": "This gene likely encodes a member of the carboxypeptidase family of proteins. Cloning of a comparable locus in mouse indicates that the encoded protein contains a discoidin domain and a carboxypeptidase domain, but the protein appears to lack residues necessary for carboxypeptidase activity.[provided by RefSeq, May 2010]",
+    "ncbi_gene_id": "56265",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/56265",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=1514%2C374%2C801%2C212%2C805%2C2887%2C2632%2C771%2C1428%2C10202%2C8891%2C645%2C23204%2C79077%2C56265&retmode=json",
+    "role": "羧肽酶家族样蛋白，不能据名字假定具备切割活性"
+  },
+  "PTK2": {
+    "name": "protein tyrosine kinase 2",
+    "summary": "This gene encodes a cytoplasmic protein tyrosine kinase which is found concentrated in the focal adhesions that form between cells growing in the presence of extracellular matrix constituents. The encoded protein is a member of the FAK subfamily of protein tyrosine kinases but lacks significant sequence similarity to kinases from other subfamilies. Activation of this gene may be an important early step in cell growth and intracellular signal transduction pathways triggered in response to certain neural peptides or to cell interactions with the extracellular matrix. Several transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jun 2017]",
+    "ncbi_gene_id": "5747",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5747",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "黏附位点的信号激酶，连接贴附和生长信号"
+  },
+  "MKI67": {
+    "name": "marker of proliferation Ki-67",
+    "summary": "Enables RNA binding activity and molecular condensate scaffold activity. Involved in chromosome segregation and regulation of mitotic nuclear division. Located in chromosome; nucleolus; and nucleoplasm. Is active in condensed chromosome. Implicated in Crohn's disease; breast cancer; endocrine gland cancer (multiple); graft-versus-host disease; and human immunodeficiency virus infectious disease. Biomarker of several diseases, including Barrett's esophagus; disease of cellular proliferation (multiple); interstitial cystitis; neutropenia; and systemic lupus erythematosus. [provided by Alliance of Genome Resources, Oct 2026]",
+    "ncbi_gene_id": "4288",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4288",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "参与分裂时染色体组织，常作增殖标志"
+  },
+  "HSP90AA1": {
+    "name": "heat shock protein 90 alpha family class A member 1",
+    "summary": "The protein encoded by this gene is an inducible molecular chaperone that functions as a homodimer. The encoded protein aids in the proper folding of specific target proteins by use of an ATPase activity that is modulated by co-chaperones. Two transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jan 2012]",
+    "ncbi_gene_id": "3320",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3320",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "蛋白折叠伴护，帮助其他蛋白保持可用形状"
+  },
+  "LGALS1": {
+    "name": "galectin 1",
+    "summary": "The galectins are a family of beta-galactoside-binding proteins implicated in modulating cell-cell and cell-matrix interactions. This gene product may act as an autocrine negative growth factor that regulates cell proliferation. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "3956",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3956",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "结合糖链，调节细胞间互动和增殖"
+  },
+  "PSAP": {
+    "name": "prosaposin",
+    "summary": "This gene encodes a highly conserved preproprotein that is proteolytically processed to generate four main cleavage products including saposins A, B, C, and D. Each domain of the precursor protein is approximately 80 amino acid residues long with nearly identical placement of cysteine residues and glycosylation sites. Saposins A-D localize primarily to the lysosomal compartment where they facilitate the catabolism of glycosphingolipids with short oligosaccharide groups. The precursor protein exists both as a secretory protein and as an integral membrane protein and has neurotrophic activities. Mutations in this gene have been associated with Gaucher disease and metachromatic leukodystrophy. Alternative splicing results in multiple transcript variants, at least one of which encodes an isoform that is proteolytically processed. [provided by RefSeq, Feb 2016]",
+    "ncbi_gene_id": "5660",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5660",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "其加工产物帮助溶酶体分解糖鞘脂"
+  },
+  "GYPB": {
+    "name": "glycophorin B (MNS blood group)",
+    "summary": "Glycophorins A (GYPA) and B (GYPB) are major sialoglycoproteins of the human erythrocyte membrane which bear the antigenic determinants for the MN and Ss blood groups. GYPB gene consists of 5 exons and has 97% sequence homology with GYPA from the 5' UTR to the coding sequence encoding the first 45 amino acids. In addition to the M or N and S or s antigens, that commonly occur in all populations, about 40 related variant phenotypes have been identified. These variants include all the variants of the Miltenberger complex and several isoforms of Sta; also, Dantu, Sat, He, Mg, and deletion variants Ena, S-s-U- and Mk. Most of the variants are the result of gene recombinations between GYPA and GYPB. Alternate splicing results in multiple transcript variants. [provided by RefSeq, Jan 2015]",
+    "ncbi_gene_id": "2994",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/2994",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "红细胞膜糖蛋白，是血型抗原的载体之一"
+  },
+  "H1-0": {
+    "name": "H1.0 linker histone",
+    "summary": "Histones are basic nuclear proteins that are responsible for the nucleosome structure of the chromosomal fiber in eukaryotes. Nucleosomes consist of approximately 146 bp of DNA wrapped around a histone octamer composed of pairs of each of the four core histones (H2A, H2B, H3, and H4). The chromatin fiber is further compacted through the interaction of a linker histone, H1, with the DNA between the nucleosomes to form higher order chromatin structures. This gene is intronless and encodes a replication-independent histone that is a member of the histone H1 family. [provided by RefSeq, Oct 2015]",
+    "ncbi_gene_id": "3005",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3005",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "连接组蛋白，参与把DNA包装成染色质"
+  },
+  "H3-3B": {
+    "name": "H3.3 histone B",
+    "summary": "Histones are basic nuclear proteins that are responsible for the nucleosome structure of the chromosomal fiber in eukaryotes. Two molecules of each of the four core histones (H2A, H2B, H3, and H4) form an octamer, around which approximately 146 bp of DNA is wrapped in repeating units, called nucleosomes. The linker histone, H1, interacts with linker DNA between nucleosomes and functions in the compaction of chromatin into higher order structures. This gene contains introns and its mRNA is polyadenylated, unlike most histone genes. The protein encoded by this gene is a replication-independent histone that is a member of the histone H3 family. Pseudogenes of this gene have been identified on the X chromosome, and on chromosomes 5, 13 and 17. [provided by RefSeq, Oct 2015]",
+    "ncbi_gene_id": "3021",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3021",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "组蛋白组件，参与DNA包装与染色质状态"
+  },
+  "MGST1": {
+    "name": "microsomal glutathione S-transferase 1",
+    "summary": "The MAPEG (Membrane Associated Proteins in Eicosanoid and Glutathione metabolism) family consists of six human proteins, two of which are involved in the production of leukotrienes and prostaglandin E, important mediators of inflammation. Other family members, demonstrating glutathione S-transferase and peroxidase activities, are involved in cellular defense against toxic, carcinogenic, and pharmacologically active electrophilic compounds. This gene encodes a protein that catalyzes the conjugation of glutathione to electrophiles and the reduction of lipid hydroperoxides. This protein is localized to the endoplasmic reticulum and outer mitochondrial membrane where it is thought to protect these membranes from oxidative stress. Several transcript variants, some non-protein coding and some protein coding, have been found for this gene. [provided by RefSeq, May 2012]",
+    "ncbi_gene_id": "4257",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4257",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "谷胱甘肽相关防御酶，参与处理氧化和外来化合物压力"
+  },
+  "JPT1": {
+    "name": "Jupiter microtubule associated homolog 1",
+    "summary": "Located in cytosol and nucleoplasm. [provided by Alliance of Genome Resources, Jun 2026]",
+    "ncbi_gene_id": "51155",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/51155",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "微管相关同源蛋白；不能据此指定单一休眠或分裂职责"
+  },
+  "NDUFAF2": {
+    "name": "NADH:ubiquinone oxidoreductase complex assembly factor 2",
+    "summary": "NADH:ubiquinone oxidoreductase (complex I) catalyzes the transfer of electrons from NADH to ubiquinone (coenzyme Q) in the first step of the mitochondrial respiratory chain, resulting in the translocation of protons across the inner mitochondrial membrane. This gene encodes a complex I assembly factor. Mutations in this gene cause progressive encephalopathy resulting from mitochondrial complex I deficiency. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "91942",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/91942",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "帮助装配线粒体呼吸链复合体I"
+  },
+  "HBZ": {
+    "name": "hemoglobin subunit zeta",
+    "summary": "Zeta-globin is an alpha-like hemoglobin. The zeta-globin polypeptide is synthesized in the yolk sac of the early embryo, while alpha-globin is produced throughout fetal and adult life. The zeta-globin gene is a member of the human alpha-globin gene cluster that includes five functional genes and two pseudogenes. The order of genes is: 5' - zeta - pseudozeta - mu - pseudoalpha-1 - alpha-2 -alpha-1 - theta1 - 3'. [provided by RefSeq, Nov 2009]",
+    "ncbi_gene_id": "3050",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3050",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "早期发育阶段的血红蛋白亚基"
+  },
+  "PSMG1": {
+    "name": "proteasome assembly chaperone 1",
+    "summary": "Enables molecular adaptor activity. Involved in chaperone-mediated protein complex assembly and proteasome core complex assembly. Located in several cellular components, including Golgi apparatus; endoplasmic reticulum; and nucleoplasm. Part of protein folding chaperone complex. [provided by Alliance of Genome Resources, Jun 2026]",
+    "ncbi_gene_id": "8624",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/8624",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "帮助组装蛋白酶体这个蛋白回收装置"
+  },
+  "PPAT": {
+    "name": "phosphoribosyl pyrophosphate amidotransferase",
+    "summary": "The protein encoded by this gene is a member of the purine/pyrimidine phosphoribosyltransferase family. It is a regulatory allosteric enzyme that catalyzes the first step of de novo purine nucleotide biosythetic pathway. This gene and PAICS/AIRC gene, a bifunctional enzyme catalyzing steps six and seven of this pathway, are located in close proximity on chromosome 4, and divergently transcribed from an intergenic region. [provided by RefSeq, Mar 2011]",
+    "ncbi_gene_id": "5471",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5471",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "新合成嘌呤核苷酸流程的起始酶"
+  },
+  "MRPL15": {
+    "name": "mitochondrial ribosomal protein L15",
+    "summary": "Mammalian mitochondrial ribosomal proteins are encoded by nuclear genes and help in protein synthesis within the mitochondrion. Mitochondrial ribosomes (mitoribosomes) consist of a small 28S subunit and a large 39S subunit. They have an estimated 75% protein to rRNA composition compared to prokaryotic ribosomes, where this ratio is reversed. Another difference between mammalian mitoribosomes and prokaryotic ribosomes is that the latter contain a 5S rRNA. Among different species, the proteins comprising the mitoribosome differ greatly in sequence, and sometimes in biochemical properties, which prevents easy recognition by sequence homology. This gene encodes a 39S subunit protein that belongs to the EcoL15 ribosomal protein family. A pseudogene corresponding to this gene is found on chromosome 15q. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "29088",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/29088",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=5747%2C4288%2C3320%2C3956%2C5660%2C729238%2C2994%2C3005%2C3021%2C4257%2C80347%2C51155%2C23787%2C91942%2C9801%2C3050%2C8624%2C5471%2C29088%2C65001%2C6435&retmode=json",
+    "role": "线粒体核糖体组件，参与其蛋白生产"
+  },
+  "SMAD3": {
+    "name": "SMAD family member 3",
+    "summary": "The SMAD family of proteins are a group of intracellular signal transducer proteins similar to the gene products of the Drosophila gene 'mothers against decapentaplegic' (Mad) and the C. elegans gene Sma. The SMAD3 protein functions in the transforming growth factor-beta signaling pathway, and transmits signals from the cell surface to the nucleus, regulating gene activity and cell proliferation. This protein forms a complex with other SMAD proteins and binds DNA, functioning both as a transcription factor and tumor suppressor. Mutations in this gene are associated with aneurysms-osteoarthritis syndrome and Loeys-Dietz Syndrome 3. [provided by RefSeq, May 2022]",
+    "ncbi_gene_id": "4088",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/4088",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "把TGF-β信号传到细胞核，调节基因活动和增殖"
+  },
+  "SOD2": {
+    "name": "superoxide dismutase 2",
+    "summary": "This gene is a member of the iron/manganese superoxide dismutase family. It encodes a mitochondrial protein that forms a homotetramer and binds one manganese ion per subunit. This protein binds to the superoxide byproducts of oxidative phosphorylation and converts them to hydrogen peroxide and diatomic oxygen. Mutations in this gene have been associated with idiopathic cardiomyopathy (IDC), premature aging, sporadic motor neuron disease, and cancer. Alternative splicing of this gene results in multiple transcript variants. A related pseudogene has been identified on chromosome 1. [provided by RefSeq, Apr 2016]",
+    "ncbi_gene_id": "6648",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/6648",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "清理线粒体产生的超氧自由基"
+  },
+  "VIM": {
+    "name": "vimentin",
+    "summary": "This gene encodes a type III intermediate filament protein. Intermediate filaments, along with microtubules and actin microfilaments, make up the cytoskeleton. The encoded protein is responsible for maintaining cell shape and integrity of the cytoplasm, and stabilizing cytoskeletal interactions. This protein is involved in neuritogenesis and cholesterol transport and functions as an organizer of a number of other critical proteins involved in cell attachment, migration, and signaling. Bacterial and viral pathogens have been shown to attach to this protein on the host cell surface. Mutations in this gene are associated with congenital cataracts in human patients. [provided by RefSeq, Aug 2017]",
+    "ncbi_gene_id": "7431",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/7431",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "细胞骨架中间丝，维持形状并参与迁移相关结构"
+  },
+  "TOP2A": {
+    "name": "DNA topoisomerase II alpha",
+    "summary": "This gene encodes a DNA topoisomerase, an enzyme that controls and alters the topologic states of DNA during transcription. This nuclear enzyme is involved in processes such as chromosome condensation, chromatid separation, and the relief of torsional stress that occurs during DNA transcription and replication. It catalyzes the transient breaking and rejoining of two strands of duplex DNA which allows the strands to pass through one another, thus altering the topology of DNA. Two forms of this enzyme exist as likely products of a gene duplication event. The gene encoding this form, alpha, is localized to chromosome 17 and the beta gene is localized to chromosome 3. The gene encoding this enzyme functions as the target for several anticancer agents and a variety of mutations in this gene have been associated with the development of drug resistance. Reduced activity of this enzyme may also play a role in ataxia-telangiectasia. [provided by RefSeq, Jul 2010]",
+    "ncbi_gene_id": "7153",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/7153",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "解除DNA复制和分离中的缠绕问题"
+  },
+  "TXNIP": {
+    "name": "thioredoxin interacting protein",
+    "summary": "This gene encodes a thioredoxin-binding protein that is a member of the alpha arrestin protein family. Thioredoxin is a thiol-oxidoreductase that is a major regulator of cellular redox signaling which protects cells from oxidative stress. This protein inhibits the antioxidative function of thioredoxin resulting in the accumulation of reactive oxygen species and cellular stress. This protein also functions as a regulator of cellular metabolism and of endoplasmic reticulum (ER) stress. This protein may also function as a tumor suppressor. Alternate splicing results in multiple transcript variants. [provided by RefSeq, Sep 2015]",
+    "ncbi_gene_id": "10628",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/10628",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "参与氧化还原、代谢及应激调节"
+  },
+  "TCP1": {
+    "name": "t-complex 1",
+    "summary": "The protein encoded by this gene is a molecular chaperone that is a member of the chaperonin containing TCP1 complex (CCT), also known as the TCP1 ring complex (TRiC). This complex consists of two identical stacked rings, each containing eight different proteins. Unfolded polypeptides enter the central cavity of the complex and are folded in an ATP-dependent manner. The complex folds various proteins, including actin and tubulin. Alternate transcriptional splice variants of this gene, encoding different isoforms, have been characterized. In addition, three pseudogenes that appear to be derived from this gene have been found. [provided by RefSeq, Jun 2010]",
+    "ncbi_gene_id": "6950",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/6950",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "蛋白折叠伴护复合物的组件"
+  },
+  "PTPRJ": {
+    "name": "protein tyrosine phosphatase receptor type J",
+    "summary": "The protein encoded by this gene is a member of the protein tyrosine phosphatase (PTP) family. PTPs are known to be signaling molecules that regulate a variety of cellular processes, including cell growth, differentiation, mitotic cycle, and oncogenic transformation. This PTP possesses an extracellular region containing five fibronectin type III repeats, a single transmembrane region, and a single intracytoplasmic catalytic domain, and thus represents a receptor-type PTP. This protein is present in all hematopoietic lineages, and was shown to negatively regulate T cell receptor signaling possibly through interfering with the phosphorylation of Phospholipase C Gamma 1 and Linker for Activation of T Cells. This protein can also dephosphorylate the PDGF beta receptor, and may be involved in UV-induced signal transduction. Multiple transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "5795",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5795",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "去除蛋白磷酸标签，调节生长与分化信号"
+  },
+  "RRM2": {
+    "name": "ribonucleotide reductase regulatory subunit M2",
+    "summary": "This gene encodes one of two non-identical subunits for ribonucleotide reductase. This reductase catalyzes the formation of deoxyribonucleotides from ribonucleotides. Synthesis of the encoded protein (M2) is regulated in a cell-cycle dependent fashion. Transcription from this gene can initiate from alternative promoters, which results in two isoforms that differ in the lengths of their N-termini. Related pseudogenes have been identified on chromosomes 1 and X. [provided by RefSeq, Sep 2009]",
+    "ncbi_gene_id": "6241",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/6241",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "帮助制造DNA合成需要的原料"
+  },
+  "UROD": {
+    "name": "uroporphyrinogen decarboxylase",
+    "summary": "This gene encodes an enzyme in the heme biosynthetic pathway. This enzyme is responsible for catalyzing the conversion of uroporphyrinogen to coproporphyrinogen through the removal of four carboxymethyl side chains. Mutations and deficiency in this enzyme are known to cause familial porphyria cutanea tarda and hepatoerythropoetic porphyria.[provided by RefSeq, Aug 2010]",
+    "ncbi_gene_id": "7389",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/7389",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "参与合成血红素的一步酶"
+  },
+  "TSR1": {
+    "name": "TSR1 ribosome maturation factor",
+    "summary": "Enables RNA binding activity. Predicted to be involved in endonucleolytic cleavage of tricistronic rRNA transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) and maturation of SSU-rRNA from tricistronic rRNA transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA). Predicted to be located in cytosol and nucleoplasm. Predicted to be part of 90S preribosome. Predicted to be active in nucleolus. [provided by Alliance of Genome Resources, Jun 2026]",
+    "ncbi_gene_id": "55720",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/55720",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "核糖体成熟因子，参与蛋白生产装置的装配"
+  },
+  "WDR43": {
+    "name": "WD repeat domain 43",
+    "summary": "Enables RNA binding activity. Involved in positive regulation of rRNA processing; positive regulation of transcription by RNA polymerase I; and ribosomal small subunit biogenesis. Located in fibrillar center. Part of small-subunit processome. [provided by Alliance of Genome Resources, Jul 2025]",
+    "ncbi_gene_id": "23160",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/23160",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "参与核糖体RNA加工及小亚基装配"
+  },
+  "SLC25A37": {
+    "name": "solute carrier family 25 member 37",
+    "summary": "SLC25A37 is a solute carrier localized in the mitochondrial inner membrane. It functions as an essential iron importer for the synthesis of mitochondrial heme and iron-sulfur clusters (summary by Chen et al., 2009 [PubMed 19805291]).[supplied by OMIM, Jan 2011]",
+    "ncbi_gene_id": "51312",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/51312",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "把铁送入线粒体，供血红素等合成使用"
+  },
+  "TIMM10": {
+    "name": "translocase of inner mitochondrial membrane 10",
+    "summary": "The mitochondrial protein encoded by this gene belongs to a family of evolutionarily conserved proteins that are organized in heterooligomeric complexes in the mitochondrial intermembrane space. These proteins mediate the import and insertion of hydrophobic membrane proteins into the mitochondrial inner membrane, functioning as intermembrane space chaperones for the highly insoluble carrier proteins. [provided by RefSeq, Nov 2011]",
+    "ncbi_gene_id": "26519",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/26519",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4088%2C6648%2C7431%2C7153%2C10628%2C6950%2C5795%2C6241%2C7389%2C55720%2C23160%2C51312%2C26519&retmode=json",
+    "role": "帮助膜蛋白进入并装在线粒体内膜"
+  },
+  "HSPA5": {
+    "name": "heat shock protein family A (Hsp70) member 5",
+    "summary": "The protein encoded by this gene is a member of the heat shock protein 70 (HSP70) family. This protein localizes to the lumen of the endoplasmic reticulum (ER) where it operates as a typical HSP70 chaperone involved in the folding and assembly of proteins in the ER and is a master regulator of ER homeostasis. During cellular stress, as during viral infection or tumorogenesis, this protein interacts with the transmembrane stress sensor proteins PERK (protein kinase R-like endoplasmic reticulum kinase), IRE1 (inositol-requiring kinase 1), and ATF6 (activating transcription factor 6) where it acts as a repressor of the unfolded protein response (UPR) and also plays a role in cellular apoptosis and senescence. Elevated expression and atypical translocation of this protein to the cell surface has been reported in viral infections and some types of cancer cells. At the cell surface this protein may facilitate viral attachment and entry to host cells. This gene is a therapeutic target for the treatment of coronavirus diseases and chemoresistant cancers. [provided by RefSeq, Jul 2020]",
+    "ncbi_gene_id": "3309",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3309",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "内质网中的蛋白折叠伴护和应激调节"
+  },
+  "PHB1": {
+    "name": "prohibitin 1",
+    "summary": "This gene is evolutionarily conserved, and its product is proposed to play a role in human cellular senescence and tumor suppression. Antiproliferative activity is reported to be localized to the 3' UTR, which is proposed to function as a trans-acting regulatory RNA. Several pseudogenes of this gene have been identified. Alternative splicing results in multiple transcript variants. [provided by RefSeq, Jul 2013]",
+    "ncbi_gene_id": "5245",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5245",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "与细胞衰老、增殖调节相关的保守蛋白"
+  },
+  "CALR": {
+    "name": "calreticulin",
+    "summary": "Calreticulin is a highly conserved chaperone protein which resides primarily in the endoplasmic reticulum, and is involved in a variety of cellular processes, among them, cell adhesion. Additionally, it functions in protein folding quality control and calcium homeostasis. Calreticulin is also found in the nucleus, suggesting that it may have a role in transcription regulation. Systemic lupus erythematosus is associated with increased autoantibody titers against calreticulin. Recurrent mutations in calreticulin have been linked to various neoplasms, including the myeloproliferative type.[provided by RefSeq, May 2020]",
+    "ncbi_gene_id": "811",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/811",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "内质网蛋白折叠质控，并参与钙平衡"
+  },
+  "C1QBP": {
+    "name": "complement C1q binding protein",
+    "summary": "The human complement subcomponent C1q associates with C1r and C1s in order to yield the first component of the serum complement system. The protein encoded by this gene is known to bind to the globular heads of C1q molecules and inhibit C1 activation. This protein has also been identified as the p32 subunit of pre-mRNA splicing factor SF2, as well as a hyaluronic acid-binding protein. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "708",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/708",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "多功能结合蛋白，涉及补体调节和RNA加工相关过程"
+  },
+  "PDE4D": {
+    "name": "phosphodiesterase 4D",
+    "summary": "This gene encodes one of four mammalian counterparts to the fruit fly 'dunce' gene. The encoded protein has 3',5'-cyclic-AMP phosphodiesterase activity and degrades cAMP, which acts as a signal transduction molecule in multiple cell types. This gene uses different promoters to generate multiple alternatively spliced transcript variants that encode functional proteins.[provided by RefSeq, Sep 2009]",
+    "ncbi_gene_id": "5144",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/5144",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "降解cAMP，调节细胞信号持续时间"
+  },
+  "HSP90B1": {
+    "name": "heat shock protein 90 beta family member 1",
+    "summary": "This gene encodes a member of a family of adenosine triphosphate(ATP)-metabolizing molecular chaperones with roles in stabilizing and folding other proteins. The encoded protein is localized to melanosomes and the endoplasmic reticulum. Expression of this protein is associated with a variety of pathogenic states, including tumor formation. There is a microRNA gene located within the 5' exon of this gene. There are pseudogenes for this gene on chromosomes 1 and 15. [provided by RefSeq, Aug 2012]",
+    "ncbi_gene_id": "7184",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/7184",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "内质网蛋白伴护，稳定并帮助折叠其他蛋白"
+  },
+  "HBD": {
+    "name": "hemoglobin subunit delta",
+    "summary": "The delta (HBD) and beta (HBB) genes are normally expressed in the adult: two alpha chains plus two beta chains constitute HbA, which in normal adult life comprises about 97% of the total hemoglobin. Two alpha chains plus two delta chains constitute HbA-2, which with HbF comprises the remaining 3% of adult hemoglobin. Five beta-like globin genes are found within a 45 kb cluster on chromosome 11 in the following order:      5'-epsilon--Ggamma--Agamma--delta--beta-3'. Mutations in the delta-globin gene are associated with beta-thalassemia. [provided by RefSeq, Jul 2008]",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3045",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3045&retmode=json",
+    "ncbi_gene_id": "3045",
+    "role": "血红蛋白δ亚基，参与携氧蛋白的组成"
+  },
+  "EXT1": {
+    "name": "exostosin glycosyltransferase 1",
+    "summary": "This gene encodes an endoplasmic reticulum-resident type II transmembrane glycosyltransferase involved in the chain elongation step of heparan sulfate biosynthesis. Mutations in this gene cause the type I form of multiple exostoses. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "2131",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/2131",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "参与合成细胞表面/细胞外的硫酸乙酰肝素链"
+  },
+  "CCT5": {
+    "name": "chaperonin containing TCP1 subunit 5",
+    "summary": "The protein encoded by this gene is a molecular chaperone that is a member of the chaperonin containing TCP1 complex (CCT), also known as the TCP1 ring complex (TRiC). This complex consists of two identical stacked rings, each containing eight different proteins. Unfolded polypeptides enter the central cavity of the complex and are folded in an ATP-dependent manner. The complex folds various proteins, including actin and tubulin. Mutations in this gene cause hereditary sensory and autonomic neuropathy with spastic paraplegia (HSNSP). Alternative splicing results in multiple transcript variants. Related pseudogenes have been identified on chromosomes 5 and 13. [provided by RefSeq, Apr 2015]",
+    "ncbi_gene_id": "22948",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/22948",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "蛋白折叠伴护复合物组件"
+  },
+  "BTG1": {
+    "name": "BTG anti-proliferation factor 1",
+    "summary": "This gene is a member of an anti-proliferative gene family that regulates cell growth and differentiation. Expression of this gene is highest in the G0/G1 phases of the cell cycle and downregulated when cells progressed through G1. The encoded protein interacts with several nuclear receptors, and functions as a coactivator of cell differentiation. This locus has been shown to be involved in a t(8;12)(q24;q22) chromosomal translocation in a case of B-cell chronic lymphocytic leukemia. [provided by RefSeq, Oct 2008]",
+    "ncbi_gene_id": "694",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/694",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json"
+  },
+  "HSPE1": {
+    "name": "heat shock protein family E (Hsp10) member 1",
+    "summary": "This gene encodes a major heat shock protein which functions as a chaperonin. Its structure consists of a heptameric ring which binds to another heat shock protein in order to form a symmetric, functional heterodimer which enhances protein folding in an ATP-dependent manner. This gene and its co-chaperonin, HSPD1, are arranged in a head-to-head orientation on chromosome 2. Naturally occurring read-through transcription occurs between this locus and the neighboring locus MOBKL3.[provided by RefSeq, Feb 2011]",
+    "ncbi_gene_id": "3336",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/3336",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "与其他伴护蛋白配合帮助蛋白折叠"
+  },
+  "PAICS": {
+    "name": "phosphoribosylaminoimidazole carboxylase and phosphoribosylaminoimidazolesuccinocarboxamide synthase",
+    "summary": "This gene encodes a bifunctional enzyme containing phosphoribosylaminoimidazole carboxylase activity in its N-terminal region and phosphoribosylaminoimidazole succinocarboxamide synthetase in its C-terminal region. It catalyzes steps 6 and 7 of purine biosynthesis. The gene is closely linked and divergently transcribed with a locus that encodes an enzyme in the same pathway, and transcription of the two genes is coordinately regulated. The human genome contains several pseudogenes of this gene. Multiple transcript variants encoding different isoforms have been found for this gene. [provided by RefSeq, Jul 2008]",
+    "ncbi_gene_id": "10606",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/10606",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "嘌呤合成的两步酶，为核酸原料供给服务"
+  },
+  "RRP1B": {
+    "name": "ribosomal RNA processing 1B",
+    "summary": "Enables transcription coactivator activity. Involved in cellular response to virus; positive regulation of apoptotic process; and positive regulation of transcription by RNA polymerase II. Located in chromosome; granular component; and nucleoplasm. [provided by Alliance of Genome Resources, Jul 2025]",
+    "ncbi_gene_id": "23076",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/23076",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "参与转录及细胞应答调节，不能仅凭名字推断唯一职责"
+  },
+  "KANSL1": {
+    "name": "KAT8 regulatory NSL complex subunit 1",
+    "summary": "This gene encodes a nuclear protein that is a subunit of two protein complexes involved with histone acetylation, the MLL1 complex and the NSL1 complex. The encoded protein has been implicated in a variety of cellular processes including enhancer regulation, cell proliferation, and mitosis. Mutations in this gene are associated with Koolen-de Vries Syndrome. [provided by RefSeq, May 2022]",
+    "ncbi_gene_id": "284058",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/284058",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "组蛋白乙酰化复合物组件，参与染色质调节"
+  },
+  "FAM178B": {
+    "name": "family with sequence similarity 178 member B",
+    "summary": "",
+    "ncbi_gene_id": "51252",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/51252",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=3309%2C5245%2C811%2C708%2C5144%2C5473%2C7184%2C3045%2C2131%2C22948%2C694%2C3336%2C10606%2C23076%2C284058%2C51252%2C100187828%2C5059&retmode=json",
+    "role": "目前功能注释有限，不强行指定职责"
+  },
+  "TOMM40": {
+    "name": "translocase of outer mitochondrial membrane 40",
+    "summary": "The protein encoded by this gene is localized in the outer membrane of the mitochondria. It is the channel-forming subunit of the translocase of the mitochondrial outer membrane (TOM) complex that is essential for import of protein precursors into mitochondria. Alternatively spliced transcript variants have been found for this gene. [provided by RefSeq, Aug 2015]",
+    "ncbi_gene_id": "10452",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/10452",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=10452%2C27044%2C6303%2C81539%2C10861%2C57688%2C401505&retmode=json",
+    "role": "线粒体外膜蛋白导入通道的组件"
+  },
+  "SND1": {
+    "name": "staphylococcal nuclease and tudor domain containing 1",
+    "summary": "This gene encodes a transcriptional co-activator that interacts with the acidic domain of Epstein-Barr virus nuclear antigen 2 (EBNA 2), a transcriptional activator that is required for B-lymphocyte transformation. Other transcription factors that interact with this protein are signal transducers and activators of transcription, STATs. This protein is also thought to be essential for normal cell growth. A similar protein in mammals and other organisms is a component of the RNA-induced silencing complex (RISC). [provided by RefSeq, Jul 2016]",
+    "ncbi_gene_id": "27044",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/27044",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=10452%2C27044%2C6303%2C81539%2C10861%2C57688%2C401505&retmode=json",
+    "role": "参与转录协同调节和RNA相关调控"
+  },
+  "SAT1": {
+    "name": "spermidine/spermine N1-acetyltransferase 1",
+    "summary": "The protein encoded by this gene belongs to the acetyltransferase family, and is a rate-limiting enzyme in the catabolic pathway of polyamine metabolism. It catalyzes the acetylation of spermidine and spermine, and is involved in the regulation of the intracellular concentration of polyamines and their transport out of cells. Defects in this gene are associated with keratosis follicularis spinulosa decalvans (KFSD). Alternatively spliced transcripts have been found for this gene.[provided by RefSeq, Sep 2009]",
+    "ncbi_gene_id": "6303",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/6303",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=10452%2C27044%2C6303%2C81539%2C10861%2C57688%2C401505&retmode=json",
+    "role": "调节精胺/亚精胺等多胺的代谢与浓度"
+  },
+  "ZSWIM6": {
+    "name": "zinc finger SWIM-type containing 6",
+    "summary": "The protein encoded by this gene contains a zinc finger SWI2/SNF2 and MuDR (SWIM) domain. Proteins with SWIM domains have been found in a diverse number of species and are predicted to interact with DNA or proteins. Mutations in this gene result in acromelic frontonasal dysostosis. [provided by RefSeq, Apr 2017]",
+    "ncbi_gene_id": "57688",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/57688",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=10452%2C27044%2C6303%2C81539%2C10861%2C57688%2C401505&retmode=json",
+    "role": "带SWIM结构域，可能参与DNA或蛋白相互作用；功能不宜简化为单一开关"
+  },
+  "TOMM5": {
+    "name": "translocase of outer mitochondrial membrane 5",
+    "summary": "Predicted to be involved in protein insertion into mitochondrial outer membrane. Located in mitochondrion. Part of mitochondrial outer membrane translocase complex. [provided by Alliance of Genome Resources, Oct 2026]",
+    "ncbi_gene_id": "401505",
+    "source": "https://www.ncbi.nlm.nih.gov/gene/401505",
+    "api_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=10452%2C27044%2C6303%2C81539%2C10861%2C57688%2C401505&retmode=json",
+    "role": "线粒体外膜蛋白导入装置的组件"
+  }
+}

@@ -1,0 +1,1825 @@
+{
+  "method": "Post-hoc first 50 up + first 50 down, no deduplication, fixed decoder length features. Not full official prediction.",
+  "metrics": {
+    "screen_Olaparib": {
+      "residual_l2": 0.7519774436950684,
+      "mean_abs_lfc": 0.0034785186871886253,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "name_Pano_structure_Bort": {
+      "residual_l2": 0.7477914690971375,
+      "mean_abs_lfc": 0.0034748909529298544,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "mean_reverse": {
+      "residual_l2": 0.7249552607536316,
+      "mean_abs_lfc": 0.003441036446020007,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "noname_Bortezomib": {
+      "residual_l2": 0.7464773654937744,
+      "mean_abs_lfc": 0.003478905651718378,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "mean_source": {
+      "residual_l2": 0.8685154914855957,
+      "mean_abs_lfc": 0.0034887194633483887,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "dose_0.1": {
+      "residual_l2": 0.8801144957542419,
+      "mean_abs_lfc": 0.0034856030251830816,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "nostructure_Bortezomib": {
+      "residual_l2": 0.7361890077590942,
+      "mean_abs_lfc": 0.0034801634028553963,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "official_k562_MYC": {
+      "residual_l2": 0.7580413222312927,
+      "mean_abs_lfc": 0.01291657891124487,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "screen_Palbociclib": {
+      "residual_l2": 0.7267352938652039,
+      "mean_abs_lfc": 0.0034718839451670647,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "sample_Pano_draw3": {
+      "residual_l2": 0.8840985894203186,
+      "mean_abs_lfc": 0.0034805324394255877,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "sample_k562_draw4": {
+      "residual_l2": 0.6881557106971741,
+      "mean_abs_lfc": 0.01293455995619297,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "mean_other_cell": {
+      "residual_l2": 0.7460715174674988,
+      "mean_abs_lfc": 0.003465256653726101,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "noname_Panobinostat": {
+      "residual_l2": 0.8806931972503662,
+      "mean_abs_lfc": 0.0034918910823762417,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "dose_5.0": {
+      "residual_l2": 0.8814885020256042,
+      "mean_abs_lfc": 0.0034699062816798687,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "repeat_greedy": {
+      "residual_l2": 0.8816267848014832,
+      "mean_abs_lfc": 0.0034915932919830084,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "sample_Pano_draw1": {
+      "residual_l2": 0.8604487776756287,
+      "mean_abs_lfc": 0.0034799135755747557,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "mean_empty": {
+      "residual_l2": 0.818724513053894,
+      "mean_abs_lfc": 0.0034816088154911995,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "mean_shuffled": {
+      "residual_l2": 0.7472602128982544,
+      "mean_abs_lfc": 0.0034571061842143536,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "screen_Bortezomib": {
+      "residual_l2": 0.7497237920761108,
+      "mean_abs_lfc": 0.0034733579959720373,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "screen_Ruxolitinib": {
+      "residual_l2": 0.7447283267974854,
+      "mean_abs_lfc": 0.003480286803096533,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "dose_0.01": {
+      "residual_l2": 0.8505138158798218,
+      "mean_abs_lfc": 0.0034782085567712784,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "screen_Trametinib": {
+      "residual_l2": 0.7981260418891907,
+      "mean_abs_lfc": 0.0034956056624650955,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "nostructure_Panobinostat": {
+      "residual_l2": 0.736948549747467,
+      "mean_abs_lfc": 0.003479339648038149,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "screen_Panobinostat": {
+      "residual_l2": 0.8807003498077393,
+      "mean_abs_lfc": 0.0034901152830570936,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "name_Bort_structure_Pano": {
+      "residual_l2": 0.8815493583679199,
+      "mean_abs_lfc": 0.0034916880540549755,
+      "up_used": 50,
+      "down_used": 50
+    },
+    "sample_Pano_draw2": {
+      "residual_l2": 0.8685091137886047,
+      "mean_abs_lfc": 0.00348738394677639,
+      "up_used": 50,
+      "down_used": 50
+    }
+  },
+  "pairs": [
+    {
+      "a": "screen_Olaparib",
+      "b": "name_Pano_structure_Bort",
+      "residual_cosine": 0.4373739502873578,
+      "residual_rmse": 0.005664611555212597
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "mean_reverse",
+      "residual_cosine": 0.03121202847214332,
+      "residual_rmse": 0.0073212288243223326
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "noname_Bortezomib",
+      "residual_cosine": 0.45201375851078723,
+      "residual_rmse": 0.0055855734121397225
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "mean_source",
+      "residual_cosine": 0.08321305656971058,
+      "residual_rmse": 0.007836745918011591
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "dose_0.1",
+      "residual_cosine": 0.08228120217407967,
+      "residual_rmse": 0.007901394649977422
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "nostructure_Bortezomib",
+      "residual_cosine": 0.32923130428061764,
+      "residual_rmse": 0.006137872557218557
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "screen_Palbociclib",
+      "residual_cosine": 0.5829353454464336,
+      "residual_rmse": 0.004811240576019579
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.0681761080397373,
+      "residual_rmse": 0.00798213761796646
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.053964999856120306,
+      "residual_rmse": 0.007336939291958029
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.08982576757139395,
+      "residual_rmse": 0.007872315083546926
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "dose_5.0",
+      "residual_cosine": 0.09809938971238372,
+      "residual_rmse": 0.007841093380198616
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.08985856930295621,
+      "residual_rmse": 0.007877066291270255
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.0850248210389057,
+      "residual_rmse": 0.00778714498189907
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "mean_empty",
+      "residual_cosine": 0.1346956150261625,
+      "residual_rmse": 0.007365858614456507
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.0399789777161231,
+      "residual_rmse": 0.007396814303981878
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.43318094682605296,
+      "residual_rmse": 0.005692965295384816
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.42737009108331236,
+      "residual_rmse": 0.00570318791863118
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "dose_0.01",
+      "residual_cosine": 0.07584878422478317,
+      "residual_rmse": 0.007774141113833155
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.4661878460780206,
+      "residual_rmse": 0.005709715236874953
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.3254954921262613,
+      "residual_rmse": 0.006158012121704192
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.08815774499789387,
+      "residual_rmse": 0.00787946510576923
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.08819350556486483,
+      "residual_rmse": 0.007883763069930291
+    },
+    {
+      "a": "screen_Olaparib",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.06683211164562386,
+      "residual_rmse": 0.007905636742681101
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "mean_reverse",
+      "residual_cosine": 0.030010075906386373,
+      "residual_rmse": 0.007304637622397765
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "noname_Bortezomib",
+      "residual_cosine": 0.9035442396107364,
+      "residual_rmse": 0.002336833082151475
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "mean_source",
+      "residual_cosine": 0.04878464046817712,
+      "residual_rmse": 0.00796207779070028
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "dose_0.1",
+      "residual_cosine": 0.05329835663384102,
+      "residual_rmse": 0.008004935743401251
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "nostructure_Bortezomib",
+      "residual_cosine": 0.4330299034557179,
+      "residual_rmse": 0.005626954016172287
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "screen_Palbociclib",
+      "residual_cosine": 0.4712013568624436,
+      "residual_rmse": 0.005400730988773684
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.06254257049550675,
+      "residual_rmse": 0.00798745837737179
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.0514396533885544,
+      "residual_rmse": 0.0073261388239590315
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.05242474918951034,
+      "residual_rmse": 0.008011659531433011
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "dose_5.0",
+      "residual_cosine": 0.03652524938581582,
+      "residual_rmse": 0.008081925172234827
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.05221136347276477,
+      "residual_rmse": 0.008017522928099766
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.05448671835000941,
+      "residual_rmse": 0.007895895507271067
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "mean_empty",
+      "residual_cosine": 0.008762604019055048,
+      "residual_rmse": 0.007861544037217234
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.015337092885962638,
+      "residual_rmse": 0.0074701887642777765
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.9559173659248488,
+      "residual_rmse": 0.0015832614126292705
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.7405494068300329,
+      "residual_rmse": 0.003828116333344923
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "dose_0.01",
+      "residual_cosine": 0.08748600971212006,
+      "residual_rmse": 0.007706858022544836
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.4248450338779343,
+      "residual_rmse": 0.005911257195211893
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.42982044980584544,
+      "residual_rmse": 0.00564568728844324
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.052838950669784675,
+      "residual_rmse": 0.00800997082733317
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.052414823279972156,
+      "residual_rmse": 0.008016261501593952
+    },
+    {
+      "a": "name_Pano_structure_Bort",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.04721512462704197,
+      "residual_rmse": 0.007968533402508322
+    },
+    {
+      "a": "mean_reverse",
+      "b": "noname_Bortezomib",
+      "residual_cosine": 0.03152561777329634,
+      "residual_rmse": 0.007292315963980365
+    },
+    {
+      "a": "mean_reverse",
+      "b": "mean_source",
+      "residual_cosine": 0.38411476239798686,
+      "residual_rmse": 0.006354053622293031
+    },
+    {
+      "a": "mean_reverse",
+      "b": "dose_0.1",
+      "residual_cosine": 0.4168176315186466,
+      "residual_rmse": 0.006241692083993456
+    },
+    {
+      "a": "mean_reverse",
+      "b": "nostructure_Bortezomib",
+      "residual_cosine": 0.10943225311212798,
+      "residual_rmse": 0.006943430961071217
+    },
+    {
+      "a": "mean_reverse",
+      "b": "screen_Palbociclib",
+      "residual_cosine": 0.06296723921009442,
+      "residual_rmse": 0.00707592739093177
+    },
+    {
+      "a": "mean_reverse",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.40143998984857554,
+      "residual_rmse": 0.006339767300408902
+    },
+    {
+      "a": "mean_reverse",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.5527539966625665,
+      "residual_rmse": 0.004955422386252323
+    },
+    {
+      "a": "mean_reverse",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.384735148442728,
+      "residual_rmse": 0.006408595466904263
+    },
+    {
+      "a": "mean_reverse",
+      "b": "dose_5.0",
+      "residual_cosine": 0.17977510842423206,
+      "residual_rmse": 0.007375797883035004
+    },
+    {
+      "a": "mean_reverse",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.38352068875529804,
+      "residual_rmse": 0.006419177543975903
+    },
+    {
+      "a": "mean_reverse",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.43348850480041395,
+      "residual_rmse": 0.006063906243550848
+    },
+    {
+      "a": "mean_reverse",
+      "b": "mean_empty",
+      "residual_cosine": 0.4507651720198575,
+      "residual_rmse": 0.00578860564734711
+    },
+    {
+      "a": "mean_reverse",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.6231077144828635,
+      "residual_rmse": 0.004553298297023391
+    },
+    {
+      "a": "mean_reverse",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.02767423223555685,
+      "residual_rmse": 0.007323179894771885
+    },
+    {
+      "a": "mean_reverse",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.05669741115175844,
+      "residual_rmse": 0.0071882792250573275
+    },
+    {
+      "a": "mean_reverse",
+      "b": "dose_0.01",
+      "residual_cosine": 0.14805604629246835,
+      "residual_rmse": 0.007353559431905906
+    },
+    {
+      "a": "mean_reverse",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.046071915309892665,
+      "residual_rmse": 0.007500001397868713
+    },
+    {
+      "a": "mean_reverse",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.11185324955615258,
+      "residual_rmse": 0.006937627906488215
+    },
+    {
+      "a": "mean_reverse",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.38824610766452505,
+      "residual_rmse": 0.006390867358725087
+    },
+    {
+      "a": "mean_reverse",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.38101733440042973,
+      "residual_rmse": 0.006431434768860887
+    },
+    {
+      "a": "mean_reverse",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.3468224340464299,
+      "residual_rmse": 0.006538730132675911
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "mean_source",
+      "residual_cosine": 0.031475782220450665,
+      "residual_rmse": 0.008027382227590654
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "dose_0.1",
+      "residual_cosine": 0.034370831991790994,
+      "residual_rmse": 0.008077551437819101
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "nostructure_Bortezomib",
+      "residual_cosine": 0.4182987917660247,
+      "residual_rmse": 0.005694432574067122
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "screen_Palbociclib",
+      "residual_cosine": 0.49403996549056445,
+      "residual_rmse": 0.005278010069488277
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.043532319752384634,
+      "residual_rmse": 0.008060998453590738
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.03876207546823574,
+      "residual_rmse": 0.007368440705644352
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.03457854599639884,
+      "residual_rmse": 0.00807979969128627
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "dose_5.0",
+      "residual_cosine": 0.019236874367752427,
+      "residual_rmse": 0.008147145156750768
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.03433825162491591,
+      "residual_rmse": 0.008085801588233701
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.037187741392787216,
+      "residual_rmse": 0.00796107627748667
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "mean_empty",
+      "residual_cosine": 0.00817574016097035,
+      "residual_rmse": 0.00785758413855045
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.016485907639166634,
+      "residual_rmse": 0.0074592678660680665
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.9454695900643416,
+      "residual_rmse": 0.0017594518536773946
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.679303668515272,
+      "residual_rmse": 0.004252238922560137
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "dose_0.01",
+      "residual_cosine": 0.06685803576182237,
+      "residual_rmse": 0.00778679926391027
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.43969155335673044,
+      "residual_rmse": 0.0058302218053347685
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.4157497340156414,
+      "residual_rmse": 0.005709769367339312
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.03503584199763485,
+      "residual_rmse": 0.008077950991748763
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.03456214130892891,
+      "residual_rmse": 0.008084461447023348
+    },
+    {
+      "a": "noname_Bortezomib",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.02758639951398436,
+      "residual_rmse": 0.008043261456325836
+    },
+    {
+      "a": "mean_source",
+      "b": "dose_0.1",
+      "residual_cosine": 0.8447379271235524,
+      "residual_rmse": 0.0034703688963518705
+    },
+    {
+      "a": "mean_source",
+      "b": "nostructure_Bortezomib",
+      "residual_cosine": 0.0794876395380736,
+      "residual_rmse": 0.00778334278260197
+    },
+    {
+      "a": "mean_source",
+      "b": "screen_Palbociclib",
+      "residual_cosine": 0.132407223787982,
+      "residual_rmse": 0.007520484458990173
+    },
+    {
+      "a": "mean_source",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.8979864463730761,
+      "residual_rmse": 0.0028207587281837126
+    },
+    {
+      "a": "mean_source",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.5030582750313289,
+      "residual_rmse": 0.005780834443764963
+    },
+    {
+      "a": "mean_source",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.9901402418995606,
+      "residual_rmse": 0.000878861280694091
+    },
+    {
+      "a": "mean_source",
+      "b": "dose_5.0",
+      "residual_cosine": 0.6672447221907274,
+      "residual_rmse": 0.005083851318546102
+    },
+    {
+      "a": "mean_source",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.9918149442197784,
+      "residual_rmse": 0.0008027149775524204
+    },
+    {
+      "a": "mean_source",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.9098383578165229,
+      "residual_rmse": 0.0026147403377495414
+    },
+    {
+      "a": "mean_source",
+      "b": "mean_empty",
+      "residual_cosine": 0.7163708511343327,
+      "residual_rmse": 0.004536544762977541
+    },
+    {
+      "a": "mean_source",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.3581839251843798,
+      "residual_rmse": 0.006556778051885268
+    },
+    {
+      "a": "mean_source",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.04714004420894542,
+      "residual_rmse": 0.00797757633591109
+    },
+    {
+      "a": "mean_source",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.05629980326204526,
+      "residual_rmse": 0.007917260824788786
+    },
+    {
+      "a": "mean_source",
+      "b": "dose_0.01",
+      "residual_cosine": 0.47837050421760485,
+      "residual_rmse": 0.0062526393201834335
+    },
+    {
+      "a": "mean_source",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.16549119392502262,
+      "residual_rmse": 0.007675903398202405
+    },
+    {
+      "a": "mean_source",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.08020622037335498,
+      "residual_rmse": 0.007783649466648911
+    },
+    {
+      "a": "mean_source",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.9908086648069329,
+      "residual_rmse": 0.0008488571359421914
+    },
+    {
+      "a": "mean_source",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.990305292025298,
+      "residual_rmse": 0.0008725931278081968
+    },
+    {
+      "a": "mean_source",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.9318279658480151,
+      "residual_rmse": 0.0022837083891116172
+    },
+    {
+      "a": "dose_0.1",
+      "b": "nostructure_Bortezomib",
+      "residual_cosine": 0.06541933478529402,
+      "residual_rmse": 0.007903453065974534
+    },
+    {
+      "a": "dose_0.1",
+      "b": "screen_Palbociclib",
+      "residual_cosine": 0.11178758465135885,
+      "residual_rmse": 0.00766880584063868
+    },
+    {
+      "a": "dose_0.1",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.8802411901543007,
+      "residual_rmse": 0.0030743527496969033
+    },
+    {
+      "a": "dose_0.1",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.43025927523578605,
+      "residual_rmse": 0.006233226409857445
+    },
+    {
+      "a": "dose_0.1",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.8563739100468941,
+      "residual_rmse": 0.0033601638254143434
+    },
+    {
+      "a": "dose_0.1",
+      "b": "dose_5.0",
+      "residual_cosine": 0.7832038028318168,
+      "residual_rmse": 0.004130156297428866
+    },
+    {
+      "a": "dose_0.1",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.8528963719254985,
+      "residual_rmse": 0.003402415783856873
+    },
+    {
+      "a": "dose_0.1",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.8759297169472322,
+      "residual_rmse": 0.003090110050607003
+    },
+    {
+      "a": "dose_0.1",
+      "b": "mean_empty",
+      "residual_cosine": 0.6125629834998741,
+      "residual_rmse": 0.0053390173716597
+    },
+    {
+      "a": "dose_0.1",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.47126440367797773,
+      "residual_rmse": 0.006013516296867636
+    },
+    {
+      "a": "dose_0.1",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.05207456950651547,
+      "residual_rmse": 0.008018630662301456
+    },
+    {
+      "a": "dose_0.1",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.07532136202962937,
+      "residual_rmse": 0.007899224381738129
+    },
+    {
+      "a": "dose_0.1",
+      "b": "dose_0.01",
+      "residual_cosine": 0.6349092174932147,
+      "residual_rmse": 0.0052689012546414185
+    },
+    {
+      "a": "dose_0.1",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.09742786198980814,
+      "residual_rmse": 0.008039998111203763
+    },
+    {
+      "a": "dose_0.1",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.06583589638744235,
+      "residual_rmse": 0.007905028234255557
+    },
+    {
+      "a": "dose_0.1",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.8578968219063917,
+      "residual_rmse": 0.0033423155754363034
+    },
+    {
+      "a": "dose_0.1",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.8517487596337016,
+      "residual_rmse": 0.0034155098182702807
+    },
+    {
+      "a": "dose_0.1",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.8258671350515642,
+      "residual_rmse": 0.0036750945470496277
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "screen_Palbociclib",
+      "residual_cosine": 0.44097024393474915,
+      "residual_rmse": 0.005508003884064166
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.0838694977017573,
+      "residual_rmse": 0.007847524284072547
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.11980348733880973,
+      "residual_rmse": 0.007002582071832753
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.08806481301101723,
+      "residual_rmse": 0.007811807899926085
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "dose_5.0",
+      "residual_cosine": 0.05733914355157089,
+      "residual_rmse": 0.007944331521223258
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.08724991380163473,
+      "residual_rmse": 0.007820183840873867
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.06947506185097244,
+      "residual_rmse": 0.007782306490023454
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "mean_empty",
+      "residual_cosine": 0.08059790775462516,
+      "residual_rmse": 0.007519837021436424
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.07059527542900866,
+      "residual_rmse": 0.007201460699319345
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.41720063428681214,
+      "residual_rmse": 0.005712526321590606
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.4345519298335953,
+      "residual_rmse": 0.005607600182618176
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "dose_0.01",
+      "residual_cosine": 0.07451360056565934,
+      "residual_rmse": 0.007709337601355125
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.3193993860768426,
+      "residual_rmse": 0.006383768896186222
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.9874643995647537,
+      "residual_rmse": 0.0008305323584808306
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.08868881489600869,
+      "residual_rmse": 0.00780921902279837
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.08707189876742868,
+      "residual_rmse": 0.007820522211177789
+    },
+    {
+      "a": "nostructure_Bortezomib",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.039731094039130575,
+      "residual_rmse": 0.007947199103905568
+    },
+    {
+      "a": "official_k562_MYC",
+      "b": "sample_k562_draw4",
+      "residual_cosine": 0.30345475271376154,
+      "residual_rmse": 0.0063335234052975965
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "sample_Pano_draw3",
+      "residual_cosine": 0.10324916931676513,
+      "residual_rmse": 0.007725967640545279
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.10538051322081994,
+      "residual_rmse": 0.007015243860937037
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.12347808012558195,
+      "residual_rmse": 0.007622246627828428
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "dose_5.0",
+      "residual_cosine": 0.10926318803883704,
+      "residual_rmse": 0.00768674278862084
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.12394935865935011,
+      "residual_rmse": 0.007625152646168232
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.12148870036263519,
+      "residual_rmse": 0.007524732544408705
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "mean_empty",
+      "residual_cosine": 0.09149754424473454,
+      "residual_rmse": 0.007433179977899293
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.03906316549211705,
+      "residual_rmse": 0.007276468432597531
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.4776629789292935,
+      "residual_rmse": 0.005374984870632715
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.4428450355552979,
+      "residual_rmse": 0.0055316303340806556
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "dose_0.01",
+      "residual_cosine": 0.10889544424470893,
+      "residual_rmse": 0.0075258234548525
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.5451921576059581,
+      "residual_rmse": 0.0051974098831013005
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.4382790124646314,
+      "residual_rmse": 0.005524159560447245
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.12149418857844996,
+      "residual_rmse": 0.007630727106157586
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.12408367555281309,
+      "residual_rmse": 0.00762417235966312
+    },
+    {
+      "a": "screen_Palbociclib",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.11141804622818116,
+      "residual_rmse": 0.007609256387444838
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "mean_other_cell",
+      "residual_cosine": 0.45956195656042864,
+      "residual_rmse": 0.006092584415304957
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.9103448103618136,
+      "residual_rmse": 0.002660908724715289
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "dose_5.0",
+      "residual_cosine": 0.7317757643606622,
+      "residual_rmse": 0.0046043969119352116
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.9068575833614484,
+      "residual_rmse": 0.002713545908336461
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.8921140250047267,
+      "residual_rmse": 0.0028899847668470637
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "mean_empty",
+      "residual_cosine": 0.6192025450532458,
+      "residual_rmse": 0.005307680503377276
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.39354204062552933,
+      "residual_rmse": 0.00644857833654427
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.061320966659876484,
+      "residual_rmse": 0.008001094516812041
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.07064110731082829,
+      "residual_rmse": 0.007940027813916539
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "dose_0.01",
+      "residual_cosine": 0.5246732140965594,
+      "residual_rmse": 0.006025472150274863
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.1756935498392597,
+      "residual_rmse": 0.007704905402374504
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.08378305987588086,
+      "residual_rmse": 0.00785113847140473
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.9076450314757537,
+      "residual_rmse": 0.0027006826517993053
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.9090858451884557,
+      "residual_rmse": 0.0026807783443052813
+    },
+    {
+      "a": "sample_Pano_draw3",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.8906199909988652,
+      "residual_rmse": 0.002920666745360454
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "noname_Panobinostat",
+      "residual_cosine": 0.48099057363290376,
+      "residual_rmse": 0.005958629703788512
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "dose_5.0",
+      "residual_cosine": 0.2025519229490198,
+      "residual_rmse": 0.007356561990845028
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.48125681521170516,
+      "residual_rmse": 0.005961288438225855
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.49847973941386975,
+      "residual_rmse": 0.005771996236544368
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "mean_empty",
+      "residual_cosine": 0.43743688085564136,
+      "residual_rmse": 0.005926083043081681
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.4806116140293629,
+      "residual_rmse": 0.005419189827561535
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.03613143075838619,
+      "residual_rmse": 0.007394588951877117
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.0360293478176976,
+      "residual_rmse": 0.007370263250758264
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "dose_0.01",
+      "residual_cosine": 0.14876095432053524,
+      "residual_rmse": 0.007438748304165555
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.12711286203252084,
+      "residual_rmse": 0.007269957345795825
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.12175708106349548,
+      "residual_rmse": 0.006998362064988645
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.4808019261913383,
+      "residual_rmse": 0.00595971623632873
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.47803501347885324,
+      "residual_rmse": 0.005978942950357845
+    },
+    {
+      "a": "mean_other_cell",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.45587420130271095,
+      "residual_rmse": 0.006043055873005192
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "dose_5.0",
+      "residual_cosine": 0.6777512505565126,
+      "residual_rmse": 0.005037071217037058
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.9991755997911489,
+      "residual_rmse": 0.0002548784401170369
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.9028056416249677,
+      "residual_rmse": 0.0027369081377169573
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "mean_empty",
+      "residual_cosine": 0.7295059687171334,
+      "residual_rmse": 0.004469396437140958
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.3579646856089046,
+      "residual_rmse": 0.006614800991702206
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.05080351041356892,
+      "residual_rmse": 0.008027013386328571
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.06072694718993435,
+      "residual_rmse": 0.007963475373748103
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "dose_0.01",
+      "residual_cosine": 0.49308065092155695,
+      "residual_rmse": 0.006209323342726799
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.16458876890810498,
+      "residual_rmse": 0.007739566432876378
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.08867635378950525,
+      "residual_rmse": 0.007812480537775146
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.999033359055381,
+      "residual_rmse": 0.00027575321076469346
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.9993116446472253,
+      "residual_rmse": 0.00023289081692333565
+    },
+    {
+      "a": "noname_Panobinostat",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.9246845593537821,
+      "residual_rmse": 0.002418703806678144
+    },
+    {
+      "a": "dose_5.0",
+      "b": "repeat_greedy",
+      "residual_cosine": 0.6748039352465985,
+      "residual_rmse": 0.00506273161969092
+    },
+    {
+      "a": "dose_5.0",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.6898606367474533,
+      "residual_rmse": 0.004886692641463971
+    },
+    {
+      "a": "dose_5.0",
+      "b": "mean_empty",
+      "residual_cosine": 0.372905798138656,
+      "residual_rmse": 0.006789662006469107
+    },
+    {
+      "a": "dose_5.0",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.247515190797949,
+      "residual_rmse": 0.007154278557165656
+    },
+    {
+      "a": "dose_5.0",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.03646556216077069,
+      "residual_rmse": 0.00809085548137642
+    },
+    {
+      "a": "dose_5.0",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.04388157911132875,
+      "residual_rmse": 0.008037779626126658
+    },
+    {
+      "a": "dose_5.0",
+      "b": "dose_0.01",
+      "residual_cosine": 0.5572092647205062,
+      "residual_rmse": 0.005806619526179016
+    },
+    {
+      "a": "dose_5.0",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.1136570622038083,
+      "residual_rmse": 0.007974677152751125
+    },
+    {
+      "a": "dose_5.0",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.057280048516522034,
+      "residual_rmse": 0.00794790168705958
+    },
+    {
+      "a": "dose_5.0",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.6748635255201517,
+      "residual_rmse": 0.00505961034752902
+    },
+    {
+      "a": "dose_5.0",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.675398632766054,
+      "residual_rmse": 0.005057877897142164
+    },
+    {
+      "a": "dose_5.0",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.7038131115528988,
+      "residual_rmse": 0.004796457628302121
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "sample_Pano_draw1",
+      "residual_cosine": 0.9026944439904829,
+      "residual_rmse": 0.0027402738153136526
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "mean_empty",
+      "residual_cosine": 0.7304780351749326,
+      "residual_rmse": 0.0044644398572202615
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.357092165539837,
+      "residual_rmse": 0.006623593683881996
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.05054705841672733,
+      "residual_rmse": 0.0080330541338826
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.05858227624755022,
+      "residual_rmse": 0.007977399335350206
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "dose_0.01",
+      "residual_cosine": 0.4904809996455982,
+      "residual_rmse": 0.006228733265991746
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.16510475298262997,
+      "residual_rmse": 0.0077417735566024885
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.08789149526466848,
+      "residual_rmse": 0.007820729610057075
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.9989119613044036,
+      "residual_rmse": 0.0002927861168118967
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.9991587814830329,
+      "residual_rmse": 0.00025750321440294485
+    },
+    {
+      "a": "repeat_greedy",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.9265775301193843,
+      "residual_rmse": 0.0023896686472883585
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "mean_empty",
+      "residual_cosine": 0.6530759448019172,
+      "residual_rmse": 0.0049874914790849585
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.43821013170427847,
+      "residual_rmse": 0.00610610171086293
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.05245524679272446,
+      "residual_rmse": 0.007913003589775924
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.059291158746512924,
+      "residual_rmse": 0.007862293085617427
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "dose_0.01",
+      "residual_cosine": 0.5067004839687134,
+      "residual_rmse": 0.006051314829905234
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.15552936825144362,
+      "residual_rmse": 0.007682065591707605
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.06973194504303708,
+      "residual_rmse": 0.0077845942068535045
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.9060895102958451,
+      "residual_rmse": 0.0026904195438581346
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.9017597722631313,
+      "residual_rmse": 0.002753212747625523
+    },
+    {
+      "a": "sample_Pano_draw1",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.8623802799487346,
+      "residual_rmse": 0.003230131042796594
+    },
+    {
+      "a": "mean_empty",
+      "b": "mean_shuffled",
+      "residual_cosine": 0.42141738341017565,
+      "residual_rmse": 0.006013259176107745
+    },
+    {
+      "a": "mean_empty",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.0069448704550515725,
+      "residual_rmse": 0.007877967098945306
+    },
+    {
+      "a": "mean_empty",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.04000203093885637,
+      "residual_rmse": 0.007722853543189765
+    },
+    {
+      "a": "mean_empty",
+      "b": "dose_0.01",
+      "residual_cosine": 0.31677597279932707,
+      "residual_rmse": 0.006949974126984937
+    },
+    {
+      "a": "mean_empty",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.14652519980102333,
+      "residual_rmse": 0.0075221869020310255
+    },
+    {
+      "a": "mean_empty",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.08159099591788795,
+      "residual_rmse": 0.007519230957761499
+    },
+    {
+      "a": "mean_empty",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.7282548677273407,
+      "residual_rmse": 0.0044796430244299365
+    },
+    {
+      "a": "mean_empty",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.723747585736862,
+      "residual_rmse": 0.004519033022899911
+    },
+    {
+      "a": "mean_empty",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.6401710267195003,
+      "residual_rmse": 0.005106400673270251
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "screen_Bortezomib",
+      "residual_cosine": 0.013358747142719266,
+      "residual_rmse": 0.0074873639900087715
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.07212012388900191,
+      "residual_rmse": 0.007236751026056205
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "dose_0.01",
+      "residual_cosine": 0.20549056462972684,
+      "residual_rmse": 0.007193960068260139
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.02639177313140076,
+      "residual_rmse": 0.007682606196519833
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.06435889508572447,
+      "residual_rmse": 0.0072292475078733764
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.3604113539790982,
+      "residual_rmse": 0.006602479242988524
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.35225175312916673,
+      "residual_rmse": 0.006647597252034557
+    },
+    {
+      "a": "mean_shuffled",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.32631017973711374,
+      "residual_rmse": 0.006714829389774113
+    },
+    {
+      "a": "screen_Bortezomib",
+      "b": "screen_Ruxolitinib",
+      "residual_cosine": 0.6994905538229648,
+      "residual_rmse": 0.004125307648160429
+    },
+    {
+      "a": "screen_Bortezomib",
+      "b": "dose_0.01",
+      "residual_cosine": 0.08656684152465013,
+      "residual_rmse": 0.007719278372088065
+    },
+    {
+      "a": "screen_Bortezomib",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.42119225537681204,
+      "residual_rmse": 0.005936743560304373
+    },
+    {
+      "a": "screen_Bortezomib",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.41341239110437517,
+      "residual_rmse": 0.005733923289501521
+    },
+    {
+      "a": "screen_Bortezomib",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.0511068076633824,
+      "residual_rmse": 0.008025786205264252
+    },
+    {
+      "a": "screen_Bortezomib",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.05081986473399749,
+      "residual_rmse": 0.008031503022282987
+    },
+    {
+      "a": "screen_Bortezomib",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.04425153532759733,
+      "residual_rmse": 0.00798948916225218
+    },
+    {
+      "a": "screen_Ruxolitinib",
+      "b": "dose_0.01",
+      "residual_cosine": 0.07869771594803361,
+      "residual_rmse": 0.007729909079327567
+    },
+    {
+      "a": "screen_Ruxolitinib",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.37989578429146975,
+      "residual_rmse": 0.0061258570746950645
+    },
+    {
+      "a": "screen_Ruxolitinib",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.4294477218032,
+      "residual_rmse": 0.00563569862471287
+    },
+    {
+      "a": "screen_Ruxolitinib",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.060594476967784305,
+      "residual_rmse": 0.007964066645903921
+    },
+    {
+      "a": "screen_Ruxolitinib",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.05985343998348322,
+      "residual_rmse": 0.00797167955028659
+    },
+    {
+      "a": "screen_Ruxolitinib",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.04385640220495367,
+      "residual_rmse": 0.007968610529369383
+    },
+    {
+      "a": "dose_0.01",
+      "b": "screen_Trametinib",
+      "residual_cosine": 0.02374245273900956,
+      "residual_rmse": 0.008206714901053212
+    },
+    {
+      "a": "dose_0.01",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.07857629864761836,
+      "residual_rmse": 0.007695939383124818
+    },
+    {
+      "a": "dose_0.01",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.49504808451627536,
+      "residual_rmse": 0.0061973032952706295
+    },
+    {
+      "a": "dose_0.01",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.4922832787543071,
+      "residual_rmse": 0.006217428684760119
+    },
+    {
+      "a": "dose_0.01",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.47989869316657463,
+      "residual_rmse": 0.006243453531714049
+    },
+    {
+      "a": "screen_Trametinib",
+      "b": "nostructure_Panobinostat",
+      "residual_cosine": 0.31930518410519365,
+      "residual_rmse": 0.0063871140652636965
+    },
+    {
+      "a": "screen_Trametinib",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.16164906007900176,
+      "residual_rmse": 0.007753128452559916
+    },
+    {
+      "a": "screen_Trametinib",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.16574224332106718,
+      "residual_rmse": 0.007738454250656734
+    },
+    {
+      "a": "screen_Trametinib",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.19227234897351564,
+      "residual_rmse": 0.007552234164989651
+    },
+    {
+      "a": "nostructure_Panobinostat",
+      "b": "screen_Panobinostat",
+      "residual_cosine": 0.08932968286525418,
+      "residual_rmse": 0.0078097655582350664
+    },
+    {
+      "a": "nostructure_Panobinostat",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.08768378087242158,
+      "residual_rmse": 0.007821194099579232
+    },
+    {
+      "a": "nostructure_Panobinostat",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.03969014626332956,
+      "residual_rmse": 0.007950767982099623
+    },
+    {
+      "a": "screen_Panobinostat",
+      "b": "name_Bort_structure_Pano",
+      "residual_cosine": 0.9985528124198223,
+      "residual_rmse": 0.00033762219404469165
+    },
+    {
+      "a": "screen_Panobinostat",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.9237220957765383,
+      "residual_rmse": 0.002434101094255118
+    },
+    {
+      "a": "name_Bort_structure_Pano",
+      "b": "sample_Pano_draw2",
+      "residual_cosine": 0.925561038146245,
+      "residual_rmse": 0.0024060015135433837
+    }
+  ]
+}

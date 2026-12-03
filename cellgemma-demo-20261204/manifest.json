@@ -1,0 +1,236 @@
+[
+  {
+    "label": "screen_Olaparib",
+    "perturbation": "Drug name: Olaparib\nDrug SMILES: C1CC1C(=O)N2CCN(CC2)C(=O)C3=C(C=CC(=C3)CC4=NNC(=O)C5=CC=CC=C54)F\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C01"
+  },
+  {
+    "label": "name_Pano_structure_Bort",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C02"
+  },
+  {
+    "label": "mean_reverse",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "reverse",
+    "sample": false,
+    "seed": 1729,
+    "id": "C03"
+  },
+  {
+    "label": "noname_Bortezomib",
+    "perturbation": "Drug name: \nDrug SMILES: B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C04"
+  },
+  {
+    "label": "mean_source",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "source",
+    "sample": false,
+    "seed": 1729,
+    "id": "C05"
+  },
+  {
+    "label": "dose_0.1",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.1 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C06"
+  },
+  {
+    "label": "nostructure_Bortezomib",
+    "perturbation": "Drug name: Bortezomib\nDrug SMILES: \nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C07"
+  },
+  {
+    "label": "official_k562_MYC",
+    "perturbation": "Gene knockdown: MYC\nMYC functional EP300\nMYC functional BIN1\nMYC functional MAX\nMYC functional TRRAP\nMYC functional ZBTB17\nMYC functional BRCA1\nMYC functional FBXW7\nMYC functional CDKN2A\nMYC functional TP53\nMYC functional KAT2A\nMYC functional GSK3B\nMYC functional E2F1\nMYC functional CDCA7L\nMYC functional SMAD3\nMYC functional HIF1A\nMYC functional DNMT3A\nMYC functional HDAC1\nMYC functional KAT2B\nMYC functional SKP1\nMYC functional IGF2BP1\nEP300 functional MAX\nEP300 functional TRRAP\nEP300 functional ZBTB17\nEP300 functional BRCA1\nEP300 functional FBXW7\nEP300 functional CDKN2A\nEP300 functional TP53\nEP300 functional KAT2A\nEP300 functional E2F1\nEP300 functional SMAD3\nEP300 functional HIF1A\nEP300 functional HDAC1\nEP300 functional KAT2B\nEP300 functional SKP1\nMAX functional TRRAP\nMAX functional ZBTB17\nTRRAP functional TP53\nTRRAP functional KAT2A\nTRRAP functional E2F1\nTRRAP functional KAT2B\nTRRAP functional SKP1\nZBTB17 functional DNMT3A\nBRCA1 functional CDKN2A\nBRCA1 functional TP53\nBRCA1 functional E2F1\nBRCA1 functional SMAD3\nBRCA1 functional HDAC1\nFBXW7 functional TP53\nFBXW7 functional GSK3B\nFBXW7 functional SKP1\nCDKN2A functional TP53\nCDKN2A functional E2F1\nCDKN2A functional SMAD3\nCDKN2A functional HIF1A\nCDKN2A functional HDAC1\nTP53 functional KAT2A\nTP53 functional GSK3B\nTP53 functional E2F1\nTP53 functional SMAD3\nTP53 functional HIF1A\nTP53 functional DNMT3A\nTP53 functional HDAC1\nTP53 functional KAT2B\nTP53 functional SKP1\nKAT2A functional E2F1\nKAT2A functional HDAC1\nKAT2A functional KAT2B\nGSK3B functional SMAD3\nGSK3B functional SKP1\nE2F1 functional SMAD3\nE2F1 functional HDAC1\nE2F1 functional KAT2B\nSMAD3 functional HIF1A\nSMAD3 functional HDAC1\nSMAD3 functional KAT2B\nSMAD3 functional SKP1\nHIF1A functional HDAC1\nHIF1A functional KAT2B\nDNMT3A functional HDAC1\nHDAC1 functional KAT2B",
+    "dataset": "k562",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C08"
+  },
+  {
+    "label": "screen_Palbociclib",
+    "perturbation": "Drug name: Palbociclib\nDrug SMILES: CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C09"
+  },
+  {
+    "label": "sample_Pano_draw3",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": true,
+    "seed": 1729,
+    "id": "C10"
+  },
+  {
+    "label": "sample_k562_draw4",
+    "perturbation": "Gene knockdown: MYC\nMYC functional EP300\nMYC functional BIN1\nMYC functional MAX\nMYC functional TRRAP\nMYC functional ZBTB17\nMYC functional BRCA1\nMYC functional FBXW7\nMYC functional CDKN2A\nMYC functional TP53\nMYC functional KAT2A\nMYC functional GSK3B\nMYC functional E2F1\nMYC functional CDCA7L\nMYC functional SMAD3\nMYC functional HIF1A\nMYC functional DNMT3A\nMYC functional HDAC1\nMYC functional KAT2B\nMYC functional SKP1\nMYC functional IGF2BP1\nEP300 functional MAX\nEP300 functional TRRAP\nEP300 functional ZBTB17\nEP300 functional BRCA1\nEP300 functional FBXW7\nEP300 functional CDKN2A\nEP300 functional TP53\nEP300 functional KAT2A\nEP300 functional E2F1\nEP300 functional SMAD3\nEP300 functional HIF1A\nEP300 functional HDAC1\nEP300 functional KAT2B\nEP300 functional SKP1\nMAX functional TRRAP\nMAX functional ZBTB17\nTRRAP functional TP53\nTRRAP functional KAT2A\nTRRAP functional E2F1\nTRRAP functional KAT2B\nTRRAP functional SKP1\nZBTB17 functional DNMT3A\nBRCA1 functional CDKN2A\nBRCA1 functional TP53\nBRCA1 functional E2F1\nBRCA1 functional SMAD3\nBRCA1 functional HDAC1\nFBXW7 functional TP53\nFBXW7 functional GSK3B\nFBXW7 functional SKP1\nCDKN2A functional TP53\nCDKN2A functional E2F1\nCDKN2A functional SMAD3\nCDKN2A functional HIF1A\nCDKN2A functional HDAC1\nTP53 functional KAT2A\nTP53 functional GSK3B\nTP53 functional E2F1\nTP53 functional SMAD3\nTP53 functional HIF1A\nTP53 functional DNMT3A\nTP53 functional HDAC1\nTP53 functional KAT2B\nTP53 functional SKP1\nKAT2A functional E2F1\nKAT2A functional HDAC1\nKAT2A functional KAT2B\nGSK3B functional SMAD3\nGSK3B functional SKP1\nE2F1 functional SMAD3\nE2F1 functional HDAC1\nE2F1 functional KAT2B\nSMAD3 functional HIF1A\nSMAD3 functional HDAC1\nSMAD3 functional KAT2B\nSMAD3 functional SKP1\nHIF1A functional HDAC1\nHIF1A functional KAT2B\nDNMT3A functional HDAC1\nHDAC1 functional KAT2B",
+    "dataset": "k562",
+    "mean_mode": "normal",
+    "sample": true,
+    "seed": 1729,
+    "id": "C11"
+  },
+  {
+    "label": "mean_other_cell",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "other_cell",
+    "sample": false,
+    "seed": 1729,
+    "id": "C12"
+  },
+  {
+    "label": "noname_Panobinostat",
+    "perturbation": "Drug name: \nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C13"
+  },
+  {
+    "label": "dose_5.0",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 5.0 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C14"
+  },
+  {
+    "label": "repeat_greedy",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C15"
+  },
+  {
+    "label": "sample_Pano_draw1",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": true,
+    "seed": 1729,
+    "id": "C16"
+  },
+  {
+    "label": "mean_empty",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "empty",
+    "sample": false,
+    "seed": 1729,
+    "id": "C17"
+  },
+  {
+    "label": "mean_shuffled",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "shuffled",
+    "sample": false,
+    "seed": 1729,
+    "id": "C18"
+  },
+  {
+    "label": "screen_Bortezomib",
+    "perturbation": "Drug name: Bortezomib\nDrug SMILES: B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C19"
+  },
+  {
+    "label": "screen_Ruxolitinib",
+    "perturbation": "Drug name: Ruxolitinib\nDrug SMILES: C1CCC(C1)C(CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C20"
+  },
+  {
+    "label": "dose_0.01",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.01 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C21"
+  },
+  {
+    "label": "screen_Trametinib",
+    "perturbation": "Drug name: Trametinib\nDrug SMILES: CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C22"
+  },
+  {
+    "label": "nostructure_Panobinostat",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: \nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C23"
+  },
+  {
+    "label": "screen_Panobinostat",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C24"
+  },
+  {
+    "label": "name_Bort_structure_Pano",
+    "perturbation": "Drug name: Bortezomib\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": false,
+    "seed": 1729,
+    "id": "C25"
+  },
+  {
+    "label": "sample_Pano_draw2",
+    "perturbation": "Drug name: Panobinostat\nDrug SMILES: Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1\nConcentration: 0.5 uM",
+    "dataset": "tahoe",
+    "mean_mode": "normal",
+    "sample": true,
+    "seed": 1729,
+    "id": "C26"
+  }
+]

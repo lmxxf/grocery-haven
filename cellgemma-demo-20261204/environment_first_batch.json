@@ -1,0 +1,12 @@
+{
+  "torch": "2.14.1+cu130",
+  "transformers": "5.25.1",
+  "python": "3.12.3",
+  "gpu": "NVIDIA GB10",
+  "model_snapshot": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "load_seconds": 92.21085374802351,
+  "model_allocated_gib": 14.399260520935059,
+  "total_memory_gib": 121.69016647338867,
+  "decoding": "Greedy main experiment; official temperature 0.7 sampled controls. max_new_tokens=8192.",
+  "hardware_note": "GB10 unified memory; torch allocation is device allocation, not independent physical VRAM."
+}

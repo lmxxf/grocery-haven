@@ -1,0 +1,422 @@
+{
+  "artifact_root": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts",
+  "override": "CELLGEMMA_ARTIFACT_ROOT",
+  "runtime_environment": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/runtime/.venv",
+  "note": "External local data; not uploaded to Git. Restore to artifact_root or set override, then rebuild report links.",
+  "files": [
+    {
+      "relative_path": "analysis.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/analysis.log",
+      "bytes": 955,
+      "sha256": "7599b36d9399d205050a0b9467b48827a30cf53e48d9b08a3dc303c688a1d6c8"
+    },
+    {
+      "relative_path": "annotations.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/annotations.log",
+      "bytes": 22,
+      "sha256": "487f15977cd5df23f7e04358db833da46b41a277375a24d839edd3cc6e4a4601"
+    },
+    {
+      "relative_path": "archive_validation.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/archive_validation.log",
+      "bytes": 971,
+      "sha256": "c0b9377c45920fa4256dd83ed170d624b7b6a2330fd75650b747e3cb8511e051"
+    },
+    {
+      "relative_path": "download.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/download.log",
+      "bytes": 2278,
+      "sha256": "ab017ee54bd6fe3b6a33115cd0338abdc28b9617f33672b3e7fab64af4abe118"
+    },
+    {
+      "relative_path": "input_k562.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/input_k562.json",
+      "bytes": 1368002,
+      "sha256": "4cd4371d98adfffe21611a84fbb28590b5e4b8dd4b8880a4c65657bc631dca36"
+    },
+    {
+      "relative_path": "input_tahoe.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/input_tahoe.json",
+      "bytes": 1514704,
+      "sha256": "0aa75a9d789bf72d2153500d2823cf040058707eebed5ac92d45913dd467d135"
+    },
+    {
+      "relative_path": "install-deps.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/install-deps.log",
+      "bytes": 461,
+      "sha256": "45d92b4f1215daeb2dbca9b4a6e28639409365d550241e5f8ddeaffc15cf9119"
+    },
+    {
+      "relative_path": "install-torch.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/install-torch.log",
+      "bytes": 1221,
+      "sha256": "14b918239eb78de4641962e4e614f49159093d5185786f772e45d82c4803d31e"
+    },
+    {
+      "relative_path": "load_attempt.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/load_attempt.log",
+      "bytes": 5167,
+      "sha256": "944da6a918ddf58a22d7408b80cbfa729850fa05c33f3707b11b8643473a08bc"
+    },
+    {
+      "relative_path": "memory_samples.jsonl",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/memory_samples.jsonl",
+      "bytes": 37284,
+      "sha256": "60ca461b8c4bc6bd3558946d7e3fe3f99a80c82f62a8ccf4f48073e1c92d3f15"
+    },
+    {
+      "relative_path": "model-path.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/model-path.txt",
+      "bytes": 115,
+      "sha256": "c3700ff1beb32c7ceecf3fc8650d74ffbd7874e35c70e8b6f744319b85af0e47"
+    },
+    {
+      "relative_path": "original_inventory.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/original_inventory.json",
+      "bytes": 16581,
+      "sha256": "db1d7858b1c2f77c077e05b18c16b9115dff5ec4c479a4619fa325381b56aa70"
+    },
+    {
+      "relative_path": "outputs/C01.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C01.json",
+      "bytes": 1373703,
+      "sha256": "65e4a80489ec51e5d7d521c3bc32716577f6646a30019ea3e4e6e0c3b0ccfd1b"
+    },
+    {
+      "relative_path": "outputs/C01_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C01_prompt.txt",
+      "bytes": 12917,
+      "sha256": "aa9ab8646d04d6ed96ca8a516f94b9e3717f0c28db343ee0ac0905b825c6d63e"
+    },
+    {
+      "relative_path": "outputs/C02.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C02.json",
+      "bytes": 1329222,
+      "sha256": "b61cb54b590fc38b7cc0eb13f3d5c34e36f26a2256c5618b643389deebf13d17"
+    },
+    {
+      "relative_path": "outputs/C02_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C02_prompt.txt",
+      "bytes": 12911,
+      "sha256": "eb0ee477f7c1c772191b74cc91948923448de0a8505b296c6e406ebc35d40622"
+    },
+    {
+      "relative_path": "outputs/C03.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C03.json",
+      "bytes": 1526496,
+      "sha256": "adc0b562fff27e11dd665dba7aef5a7fb802602d4e1f50728e180ee6c86b6ac8"
+    },
+    {
+      "relative_path": "outputs/C03_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C03_prompt.txt",
+      "bytes": 12900,
+      "sha256": "7cf7958e0fc6ea6063364e5a65bdcd705c91e96504e52936e5bdc05168af6314"
+    },
+    {
+      "relative_path": "outputs/C04.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C04.json",
+      "bytes": 1338015,
+      "sha256": "440b2ce05a1437c9f13604469fd2cbf716ece1f2aa2a57a592c66d11ff7d2515"
+    },
+    {
+      "relative_path": "outputs/C04_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C04_prompt.txt",
+      "bytes": 12899,
+      "sha256": "dd4e7cd208cf916fb82a4c557393db0e6d1e64f4520ab0cb87f8e37417cb9a64"
+    },
+    {
+      "relative_path": "outputs/C05.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C05.json",
+      "bytes": 1532202,
+      "sha256": "b5c53fdd6151d62c24c00082fc7a2882038a0d34cd3205aa83f834e07d99aa10"
+    },
+    {
+      "relative_path": "outputs/C05_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C05_prompt.txt",
+      "bytes": 12893,
+      "sha256": "67e7f44aa8bb24f3ca10821294fc6944a86d35883aa0a5575c8802e15ddc2ca5"
+    },
+    {
+      "relative_path": "outputs/C06.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C06.json",
+      "bytes": 1539041,
+      "sha256": "3a3b8d0fc3c9d16f41214c46a94b5b1cf46e8cd7aff17086f55e9e76af806943"
+    },
+    {
+      "relative_path": "outputs/C06_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C06_prompt.txt",
+      "bytes": 12900,
+      "sha256": "e5559031b5d2e044f04ec12808a909cadd43fb547676eb3a36f998ee1e952c24"
+    },
+    {
+      "relative_path": "outputs/C07.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C07.json",
+      "bytes": 1356571,
+      "sha256": "6790d958be1a64f402a4ad11357ace1cd470539d2a4875d495db3a5d56a787e2"
+    },
+    {
+      "relative_path": "outputs/C07_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C07_prompt.txt",
+      "bytes": 12855,
+      "sha256": "c90cf695226f490411e83de4b2ba8d0062b38ab18f60c60bc796e42ba2087ddb"
+    },
+    {
+      "relative_path": "outputs/C08.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C08.json",
+      "bytes": 1376935,
+      "sha256": "34fdbfc43cd75753a8f7d5c103906d078df764246a966a1489c3dd1825b5b2c5"
+    },
+    {
+      "relative_path": "outputs/C08_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C08_prompt.txt",
+      "bytes": 14374,
+      "sha256": "f8285f27be81ce75379e6b1747b8e861861ff15feb24eabfee9ffd30da47c512"
+    },
+    {
+      "relative_path": "outputs/C09.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C09.json",
+      "bytes": 1421515,
+      "sha256": "6b6084f1211d660076e76470dd7f93c6ddfc89dd4e978e9d95d23bcd507c42a8"
+    },
+    {
+      "relative_path": "outputs/C09_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C09_prompt.txt",
+      "bytes": 12920,
+      "sha256": "7b2845a4aab0f724ccdb837b5de35e228c88fe380516630e9a275d9334f110c9"
+    },
+    {
+      "relative_path": "outputs/C10.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C10.json",
+      "bytes": 1532112,
+      "sha256": "111f2a7a0444e9178836feb39391c91e170e05c09cfb67a21e15a4c47126cf3c"
+    },
+    {
+      "relative_path": "outputs/C10_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C10_prompt.txt",
+      "bytes": 12900,
+      "sha256": "dcb8a107dbfb82eb4a90d0a3bb707d4ec44be7e6a1de0af96478d9277e5a33e0"
+    },
+    {
+      "relative_path": "outputs/C11.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C11.json",
+      "bytes": 1308278,
+      "sha256": "e83f6097735c2f4d03a141a44e40d8d11a6f4c31c0090678a00080a1e9ef0c33"
+    },
+    {
+      "relative_path": "outputs/C11_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C11_prompt.txt",
+      "bytes": 14374,
+      "sha256": "f8285f27be81ce75379e6b1747b8e861861ff15feb24eabfee9ffd30da47c512"
+    },
+    {
+      "relative_path": "outputs/C12.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C12.json",
+      "bytes": 1527157,
+      "sha256": "460989e661c92582b426d97939717cfbb82894c3353ff58ef4524d70ddcee31a"
+    },
+    {
+      "relative_path": "outputs/C12_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C12_prompt.txt",
+      "bytes": 12867,
+      "sha256": "686cf7a0ae6ae59c656f0d2333d03f85aae6ca0026866d4a7580f4913e35d1c1"
+    },
+    {
+      "relative_path": "outputs/C13.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C13.json",
+      "bytes": 1537824,
+      "sha256": "39387b5d55c61855f378dfbdd88d4770796d484b8f9b312dcf87bec818a74dc5"
+    },
+    {
+      "relative_path": "outputs/C13_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C13_prompt.txt",
+      "bytes": 12888,
+      "sha256": "88ada87bd7d45c1ca990b8ee64158d88955b667a85f51eecea2de3135a1b84d6"
+    },
+    {
+      "relative_path": "outputs/C14.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C14.json",
+      "bytes": 1541451,
+      "sha256": "1869517baa685448e0e2e6fe9da9c0b07b04b56f06fd8b39fb72d45625f7714a"
+    },
+    {
+      "relative_path": "outputs/C14_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C14_prompt.txt",
+      "bytes": 12900,
+      "sha256": "2e70f6c1d4b07869d57a89c303034c1a5b4bb68b4ebeb6c5835b7e8f7849e9ab"
+    },
+    {
+      "relative_path": "outputs/C15.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C15.json",
+      "bytes": 1525518,
+      "sha256": "4c8644b83b02650c4a1ddd1868a20215c6bf980e73f2c82bbee93623205b41bb"
+    },
+    {
+      "relative_path": "outputs/C15_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C15_prompt.txt",
+      "bytes": 12900,
+      "sha256": "dcb8a107dbfb82eb4a90d0a3bb707d4ec44be7e6a1de0af96478d9277e5a33e0"
+    },
+    {
+      "relative_path": "outputs/C16.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C16.json",
+      "bytes": 1528748,
+      "sha256": "d9a42852252253633d3897a955f093c9f6218440c291d7d9d912e1df718fa3ad"
+    },
+    {
+      "relative_path": "outputs/C16_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C16_prompt.txt",
+      "bytes": 12900,
+      "sha256": "dcb8a107dbfb82eb4a90d0a3bb707d4ec44be7e6a1de0af96478d9277e5a33e0"
+    },
+    {
+      "relative_path": "outputs/C17.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C17.json",
+      "bytes": 1534056,
+      "sha256": "f993e234e0d04dead3b0507ce45c0a41b6aaec6b307b584a77c60be6aedc4b3b"
+    },
+    {
+      "relative_path": "outputs/C17_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C17_prompt.txt",
+      "bytes": 6675,
+      "sha256": "76e0fea61588255be3013b9cb3ed11341215d9beada1f7820d77b7373125b060"
+    },
+    {
+      "relative_path": "outputs/C18.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C18.json",
+      "bytes": 1531673,
+      "sha256": "d6a797af600334321974c058df75b822776b5c965eafd44975754da23de542c4"
+    },
+    {
+      "relative_path": "outputs/C18_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C18_prompt.txt",
+      "bytes": 12900,
+      "sha256": "2919e5f962ca9de08b91e8ffc00d197d0e464479ef77eefc4ea18f53be211993"
+    },
+    {
+      "relative_path": "outputs/C19.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C19.json",
+      "bytes": 1330512,
+      "sha256": "7d21e97e91b38b3669d2b6b50507d3a599bf83ab9909785b52edd3a8b18e447a"
+    },
+    {
+      "relative_path": "outputs/C19_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C19_prompt.txt",
+      "bytes": 12909,
+      "sha256": "c8e7084cb48eb9d911b4cde59c57103b4063e558ea8471bca8c6f2ee081c3b70"
+    },
+    {
+      "relative_path": "outputs/C20.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C20.json",
+      "bytes": 1330724,
+      "sha256": "6d8e528ffb64749e7cc3bae18f9b8f9cb3975437e38117d1f044d20a2711fa6a"
+    },
+    {
+      "relative_path": "outputs/C20_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C20_prompt.txt",
+      "bytes": 12900,
+      "sha256": "67cdfdf076a5573d6fafd9867dd109665609d0a0551c6801c0393060afb53999"
+    },
+    {
+      "relative_path": "outputs/C21.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C21.json",
+      "bytes": 1518537,
+      "sha256": "22199ca6785b0e60838616764afeb4506a65fc93bc7d0abe8e761867a85483f6"
+    },
+    {
+      "relative_path": "outputs/C21_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C21_prompt.txt",
+      "bytes": 12901,
+      "sha256": "18702dd7d6d6832461d217668bf723431a2d0131d26e0392e6bae2e225870a18"
+    },
+    {
+      "relative_path": "outputs/C22.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C22.json",
+      "bytes": 1518376,
+      "sha256": "6039139ad8fd6fb492294590b5348c1aa7e39b0e47e190268f5141597fdd4ae6"
+    },
+    {
+      "relative_path": "outputs/C22_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C22_prompt.txt",
+      "bytes": 12934,
+      "sha256": "86950f616631fa1fe03d457bbd77785bcc4dc800179304cc6e832e6e6ed4da90"
+    },
+    {
+      "relative_path": "outputs/C23.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C23.json",
+      "bytes": 1335479,
+      "sha256": "293c56b12fa6f3ffff5d1577d5aa6ed77c01f4aff03eae0156d322b3d6008aa2"
+    },
+    {
+      "relative_path": "outputs/C23_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C23_prompt.txt",
+      "bytes": 12857,
+      "sha256": "6166a4f89dd14dcb6abbd37ca2f4780eb0274aff8d8f90e701a732103d914125"
+    },
+    {
+      "relative_path": "outputs/C24.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C24.json",
+      "bytes": 1543333,
+      "sha256": "3ef5d70bb3c3f75c5c00803a21540b11b6ccb1f0675bb883989069eebbdc845f"
+    },
+    {
+      "relative_path": "outputs/C24_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C24_prompt.txt",
+      "bytes": 12900,
+      "sha256": "dcb8a107dbfb82eb4a90d0a3bb707d4ec44be7e6a1de0af96478d9277e5a33e0"
+    },
+    {
+      "relative_path": "outputs/C25.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C25.json",
+      "bytes": 1528439,
+      "sha256": "8100cd7bbd4f58a67e199374f5a180ba22dad413e6de04120b5c8d2d39b77397"
+    },
+    {
+      "relative_path": "outputs/C25_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C25_prompt.txt",
+      "bytes": 12898,
+      "sha256": "e69e391cd560886a133f411aac6e9daef95499e7b18eadfdefc519020633303a"
+    },
+    {
+      "relative_path": "outputs/C26.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C26.json",
+      "bytes": 1529781,
+      "sha256": "cc90791440de6559df6b409e10d7acf88950bff505dfa0a2e89fc42b7855a01f"
+    },
+    {
+      "relative_path": "outputs/C26_prompt.txt",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/C26_prompt.txt",
+      "bytes": 12900,
+      "sha256": "dcb8a107dbfb82eb4a90d0a3bb707d4ec44be7e6a1de0af96478d9277e5a33e0"
+    },
+    {
+      "relative_path": "outputs/numeric_shuffled_numeric_baseline.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/numeric_shuffled_numeric_baseline.json",
+      "bytes": 1089570,
+      "sha256": "0d777af4e4793459ebbb70d3bfda4b249ba81d2b9a2df6823be492ec57cf4643"
+    },
+    {
+      "relative_path": "outputs/numeric_zero_mean_control_only.json",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/outputs/numeric_zero_mean_control_only.json",
+      "bytes": 754131,
+      "sha256": "af579f7d2163ac7bb6d347ce6426300ee361bbc4663d7c0b677703fabff06ef3"
+    },
+    {
+      "relative_path": "run.log",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/run.log",
+      "bytes": 14793,
+      "sha256": "aac8124a146de5e648b876da4cafd2ff329a120832901aa84ae8918e9fce34b6"
+    },
+    {
+      "relative_path": "walkthrough_k562.csv",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/walkthrough_k562.csv",
+      "bytes": 1356729,
+      "sha256": "fcb24d4dcb23fbe3f26ba147bd4dd7fb9e5826779b2b1888268bcb3baf443321"
+    },
+    {
+      "relative_path": "walkthrough_tahoe.csv",
+      "path": "/home/lmxxf/work/ica-lens-qwen38-27b-v3/experiments/cellgemma_demo_20261204_artifacts/walkthrough_tahoe.csv",
+      "bytes": 1448830,
+      "sha256": "bb2b86a4eb33a554fa85d55bf54834c9b92b0ea20e30b970e55119f0fba68d1f"
+    }
+  ]
+}

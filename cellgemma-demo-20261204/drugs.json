@@ -1,0 +1,99 @@
+[
+  {
+    "name": "Panobinostat",
+    "role": "HDAC：改变染色质开放状态",
+    "smiles": "Cc1[nH]c2ccccc2c1CCNCc1ccc(/C=C/C(=O)NO)cc1",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Panobinostat/property/CanonicalSMILES/JSON",
+    "raw": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 6918837,
+            "ConnectivitySMILES": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO"
+          }
+        ]
+      }
+    },
+    "pubchem_smiles": "CC1=C(C2=CC=CC=C2N1)CCNCC3=CC=C(C=C3)C=CC(=O)NO"
+  },
+  {
+    "name": "Palbociclib",
+    "role": "CDK4/6：阻滞细胞周期推进",
+    "smiles": "CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Palbociclib/property/CanonicalSMILES/JSON",
+    "raw": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 5330286,
+            "ConnectivitySMILES": "CC1=C(C(=O)N(C2=NC(=NC=C12)NC3=NC=C(C=C3)N4CCNCC4)C5CCCC5)C(=O)C"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Trametinib",
+    "role": "MEK1/2：压制生长信号传递",
+    "smiles": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Trametinib/property/CanonicalSMILES/JSON",
+    "raw": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 11707110,
+            "ConnectivitySMILES": "CC1=C2C(=C(N(C1=O)C)NC3=C(C=C(C=C3)I)F)C(=O)N(C(=O)N2C4=CC=CC(=C4)NC(=O)C)C5CC5"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Bortezomib",
+    "role": "蛋白酶体：阻断蛋白垃圾回收",
+    "smiles": "B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Bortezomib/property/CanonicalSMILES/JSON",
+    "raw": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 387447,
+            "ConnectivitySMILES": "B(C(CC(C)C)NC(=O)C(CC1=CC=CC=C1)NC(=O)C2=NC=CN=C2)(O)O"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Olaparib",
+    "role": "PARP：干预DNA损伤修复",
+    "smiles": "C1CC1C(=O)N2CCN(CC2)C(=O)C3=C(C=CC(=C3)CC4=NNC(=O)C5=CC=CC=C54)F",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Olaparib/property/CanonicalSMILES/JSON",
+    "raw": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 23725625,
+            "ConnectivitySMILES": "C1CC1C(=O)N2CCN(CC2)C(=O)C3=C(C=CC(=C3)CC4=NNC(=O)C5=CC=CC=C54)F"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "Ruxolitinib",
+    "role": "JAK1/2：抑制细胞因子信号",
+    "smiles": "C1CCC(C1)C(CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3",
+    "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/Ruxolitinib/property/CanonicalSMILES/JSON",
+    "raw": {
+      "PropertyTable": {
+        "Properties": [
+          {
+            "CID": 25126798,
+            "ConnectivitySMILES": "C1CCC(C1)C(CC#N)N2C=C(C=N2)C3=C4C=CNC4=NC=N3"
+          }
+        ]
+      }
+    }
+  }
+]
