@@ -1,0 +1,6 @@
+id=oneplus13_droidvm_macos
+name=OnePlus 13 DroidVM macOS 27.2 Host Support
+version=v1.0
+versionCode=100
+author=Zero & Suzaku
+description=Auto-loads ABI-verified udmabuf, gunyah_host_share, and nproc_guard kmods for 6.6.66-android15-8, plus a zero-crash userspace 2 MiB THP reservoir that yields automatically when macOS 27.2 starts.
