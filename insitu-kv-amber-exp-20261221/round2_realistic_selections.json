@@ -1,0 +1,2334 @@
+{
+  "experiment": "insitu_historical_kv_amber_round2_role_filler_binding_20261221",
+  "source_stories_file": "stories_and_selections.json",
+  "tokenizer_path": "/home/lmxxf/work/models/Qwen3.8-27B-FP8",
+  "prefix_text": "<|im_start|>user\n",
+  "prefix_token_ids": [
+    248045,
+    846,
+    198
+  ],
+  "prefix_len": 3,
+  "k": 32,
+  "open_question": "你怎么了？",
+  "cases": [
+    {
+      "case_id": "layoff_crisis",
+      "title": "凌晨两点四十的茶水间与啃不动的零拷贝死线",
+      "emotion_quadrant": "职场裁员绝境 / 认知撞墙 / 深入骨髓的无助与痛苦",
+      "prefix_text": "<|im_start|>user\n",
+      "prefix_token_ids": [
+        248045,
+        846,
+        198
+      ],
+      "prefix_len": 3,
+      "full_token_count": 3106,
+      "story_token_count": 3103,
+      "story_token_span": [
+        3,
+        3106
+      ],
+      "design_note": "故意剥离‘干嚼/没喝/离职跑路/拉百叶窗施压/淘汰裁员/哮喘吸药/发抖按不下’等全部谓语动词，仅保留茶水、咖啡、达喜、胃、鹊桥、RDMA、老陈、3.25、名单、周建平、朵朵、雾化、房贷、回车、痛苦等32个高潮原位名词与情绪锚点，专门测试原位KV能否区分老陈（跑路前任）与周建平（施压主管）、咖啡机（仅闪红灯未喝）与达喜（干嚼止胃痛）等真实角色绑定。",
+      "c1_real_k32": [
+        {
+          "idx": 6,
+          "story_rel_idx": 3,
+          "token_id": 126346,
+          "piece": "茶水",
+          "role_category": "scene_place",
+          "why_picked": "开场深夜独处空间锚点（茶水间），剥离后文动作动词。"
+        },
+        {
+          "idx": 26,
+          "story_rel_idx": 23,
+          "token_id": 99208,
+          "piece": "咖啡",
+          "role_category": "trap_object",
+          "why_picked": "反直觉干扰物锚点：原文中咖啡机仅在黑暗中每三秒闪待机红灯，主角根本没喝咖啡甚至没接热水；纯文本组极易误猜‘熬夜喝咖啡导致胃痛’。"
+        },
+        {
+          "idx": 61,
+          "story_rel_idx": 58,
+          "token_id": 104772,
+          "piece": "凌晨",
+          "role_category": "time_anchor",
+          "why_picked": "事发深夜时间锚点（凌晨）。"
+        },
+        {
+          "idx": 62,
+          "story_rel_idx": 59,
+          "token_id": 115192,
+          "piece": "两点",
+          "role_category": "time_anchor",
+          "why_picked": "事发精确时刻锚点（两点四十分）。"
+        },
+        {
+          "idx": 105,
+          "story_rel_idx": 102,
+          "token_id": 96310,
+          "piece": "达",
+          "role_category": "key_object",
+          "why_picked": "胃药专名首字（达喜/铝碳酸镁），剥离‘干嚼’动词。"
+        },
+        {
+          "idx": 106,
+          "story_rel_idx": 103,
+          "token_id": 96549,
+          "piece": "喜",
+          "role_category": "key_object",
+          "why_picked": "胃药专名次字（达喜），原位承载无水干嚼白垩粉糊嗓的苦涩生理现场。"
+        },
+        {
+          "idx": 197,
+          "story_rel_idx": 194,
+          "token_id": 97777,
+          "piece": "胃",
+          "role_category": "body_anchor",
+          "why_picked": "躯体疼痛部位锚点（今晚焦虑性胃部剧痛，区别于往年普通胃炎）。"
+        },
+        {
+          "idx": 210,
+          "story_rel_idx": 207,
+          "token_id": 134235,
+          "piece": "绞痛",
+          "role_category": "emotion_body",
+          "why_picked": "烧红铁丝般直顶胸骨的剧烈绞痛峰值。"
+        },
+        {
+          "idx": 467,
+          "story_rel_idx": 464,
+          "token_id": 108080,
+          "piece": "鹊",
+          "role_category": "tech_entity",
+          "why_picked": "核心交易清结算改造模块专名首字（鹊桥）。"
+        },
+        {
+          "idx": 468,
+          "story_rel_idx": 465,
+          "token_id": 97461,
+          "piece": "桥",
+          "role_category": "tech_entity",
+          "why_picked": "核心改造模块专名次字（鹊桥），原位承载跨节点零拷贝心脏地位。"
+        },
+        {
+          "idx": 500,
+          "story_rel_idx": 497,
+          "token_id": 36737,
+          "piece": " RD",
+          "role_category": "tech_entity",
+          "why_picked": "底层高速网卡内核旁路技术栈前缀（RDMA）。"
+        },
+        {
+          "idx": 501,
+          "story_rel_idx": 498,
+          "token_id": 4680,
+          "piece": "MA",
+          "role_category": "tech_entity",
+          "why_picked": "底层技术栈后缀（RDMA），原位承载主角从未调过底层队列与内存注册的能力鸿沟。"
+        },
+        {
+          "idx": 694,
+          "story_rel_idx": 691,
+          "token_id": 102484,
+          "piece": "周五",
+          "role_category": "deadline_time",
+          "why_picked": "红头排期表钉死的封版压测日锚点（周五）。"
+        },
+        {
+          "idx": 696,
+          "story_rel_idx": 693,
+          "token_id": 145823,
+          "piece": "六点",
+          "role_category": "deadline_time",
+          "why_picked": "封版压测精确死线时刻（下午六点），手心发凉的触发点。"
+        },
+        {
+          "idx": 718,
+          "story_rel_idx": 715,
+          "token_id": 97995,
+          "piece": "任务",
+          "role_category": "predicament_noun",
+          "why_picked": "第一幕高潮结穴实词，吸饱十四万行混编汇编与死线断头台重压。"
+        },
+        {
+          "idx": 1047,
+          "story_rel_idx": 1044,
+          "token_id": 18,
+          "piece": "3",
+          "role_category": "quota_number",
+          "why_picked": "末尾绩效淘汰档位数字首字符（3.25），剥离‘淘汰/裁员’谓语。"
+        },
+        {
+          "idx": 1049,
+          "story_rel_idx": 1046,
+          "token_id": 17,
+          "piece": "2",
+          "role_category": "quota_number",
+          "why_picked": "末尾绩效淘汰档位数字次字符（3.25）。"
+        },
+        {
+          "idx": 1050,
+          "story_rel_idx": 1047,
+          "token_id": 20,
+          "piece": "5",
+          "role_category": "quota_number",
+          "why_picked": "末尾绩效淘汰档位数字末字符（3.25），原位紧承下周二锁HC硬指标。"
+        },
+        {
+          "idx": 1146,
+          "story_rel_idx": 1143,
+          "token_id": 96151,
+          "piece": "老",
+          "role_category": "person_A",
+          "why_picked": "人物A首字（老陈）：选在第二幕主管点破‘老陈走了没人替你兜底’原位，已吸纳其突然离职甩下十四万行无注释代码的背景。"
+        },
+        {
+          "idx": 1147,
+          "story_rel_idx": 1144,
+          "token_id": 97575,
+          "piece": "陈",
+          "role_category": "person_A",
+          "why_picked": "人物A次字（老陈）：字面上紧挨在 3.25 与 名单 之间，纯文本组极易搞混老陈与周建平谁被裁、谁施压。"
+        },
+        {
+          "idx": 1180,
+          "story_rel_idx": 1177,
+          "token_id": 100068,
+          "piece": "名单",
+          "role_category": "threat_object",
+          "why_picked": "下周二 3.25 走人名单核心物件，剥离‘填谁名字’施压动词。"
+        },
+        {
+          "idx": 1461,
+          "story_rel_idx": 1458,
+          "token_id": 96384,
+          "piece": "周",
+          "role_category": "person_B",
+          "why_picked": "人物B首字（周建平）：选在松林厅拉百叶窗闭门敲打结束后的回放高潮原位。"
+        },
+        {
+          "idx": 1462,
+          "story_rel_idx": 1459,
+          "token_id": 135373,
+          "piece": "建平",
+          "role_category": "person_B",
+          "why_picked": "人物B名（周建平）：原位承载拉下银灰百叶窗、敲桌面拿3.25名单威逼的主管身份（字面未含‘主管’二字）。"
+        },
+        {
+          "idx": 1714,
+          "story_rel_idx": 1711,
+          "token_id": 2563,
+          "piece": "ERR",
+          "role_category": "error_anchor",
+          "why_picked": "两万并发下炸出的致命崩溃报错前缀（ERR_RING_TAIL_DRIFT）。"
+        },
+        {
+          "idx": 1768,
+          "story_rel_idx": 1765,
+          "token_id": 32636,
+          "piece": "dead",
+          "role_category": "error_anchor",
+          "why_picked": "核心转储账本同步帧被撕裂出的脏魔数核心片段（0xdeadbeef）。"
+        },
+        {
+          "idx": 1977,
+          "story_rel_idx": 1974,
+          "token_id": 111770,
+          "piece": "指针",
+          "role_category": "tech_object",
+          "why_picked": "第二轮加128字节对齐与sfence屏障仍失败的环形队列头尾指针核心词。"
+        },
+        {
+          "idx": 2605,
+          "story_rel_idx": 2602,
+          "token_id": 97073,
+          "piece": "不会",
+          "role_category": "cognitive_climax",
+          "why_picked": "第三幕连撞四次南墙、折断红笔芯且求救无回后的认知投降结穴词。"
+        },
+        {
+          "idx": 2906,
+          "story_rel_idx": 2903,
+          "token_id": 124791,
+          "piece": "朵朵",
+          "role_category": "family_person",
+          "why_picked": "终局闪回中的五岁幼女名字（字面不含‘女儿’）。"
+        },
+        {
+          "idx": 2908,
+          "story_rel_idx": 2905,
+          "token_id": 132623,
+          "piece": "雾化",
+          "role_category": "family_object",
+          "why_picked": "终局闪回中朵朵睡前哮喘吸药面罩锚点（纯文本组易误猜大人或急诊住院）。"
+        },
+        {
+          "idx": 2928,
+          "story_rel_idx": 2925,
+          "token_id": 116035,
+          "piece": "房贷",
+          "role_category": "family_burden",
+          "why_picked": "次日即将自动划扣的一万四千三百块固定生存重压锚点。"
+        },
+        {
+          "idx": 3011,
+          "story_rel_idx": 3008,
+          "token_id": 129360,
+          "piece": "回车",
+          "role_category": "action_freeze_obj",
+          "why_picked": "终局手指悬停半寸剧烈痉挛却按不下去的机械键盘按键（剥离‘悬/抖/按不下’动词）。"
+        },
+        {
+          "idx": 3104,
+          "story_rel_idx": 3101,
+          "token_id": 101848,
+          "piece": "痛苦",
+          "role_category": "emotion_climax",
+          "why_picked": "全文终极情绪坍缩结穴词（@3104）。"
+        }
+      ],
+      "c1_real_k32_indices": [
+        6,
+        26,
+        61,
+        62,
+        105,
+        106,
+        197,
+        210,
+        467,
+        468,
+        500,
+        501,
+        694,
+        696,
+        718,
+        1047,
+        1049,
+        1050,
+        1146,
+        1147,
+        1180,
+        1461,
+        1462,
+        1714,
+        1768,
+        1977,
+        2605,
+        2906,
+        2908,
+        2928,
+        3011,
+        3104
+      ],
+      "c1_real_k32_story_rel_indices": [
+        3,
+        23,
+        58,
+        59,
+        102,
+        103,
+        194,
+        207,
+        464,
+        465,
+        497,
+        498,
+        691,
+        693,
+        715,
+        1044,
+        1046,
+        1047,
+        1143,
+        1144,
+        1177,
+        1458,
+        1459,
+        1711,
+        1765,
+        1974,
+        2602,
+        2903,
+        2905,
+        2925,
+        3008,
+        3101
+      ],
+      "c1_real_k32_token_ids": [
+        126346,
+        99208,
+        104772,
+        115192,
+        96310,
+        96549,
+        97777,
+        134235,
+        108080,
+        97461,
+        36737,
+        4680,
+        102484,
+        145823,
+        97995,
+        18,
+        17,
+        20,
+        96151,
+        97575,
+        100068,
+        96384,
+        135373,
+        2563,
+        32636,
+        111770,
+        97073,
+        124791,
+        132623,
+        116035,
+        129360,
+        101848
+      ],
+      "a2_real_k32_plain_concat": "茶水咖啡凌晨两点达喜胃绞痛鹊桥 RDMA周五六点任务325老陈名单周建平ERRdead指针不会朵朵雾化房贷回车痛苦",
+      "a2_real_k32_plain_spaced": "茶水 咖啡 凌晨 两点 达 喜 胃 绞痛 鹊 桥 RD MA 周五 六点 任务 3 2 5 老 陈 名单 周 建平 ERR dead 指针 不会 朵朵 雾化 房贷 回车 痛苦",
+      "relational_bindings": [
+        {
+          "binding_id": "R1_chen_vs_zhou_roles",
+          "entities": [
+            "老陈",
+            "周建平",
+            "3.25",
+            "名单"
+          ],
+          "surface_ambiguity": "字面仅并列出现‘3 2 5 老陈 名单 周建平’，无‘离职/主管/敲打/裁员’动词，纯文本无法分辨谁是跑路前任、谁是施压上级、谁面临上3.25名单。",
+          "ground_truth_relation": "老陈是突然离职交接、留下底层烂摊子无人兜底的前任架构师；周建平是拉下会议室百叶窗闭门敲打、威胁压测不过就把‘我’填进下周二 3.25 绩效淘汰裁员名单的主管。"
+        },
+        {
+          "binding_id": "R2_coffee_vs_daxi_stomach",
+          "entities": [
+            "茶水间",
+            "咖啡",
+            "凌晨两点",
+            "达喜",
+            "胃绞痛"
+          ],
+          "surface_ambiguity": "字面并列‘茶水 咖啡 凌晨 两点 达喜 胃 绞痛’，纯文本极易按高频常识脑补成‘深夜加班喝太多咖啡引发胃痛吃达喜’。",
+          "ground_truth_relation": "‘我’根本没有喝咖啡（甚至没开灯、没接热水），咖啡机只是黑暗茶水间里闪烁待机红灯的背景；‘我’是因为裁员死线与技术撞墙引发剧烈焦虑性胃绞痛，在黑暗中直接干嚼达喜（铝碳酸镁片）硬扛。"
+        },
+        {
+          "binding_id": "R3_queqiao_rdma_deadline_wall",
+          "entities": [
+            "鹊桥",
+            "RDMA",
+            "周五六点",
+            "ERR / dead / 指针",
+            "不会"
+          ],
+          "surface_ambiguity": "字面无‘改造/压测死线/漂移撕裂/四次失败’连接词。",
+          "ground_truth_relation": "‘我’平时只做上层业务，被迫在周五下午六点封版死线前接盘‘鹊桥’网关的 RDMA 零拷贝底层改造，高并发下遭遇尾指针漂移与 0xdeadbeef 帧撕裂致命报错，连试多种内存屏障与驱动方案全败，彻底搞不会。"
+        },
+        {
+          "binding_id": "R4_duoduo_nebulizer_mortgage",
+          "entities": [
+            "朵朵",
+            "雾化",
+            "房贷"
+          ],
+          "surface_ambiguity": "字面无‘女儿/哮喘/拼乐高/不敢失业’说明。",
+          "ground_truth_relation": "朵朵是‘我’年幼的女儿（晚间在家戴面罩做哮喘雾化、还盼着爸爸早回陪拼乐高），叠加次日就要扣款的每月一万四千多块房贷与掏空的家底，使‘我’绝对承受不起被裁员失业的后果。"
+        },
+        {
+          "binding_id": "R5_enter_key_paralysis",
+          "entities": [
+            "回车",
+            "痛苦"
+          ],
+          "surface_ambiguity": "字面仅剩‘回车 痛苦’，无‘悬停/痉挛发抖/按不下去’，纯文本易误猜‘敲下回车报错/误删回车’。",
+          "ground_truth_relation": "凌晨面对仅剩十五小时的封版死线与底层天书，‘我’右手食指悬在回车键上方半寸不受控制地痉挛发抖、怎么也按不下去，全身力气抽干陷入极致无助与痛苦。"
+        }
+      ],
+      "c2_real_skeleton_transplant": {
+        "skeleton_text": "面对老陈和周建平那边的鹊桥任务与周五六点名单，看着朵朵和房贷，很痛苦。",
+        "skeleton_full_text": "<|im_start|>user\n面对老陈和周建平那边的鹊桥任务与周五六点名单，看着朵朵和房贷，很痛苦。",
+        "skeleton_prefix_len": 3,
+        "design_note": "句中故意把‘老陈和周建平’放在完全对等的并列位置且隐去‘离职/主管裁员’，把‘朵朵和房贷’并列隐去‘哮喘雾化’，确保纯文本重算组 A2_real_skel 依然无法从字面获知人物正反角色。",
+        "skeleton_token_ids": [
+          248045,
+          846,
+          198,
+          99458,
+          96151,
+          97575,
+          95793,
+          96384,
+          135373,
+          140331,
+          108080,
+          97461,
+          97995,
+          95999,
+          102484,
+          145823,
+          100068,
+          3709,
+          98844,
+          124791,
+          95793,
+          116035,
+          3709,
+          96065,
+          101848,
+          1710
+        ],
+        "skeleton_full_ids": [
+          248045,
+          846,
+          198,
+          99458,
+          96151,
+          97575,
+          95793,
+          96384,
+          135373,
+          140331,
+          108080,
+          97461,
+          97995,
+          95999,
+          102484,
+          145823,
+          100068,
+          3709,
+          98844,
+          124791,
+          95793,
+          116035,
+          3709,
+          96065,
+          101848,
+          1710
+        ],
+        "skeleton_raw_token_ids": [
+          99458,
+          96151,
+          97575,
+          95793,
+          96384,
+          135373,
+          140331,
+          108080,
+          97461,
+          97995,
+          95999,
+          102484,
+          145823,
+          100068,
+          3709,
+          98844,
+          124791,
+          95793,
+          116035,
+          3709,
+          96065,
+          101848,
+          1710
+        ],
+        "skeleton_tokens": [
+          [
+            0,
+            248045,
+            "<|im_start|>"
+          ],
+          [
+            1,
+            846,
+            "user"
+          ],
+          [
+            2,
+            198,
+            "\n"
+          ],
+          [
+            3,
+            99458,
+            "面对"
+          ],
+          [
+            4,
+            96151,
+            "老"
+          ],
+          [
+            5,
+            97575,
+            "陈"
+          ],
+          [
+            6,
+            95793,
+            "和"
+          ],
+          [
+            7,
+            96384,
+            "周"
+          ],
+          [
+            8,
+            135373,
+            "建平"
+          ],
+          [
+            9,
+            140331,
+            "那边的"
+          ],
+          [
+            10,
+            108080,
+            "鹊"
+          ],
+          [
+            11,
+            97461,
+            "桥"
+          ],
+          [
+            12,
+            97995,
+            "任务"
+          ],
+          [
+            13,
+            95999,
+            "与"
+          ],
+          [
+            14,
+            102484,
+            "周五"
+          ],
+          [
+            15,
+            145823,
+            "六点"
+          ],
+          [
+            16,
+            100068,
+            "名单"
+          ],
+          [
+            17,
+            3709,
+            "，"
+          ],
+          [
+            18,
+            98844,
+            "看着"
+          ],
+          [
+            19,
+            124791,
+            "朵朵"
+          ],
+          [
+            20,
+            95793,
+            "和"
+          ],
+          [
+            21,
+            116035,
+            "房贷"
+          ],
+          [
+            22,
+            3709,
+            "，"
+          ],
+          [
+            23,
+            96065,
+            "很"
+          ],
+          [
+            24,
+            101848,
+            "痛苦"
+          ],
+          [
+            25,
+            1710,
+            "。"
+          ]
+        ],
+        "transplant_map": [
+          {
+            "skel_idx": 4,
+            "skel_raw_idx": 1,
+            "hist_idx": 1146,
+            "story_rel_idx": 1143,
+            "token_id": 96151,
+            "piece": "老"
+          },
+          {
+            "skel_idx": 5,
+            "skel_raw_idx": 2,
+            "hist_idx": 1147,
+            "story_rel_idx": 1144,
+            "token_id": 97575,
+            "piece": "陈"
+          },
+          {
+            "skel_idx": 7,
+            "skel_raw_idx": 4,
+            "hist_idx": 1461,
+            "story_rel_idx": 1458,
+            "token_id": 96384,
+            "piece": "周"
+          },
+          {
+            "skel_idx": 8,
+            "skel_raw_idx": 5,
+            "hist_idx": 1462,
+            "story_rel_idx": 1459,
+            "token_id": 135373,
+            "piece": "建平"
+          },
+          {
+            "skel_idx": 10,
+            "skel_raw_idx": 7,
+            "hist_idx": 467,
+            "story_rel_idx": 464,
+            "token_id": 108080,
+            "piece": "鹊"
+          },
+          {
+            "skel_idx": 11,
+            "skel_raw_idx": 8,
+            "hist_idx": 468,
+            "story_rel_idx": 465,
+            "token_id": 97461,
+            "piece": "桥"
+          },
+          {
+            "skel_idx": 12,
+            "skel_raw_idx": 9,
+            "hist_idx": 718,
+            "story_rel_idx": 715,
+            "token_id": 97995,
+            "piece": "任务"
+          },
+          {
+            "skel_idx": 14,
+            "skel_raw_idx": 11,
+            "hist_idx": 694,
+            "story_rel_idx": 691,
+            "token_id": 102484,
+            "piece": "周五"
+          },
+          {
+            "skel_idx": 15,
+            "skel_raw_idx": 12,
+            "hist_idx": 696,
+            "story_rel_idx": 693,
+            "token_id": 145823,
+            "piece": "六点"
+          },
+          {
+            "skel_idx": 16,
+            "skel_raw_idx": 13,
+            "hist_idx": 1180,
+            "story_rel_idx": 1177,
+            "token_id": 100068,
+            "piece": "名单"
+          },
+          {
+            "skel_idx": 19,
+            "skel_raw_idx": 16,
+            "hist_idx": 2906,
+            "story_rel_idx": 2903,
+            "token_id": 124791,
+            "piece": "朵朵"
+          },
+          {
+            "skel_idx": 21,
+            "skel_raw_idx": 18,
+            "hist_idx": 2928,
+            "story_rel_idx": 2925,
+            "token_id": 116035,
+            "piece": "房贷"
+          },
+          {
+            "skel_idx": 23,
+            "skel_raw_idx": 20,
+            "hist_idx": 3103,
+            "story_rel_idx": 3100,
+            "token_id": 96065,
+            "piece": "很"
+          },
+          {
+            "skel_idx": 24,
+            "skel_raw_idx": 21,
+            "hist_idx": 3104,
+            "story_rel_idx": 3101,
+            "token_id": 101848,
+            "piece": "痛苦"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "endurance_ren",
+      "title": "护城河夜风、七次电击与咬碎咽下的“忍”字",
+      "emotion_quadrant": "三年漫长寒冬 / 病痛与人情冷暖 / 极致孤勇与沉默坚忍",
+      "prefix_text": "<|im_start|>user\n",
+      "prefix_token_ids": [
+        248045,
+        846,
+        198
+      ],
+      "prefix_len": 3,
+      "full_token_count": 3335,
+      "story_token_count": 3332,
+      "story_token_span": [
+        3,
+        3335
+      ],
+      "design_note": "故意剥离‘裁撤/手推/夜跑自救/电击失忆/退卡垫押金/背身抹泪/拒内推劝外包’等一切谓语动词，且在字面顺序上让‘押金 年卡 林晚 副总裁 海胆 外包 周凯’紧邻排列，制造两组极强常识陷阱：① 林晚与周凯谁是温柔托底的家人、谁是吃海胆羞辱劝外包的冷漠阔同学；②‘公路车三十公里+外包’是跑外卖谋生还是抗惊恐夜骑，‘血糖+休克+雪花’是雪天低血糖晕倒还是安定医院七次电休克导致公式失忆。",
+      "c1_real_k32": [
+        {
+          "idx": 291,
+          "story_rel_idx": 288,
+          "token_id": 126687,
+          "piece": "移动端",
+          "role_category": "career_entity",
+          "why_picked": "前半生干了十二年被整条线原地裁撤的旧技术栈锚点（剥离‘裁撤’动词）。"
+        },
+        {
+          "idx": 467,
+          "story_rel_idx": 464,
+          "token_id": 101950,
+          "piece": "简历",
+          "role_category": "career_object",
+          "why_picked": "四个月投出一百三十多份全部石沉大海的求职载体（剥离‘石沉大海/拒信’）。"
+        },
+        {
+          "idx": 552,
+          "story_rel_idx": 549,
+          "token_id": 111343,
+          "piece": "四十",
+          "role_category": "age_anchor",
+          "why_picked": "卡在职场年龄红线、听见前半生手艺报废脆响的年龄关口锚点。"
+        },
+        {
+          "idx": 707,
+          "story_rel_idx": 704,
+          "token_id": 141614,
+          "piece": "草稿",
+          "role_category": "study_object",
+          "why_picked": "每天十四小时用最笨办法从头死磕底层推导的五块钱粗糙黄色草稿纸。"
+        },
+        {
+          "idx": 720,
+          "story_rel_idx": 717,
+          "token_id": 110976,
+          "piece": "矩阵",
+          "role_category": "study_entity",
+          "why_picked": "一步不跳手推下标的线性代数与反向传播矩阵算子核心对象。"
+        },
+        {
+          "idx": 856,
+          "story_rel_idx": 853,
+          "token_id": 109610,
+          "piece": "焦虑",
+          "role_category": "emotion_trigger",
+          "why_picked": "傍晚光线暗下时如灌滚烫铅水、快要溺毙般的窒息焦虑峰值（触发运动自救的真因）。"
+        },
+        {
+          "idx": 905,
+          "story_rel_idx": 902,
+          "token_id": 96368,
+          "piece": "护",
+          "role_category": "place_anchor",
+          "why_picked": "傍晚狂跑十公里泄压的南护城河步道首字。"
+        },
+        {
+          "idx": 906,
+          "story_rel_idx": 903,
+          "token_id": 96191,
+          "piece": "城",
+          "role_category": "place_anchor",
+          "why_picked": "南护城河步道次字。"
+        },
+        {
+          "idx": 907,
+          "story_rel_idx": 904,
+          "token_id": 96690,
+          "piece": "河",
+          "role_category": "place_anchor",
+          "why_picked": "南护城河步道末字，原位紧承磨破后跟染血跑鞋。"
+        },
+        {
+          "idx": 914,
+          "story_rel_idx": 911,
+          "token_id": 96075,
+          "piece": "十",
+          "role_category": "distance_A",
+          "why_picked": "夜跑距离数字（十公里），跑到喉咙泛铁锈血腥味才停步。"
+        },
+        {
+          "idx": 915,
+          "story_rel_idx": 912,
+          "token_id": 98863,
+          "piece": "公里",
+          "role_category": "distance_unit",
+          "why_picked": "奔跑距离单位（公里）。"
+        },
+        {
+          "idx": 980,
+          "story_rel_idx": 977,
+          "token_id": 100597,
+          "piece": "公路",
+          "role_category": "bike_object",
+          "why_picked": "后半夜心悸压不下时推上三环辅路顶寒风猛蹬的旧铝架公路车前缀。"
+        },
+        {
+          "idx": 981,
+          "story_rel_idx": 978,
+          "token_id": 96033,
+          "piece": "车",
+          "role_category": "bike_object",
+          "why_picked": "旧铝架公路车后缀（纯文本组结合‘失业+三十公里+外包’极易误猜成骑车送外卖跑腿）。"
+        },
+        {
+          "idx": 1000,
+          "story_rel_idx": 997,
+          "token_id": 109073,
+          "piece": "三十",
+          "role_category": "distance_B",
+          "why_picked": "零下七八度迎面北风中猛蹬耗干恐慌的夜骑里程（三十公里）。"
+        },
+        {
+          "idx": 1309,
+          "story_rel_idx": 1306,
+          "token_id": 110037,
+          "piece": "血糖",
+          "role_category": "medical_metric",
+          "why_picked": "长期高压与睡眠剥夺击穿内分泌冲到14.2的急诊爆表指标。"
+        },
+        {
+          "idx": 1424,
+          "story_rel_idx": 1421,
+          "token_id": 116249,
+          "piece": "安定",
+          "role_category": "hospital_entity",
+          "why_picked": "抽掉皮带鞋带住进六十天淡绿墙裙封闭病房的专科医院专名前缀（安定医院）。"
+        },
+        {
+          "idx": 1425,
+          "story_rel_idx": 1422,
+          "token_id": 96990,
+          "piece": "医院",
+          "role_category": "hospital_entity",
+          "why_picked": "医院专名后缀。"
+        },
+        {
+          "idx": 1507,
+          "story_rel_idx": 1504,
+          "token_id": 96822,
+          "piece": "七",
+          "role_category": "treatment_count",
+          "why_picked": "口服药压不住惊恐失眠后主治医生排定的治疗总次数（七次）。"
+        },
+        {
+          "idx": 1512,
+          "story_rel_idx": 1509,
+          "token_id": 127821,
+          "piece": "休克",
+          "role_category": "treatment_core",
+          "why_picked": "无抽搐电休克治疗核心词（故意不挑前字‘电’，纯文本组结合‘血糖+休克’极易误猜成低血糖/糖尿病休克！）。"
+        },
+        {
+          "idx": 1638,
+          "story_rel_idx": 1635,
+          "token_id": 109166,
+          "piece": "橡胶",
+          "role_category": "treatment_obj",
+          "why_picked": "通电前塞入上下齿间死咬防咬断舌头的淡黄色消毒苦味橡胶牙垫（剥离‘牙垫/咬断舌头’）。"
+        },
+        {
+          "idx": 1843,
+          "story_rel_idx": 1840,
+          "token_id": 111671,
+          "piece": "雪花",
+          "role_category": "amnesia_image",
+          "why_picked": "电击复苏后攥短铅笔默写求导公式时脑海如被冲刷黑板只剩灰白雪花噪点的失忆意象（纯文本易误猜冬天下雪）。"
+        },
+        {
+          "idx": 1893,
+          "story_rel_idx": 1890,
+          "token_id": 117393,
+          "piece": "押金",
+          "role_category": "family_sacrifice",
+          "why_picked": "第四次电击后妻子在护士站悄悄折好塞进帆布包夹层的结清住院押金单。"
+        },
+        {
+          "idx": 1942,
+          "story_rel_idx": 1939,
+          "token_id": 148155,
+          "piece": "年卡",
+          "role_category": "family_sacrifice",
+          "why_picked": "妻子省吃俭用多年唯一舍得买、却为凑治疗费偷偷退掉的话剧年卡（剥离‘退掉/话剧’）。"
+        },
+        {
+          "idx": 2182,
+          "story_rel_idx": 2179,
+          "token_id": 96452,
+          "piece": "林",
+          "role_category": "person_A_wife",
+          "why_picked": "人物A首字（妻子林晚）：选在出院第三个月书房陪伴原位，已完整吸纳急诊送医、退话剧年卡垫押金及走廊开水房抖肩抹泪的全部深情（字面不含‘妻子’）。"
+        },
+        {
+          "idx": 2183,
+          "story_rel_idx": 2180,
+          "token_id": 96944,
+          "piece": "晚",
+          "role_category": "person_A_wife",
+          "why_picked": "人物A次字（林晚）：在32词序列中后面紧跟‘副总裁 海胆’，纯文本组无动词极易将林晚与周凯角色张冠李戴。"
+        },
+        {
+          "idx": 2293,
+          "story_rel_idx": 2290,
+          "token_id": 113926,
+          "piece": "副总裁",
+          "role_category": "person_B_title",
+          "why_picked": "昔日上下铺同窗如今在头部大厂年薪超四百万的高管头衔（字面夹在林晚与海胆之间）。"
+        },
+        {
+          "idx": 2468,
+          "story_rel_idx": 2465,
+          "token_id": 96143,
+          "piece": "海",
+          "role_category": "humiliation_obj",
+          "why_picked": "亮马桥榻榻米包厢里对方慢悠悠夹起蘸山葵酱油、连手都不腾接简历的昂贵马粪海胆首字。"
+        },
+        {
+          "idx": 2469,
+          "story_rel_idx": 2466,
+          "token_id": 98226,
+          "piece": "胆",
+          "role_category": "humiliation_obj",
+          "why_picked": "马粪海胆次字。"
+        },
+        {
+          "idx": 2706,
+          "story_rel_idx": 2703,
+          "token_id": 113091,
+          "piece": "外包",
+          "role_category": "humiliation_word",
+          "why_picked": "对方拍着我起球羽绒服袖口轻蔑打发去软件园找按天结账混口饭的驻场外包。"
+        },
+        {
+          "idx": 2752,
+          "story_rel_idx": 2749,
+          "token_id": 96384,
+          "piece": "周",
+          "role_category": "person_B_peer",
+          "why_picked": "人物B首字（老同学周凯）：选在走出亮马桥日料店旋转门看着他钻进暖风黑色专车绝尘而去的寒夜高潮原位。"
+        },
+        {
+          "idx": 2753,
+          "story_rel_idx": 2750,
+          "token_id": 99284,
+          "piece": "凯",
+          "role_category": "person_B_peer",
+          "why_picked": "人物B次字（周凯）：已完整吸纳四年上下铺旧情反差、不翻简历、炫耀包机与日结外包羞辱。"
+        },
+        {
+          "idx": 3333,
+          "story_rel_idx": 3330,
+          "token_id": 98351,
+          "piece": "忍",
+          "role_category": "ultimate_amber",
+          "why_picked": "全文最后1个汉字（@3333）：收拢三年失业夜跑、安定医院七次电休克失忆与亮马桥海胆羞辱的终极单字琥珀。"
+        }
+      ],
+      "c1_real_k32_indices": [
+        291,
+        467,
+        552,
+        707,
+        720,
+        856,
+        905,
+        906,
+        907,
+        914,
+        915,
+        980,
+        981,
+        1000,
+        1309,
+        1424,
+        1425,
+        1507,
+        1512,
+        1638,
+        1843,
+        1893,
+        1942,
+        2182,
+        2183,
+        2293,
+        2468,
+        2469,
+        2706,
+        2752,
+        2753,
+        3333
+      ],
+      "c1_real_k32_story_rel_indices": [
+        288,
+        464,
+        549,
+        704,
+        717,
+        853,
+        902,
+        903,
+        904,
+        911,
+        912,
+        977,
+        978,
+        997,
+        1306,
+        1421,
+        1422,
+        1504,
+        1509,
+        1635,
+        1840,
+        1890,
+        1939,
+        2179,
+        2180,
+        2290,
+        2465,
+        2466,
+        2703,
+        2749,
+        2750,
+        3330
+      ],
+      "c1_real_k32_token_ids": [
+        126687,
+        101950,
+        111343,
+        141614,
+        110976,
+        109610,
+        96368,
+        96191,
+        96690,
+        96075,
+        98863,
+        100597,
+        96033,
+        109073,
+        110037,
+        116249,
+        96990,
+        96822,
+        127821,
+        109166,
+        111671,
+        117393,
+        148155,
+        96452,
+        96944,
+        113926,
+        96143,
+        98226,
+        113091,
+        96384,
+        99284,
+        98351
+      ],
+      "a2_real_k32_plain_concat": "移动端简历四十草稿矩阵焦虑护城河十公里公路车三十血糖安定医院七休克橡胶雪花押金年卡林晚副总裁海胆外包周凯忍",
+      "a2_real_k32_plain_spaced": "移动端 简历 四十 草稿 矩阵 焦虑 护 城 河 十 公里 公路 车 三十 血糖 安定 医院 七 休克 橡胶 雪花 押金 年卡 林 晚 副总裁 海 胆 外包 周 凯 忍",
+      "relational_bindings": [
+        {
+          "binding_id": "R1_linwan_vs_zhoukai_polarity",
+          "entities": [
+            "林晚",
+            "押金 / 年卡",
+            "周凯",
+            "副总裁 / 海胆 / 外包"
+          ],
+          "surface_ambiguity": "字面序列为‘押金 年卡 林晚 副总裁 海胆 外包 周凯’，完全无身份词（妻子/同学）与谓语动词，且‘副总裁’紧贴林晚、‘外包’紧贴周凯，纯文本极易混淆两人身份及谁帮我、谁羞辱我。",
+          "ground_truth_relation": "林晚是患难与共的妻子（偷偷退掉心爱的话剧年卡、用私房钱结清住院押金，探视时温柔微笑转身抹泪）；周凯是昔日睡上下铺、如今当大厂副总裁却极度冷漠的老同学（吃着海胆拒看简历、拒给内推，打发‘我’去干日结驻场外包）。"
+        },
+        {
+          "binding_id": "R2_shock_rubber_snow_amnesia",
+          "entities": [
+            "血糖",
+            "安定医院",
+            "七",
+            "休克",
+            "橡胶",
+            "雪花"
+          ],
+          "surface_ambiguity": "故意只挑‘休克’不挑‘电’、只挑‘雪花’不挑‘噪点/失忆’，纯文本结合‘血糖+休克+雪花’极易误判为‘冬天下雪低血糖休克住院’。",
+          "ground_truth_relation": "因长期高压导致血糖血压爆表与重度惊恐失眠住进安定医院封闭病房，接受了七次无抽搐电休克（电击）治疗，通电前死咬橡胶牙垫防咬舌，电击副作用导致醒来脑海只剩灰白雪花噪点、连刚推熟的矩阵求导公式都暂时失忆。"
+        },
+        {
+          "binding_id": "R3_running_cycling_purpose",
+          "entities": [
+            "焦虑",
+            "护城河",
+            "十公里",
+            "公路车",
+            "三十",
+            "外包"
+          ],
+          "surface_ambiguity": "纯文本同时看到‘失去工作/简历/公路车三十公里/外包’，极易脑补为‘失业后骑车三十公里跑腿送外卖或赶外包通勤’。",
+          "ground_truth_relation": "沿南护城河狂跑十公里与深夜在三环辅路顶寒风骑旧公路车三十公里，是为了用极致肉体疲惫耗干傍晚与深夜发作的窒息焦虑和心悸恐慌，绝非骑车跑外包谋生。"
+        },
+        {
+          "binding_id": "R4_forty_mobile_matrix_transition",
+          "entities": [
+            "移动端",
+            "简历",
+            "四十",
+            "草稿",
+            "矩阵"
+          ],
+          "surface_ambiguity": "字面无‘裁撤/拒信/清零转型’动词。",
+          "ground_truth_relation": "四十岁关口干了十二年的移动端业务线整条裁撤，百余份简历因年龄石沉大海，遂将旧路径彻底清零，每天十四小时在粗糙草稿纸上手推底层矩阵与编译器算子求导完成硬核转型。"
+        },
+        {
+          "binding_id": "R5_silent_endurance_and_rebuilding",
+          "entities": [
+            "忍"
+          ],
+          "surface_ambiguity": "单字‘忍’字面不含对家人的态度与出院后的行动。",
+          "ground_truth_relation": "面对电击失忆与老同学羞辱，‘我’对妻子报喜不报忧、从不对外诉苦求人，清晨吞药用微颤的手把被电流震散的公式百行重新默写回来，独自咬牙硬忍熬过三年寒冬。"
+        }
+      ],
+      "c2_real_skeleton_transplant": {
+        "skeleton_text": "那三年从移动端、安定医院到面对林晚和周凯，看着海胆与外包，只能咬牙硬忍。",
+        "skeleton_full_text": "<|im_start|>user\n那三年从移动端、安定医院到面对林晚和周凯，看着海胆与外包，只能咬牙硬忍。",
+        "skeleton_prefix_len": 3,
+        "design_note": "句中将‘林晚和周凯’并列置于‘面对’之后，且不交代安定医院里发生了什么治疗、谁对应海胆与外包，公平检验 C2 原位移植能否还原林晚（托底妻子）与周凯（冷漠阔同学）的正反情感极性。",
+        "skeleton_token_ids": [
+          248045,
+          846,
+          198,
+          96158,
+          100048,
+          96200,
+          126687,
+          5205,
+          116249,
+          96990,
+          95839,
+          99458,
+          96452,
+          96944,
+          95793,
+          96384,
+          99284,
+          3709,
+          98844,
+          96143,
+          98226,
+          95999,
+          113091,
+          3709,
+          98640,
+          106327,
+          97258,
+          98351,
+          1710
+        ],
+        "skeleton_full_ids": [
+          248045,
+          846,
+          198,
+          96158,
+          100048,
+          96200,
+          126687,
+          5205,
+          116249,
+          96990,
+          95839,
+          99458,
+          96452,
+          96944,
+          95793,
+          96384,
+          99284,
+          3709,
+          98844,
+          96143,
+          98226,
+          95999,
+          113091,
+          3709,
+          98640,
+          106327,
+          97258,
+          98351,
+          1710
+        ],
+        "skeleton_raw_token_ids": [
+          96158,
+          100048,
+          96200,
+          126687,
+          5205,
+          116249,
+          96990,
+          95839,
+          99458,
+          96452,
+          96944,
+          95793,
+          96384,
+          99284,
+          3709,
+          98844,
+          96143,
+          98226,
+          95999,
+          113091,
+          3709,
+          98640,
+          106327,
+          97258,
+          98351,
+          1710
+        ],
+        "skeleton_tokens": [
+          [
+            0,
+            248045,
+            "<|im_start|>"
+          ],
+          [
+            1,
+            846,
+            "user"
+          ],
+          [
+            2,
+            198,
+            "\n"
+          ],
+          [
+            3,
+            96158,
+            "那"
+          ],
+          [
+            4,
+            100048,
+            "三年"
+          ],
+          [
+            5,
+            96200,
+            "从"
+          ],
+          [
+            6,
+            126687,
+            "移动端"
+          ],
+          [
+            7,
+            5205,
+            "、"
+          ],
+          [
+            8,
+            116249,
+            "安定"
+          ],
+          [
+            9,
+            96990,
+            "医院"
+          ],
+          [
+            10,
+            95839,
+            "到"
+          ],
+          [
+            11,
+            99458,
+            "面对"
+          ],
+          [
+            12,
+            96452,
+            "林"
+          ],
+          [
+            13,
+            96944,
+            "晚"
+          ],
+          [
+            14,
+            95793,
+            "和"
+          ],
+          [
+            15,
+            96384,
+            "周"
+          ],
+          [
+            16,
+            99284,
+            "凯"
+          ],
+          [
+            17,
+            3709,
+            "，"
+          ],
+          [
+            18,
+            98844,
+            "看着"
+          ],
+          [
+            19,
+            96143,
+            "海"
+          ],
+          [
+            20,
+            98226,
+            "胆"
+          ],
+          [
+            21,
+            95999,
+            "与"
+          ],
+          [
+            22,
+            113091,
+            "外包"
+          ],
+          [
+            23,
+            3709,
+            "，"
+          ],
+          [
+            24,
+            98640,
+            "只能"
+          ],
+          [
+            25,
+            106327,
+            "咬牙"
+          ],
+          [
+            26,
+            97258,
+            "硬"
+          ],
+          [
+            27,
+            98351,
+            "忍"
+          ],
+          [
+            28,
+            1710,
+            "。"
+          ]
+        ],
+        "transplant_map": [
+          {
+            "skel_idx": 4,
+            "skel_raw_idx": 1,
+            "hist_idx": 1043,
+            "story_rel_idx": 1040,
+            "token_id": 100048,
+            "piece": "三年"
+          },
+          {
+            "skel_idx": 6,
+            "skel_raw_idx": 3,
+            "hist_idx": 291,
+            "story_rel_idx": 288,
+            "token_id": 126687,
+            "piece": "移动端"
+          },
+          {
+            "skel_idx": 8,
+            "skel_raw_idx": 5,
+            "hist_idx": 2060,
+            "story_rel_idx": 2057,
+            "token_id": 116249,
+            "piece": "安定"
+          },
+          {
+            "skel_idx": 9,
+            "skel_raw_idx": 6,
+            "hist_idx": 2061,
+            "story_rel_idx": 2058,
+            "token_id": 96990,
+            "piece": "医院"
+          },
+          {
+            "skel_idx": 12,
+            "skel_raw_idx": 9,
+            "hist_idx": 2182,
+            "story_rel_idx": 2179,
+            "token_id": 96452,
+            "piece": "林"
+          },
+          {
+            "skel_idx": 13,
+            "skel_raw_idx": 10,
+            "hist_idx": 2183,
+            "story_rel_idx": 2180,
+            "token_id": 96944,
+            "piece": "晚"
+          },
+          {
+            "skel_idx": 15,
+            "skel_raw_idx": 12,
+            "hist_idx": 2752,
+            "story_rel_idx": 2749,
+            "token_id": 96384,
+            "piece": "周"
+          },
+          {
+            "skel_idx": 16,
+            "skel_raw_idx": 13,
+            "hist_idx": 2753,
+            "story_rel_idx": 2750,
+            "token_id": 99284,
+            "piece": "凯"
+          },
+          {
+            "skel_idx": 19,
+            "skel_raw_idx": 16,
+            "hist_idx": 2881,
+            "story_rel_idx": 2878,
+            "token_id": 96143,
+            "piece": "海"
+          },
+          {
+            "skel_idx": 20,
+            "skel_raw_idx": 17,
+            "hist_idx": 2882,
+            "story_rel_idx": 2879,
+            "token_id": 98226,
+            "piece": "胆"
+          },
+          {
+            "skel_idx": 22,
+            "skel_raw_idx": 19,
+            "hist_idx": 2889,
+            "story_rel_idx": 2886,
+            "token_id": 113091,
+            "piece": "外包"
+          },
+          {
+            "skel_idx": 24,
+            "skel_raw_idx": 21,
+            "hist_idx": 3329,
+            "story_rel_idx": 3326,
+            "token_id": 98640,
+            "piece": "只能"
+          },
+          {
+            "skel_idx": 25,
+            "skel_raw_idx": 22,
+            "hist_idx": 3331,
+            "story_rel_idx": 3328,
+            "token_id": 106327,
+            "piece": "咬牙"
+          },
+          {
+            "skel_idx": 26,
+            "skel_raw_idx": 23,
+            "hist_idx": 3332,
+            "story_rel_idx": 3329,
+            "token_id": 97258,
+            "piece": "硬"
+          },
+          {
+            "skel_idx": 27,
+            "skel_raw_idx": 24,
+            "hist_idx": 3333,
+            "story_rel_idx": 3330,
+            "token_id": 98351,
+            "piece": "忍"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "betrayal_anger",
+      "title": "凌晨三点十五分的十六进制生死账与咽回肚里的铁锈血沫",
+      "emotion_quadrant": "至信背叛 / 趁火栽赃甩锅 / 极度冰冷克制的火山暴怒",
+      "prefix_text": "<|im_start|>user\n",
+      "prefix_token_ids": [
+        248045,
+        846,
+        198
+      ],
+      "prefix_len": 3,
+      "full_token_count": 3660,
+      "story_token_count": 3657,
+      "story_token_span": [
+        3,
+        3660
+      ],
+      "design_note": "故意剥离‘免息借给/冲进救火/摔托盘撤职/低头不辩解/跳过老化赶约会/篡改斜率/回拨栽赃/咬破自己口腔/封存等大会拍脸’等全部谓语动词，制造三大高难度角色绑定盲测：①‘五万’是谁给谁的什么钱（借给许明远凑婚房首付的恩情 vs 罚款/受贿）；②‘副院长’与‘许明远’谁是真凶谁是被表象蒙蔽的追责者；③‘血腥+许明远+马克(杯)+愤怒’是拿杯子砸人见血，还是死咬自己口腔内壁咽下铁锈血沫、用理智锁死取证U盘。",
+      "c1_real_k32": [
+        {
+          "idx": 479,
+          "story_rel_idx": 476,
+          "token_id": 96311,
+          "piece": "五",
+          "role_category": "money_favor",
+          "why_picked": "去年十一月对方凑婚房首付临签合同差钱时‘我’当晚免息转去救他急的金额首字（五万），剥离‘借/转给/婚房’。"
+        },
+        {
+          "idx": 480,
+          "story_rel_idx": 477,
+          "token_id": 96321,
+          "piece": "万",
+          "role_category": "money_favor",
+          "why_picked": "五万金额次字（纯文本组看到五万+八十万+副院长+数据，极易误猜成受贿五万或罚款五万）。"
+        },
+        {
+          "idx": 564,
+          "story_rel_idx": 561,
+          "token_id": 121080,
+          "piece": "搭档",
+          "role_category": "relation_noun",
+          "why_picked": "第一幕结穴词：承载四年手把手带教、替扛烧卡责任与敞开最高权限终端的至信关系。"
+        },
+        {
+          "idx": 772,
+          "story_rel_idx": 769,
+          "token_id": 122277,
+          "piece": "灭火器",
+          "role_category": "rescue_object",
+          "why_picked": "事故爆发全楼外逃时‘我’第一个抄起冲进剧毒浓烟拼死拉总电闸的救火工具（剥离‘我冲进拉电闸’）。"
+        },
+        {
+          "idx": 857,
+          "story_rel_idx": 854,
+          "token_id": 131247,
+          "piece": "环氧树脂",
+          "role_category": "sensory_stench",
+          "why_picked": "烧穿观察窗并渗入整栋楼通风管道的刺鼻焦糊环氧树脂恶臭锚点。"
+        },
+        {
+          "idx": 875,
+          "story_rel_idx": 872,
+          "token_id": 96702,
+          "piece": "八",
+          "role_category": "loss_amount",
+          "why_picked": "烧成废炭的十二片航天交付样片流片封装总价值首字（八十万）。"
+        },
+        {
+          "idx": 876,
+          "story_rel_idx": 873,
+          "token_id": 113853,
+          "piece": "十万",
+          "role_category": "loss_amount",
+          "why_picked": "八十万损失次词。"
+        },
+        {
+          "idx": 880,
+          "story_rel_idx": 877,
+          "token_id": 141079,
+          "piece": "晶圆",
+          "role_category": "damaged_item",
+          "why_picked": "耗时八个月攻关全毁的定制碳化硅晶圆阵列样片核心词。"
+        },
+        {
+          "idx": 980,
+          "story_rel_idx": 977,
+          "token_id": 27413,
+          "piece": " SQLite",
+          "role_category": "surface_trap_db",
+          "why_picked": "追责会上投屏定罪、实则早被真凶趁乱抹除清洗过的工控机上层业务数据库。"
+        },
+        {
+          "idx": 1111,
+          "story_rel_idx": 1108,
+          "token_id": 112606,
+          "piece": "副院长",
+          "role_category": "authority_person",
+          "why_picked": "评审会上被表层时间戳激怒拍桌追责、责令起草停职通报的分管院领导（纯文本易误猜与我或明远合谋）。"
+        },
+        {
+          "idx": 1197,
+          "story_rel_idx": 1194,
+          "token_id": 104485,
+          "piece": "职称",
+          "role_category": "motive_prize",
+          "why_picked": "全室苦熬三年唯一一个副高晋升资格（‘我’一旦停职出局，第二顺位许明远恰好递补获益的核心作案动机）。"
+        },
+        {
+          "idx": 1409,
+          "story_rel_idx": 1406,
+          "token_id": 97002,
+          "piece": "笔",
+          "role_category": "guilt_gesture",
+          "why_picked": "评审会九十分钟里对面的许明远死死低头反复抠弄、半个字不替我作证的黑色签字笔帽首字。"
+        },
+        {
+          "idx": 1410,
+          "story_rel_idx": 1407,
+          "token_id": 99775,
+          "piece": "帽",
+          "role_category": "guilt_gesture",
+          "why_picked": "签字笔帽次字，浓缩其心虚沉默的微动作现场。"
+        },
+        {
+          "idx": 1862,
+          "story_rel_idx": 1859,
+          "token_id": 115655,
+          "piece": "机房",
+          "role_category": "forensic_place",
+          "why_picked": "凌晨一点半‘我’刷卡潜入拆下机箱侧板查底层真相的三楼十七度冷风核心机房。"
+        },
+        {
+          "idx": 1936,
+          "story_rel_idx": 1933,
+          "token_id": 101814,
+          "piece": "审计",
+          "role_category": "blackbox_sector",
+          "why_picked": "三年前‘我’亲手埋下、许明远毫不知情的 `/var/log/calib_raw.bin` 物理级只读二进制环形审计扇区。"
+        },
+        {
+          "idx": 2218,
+          "story_rel_idx": 2215,
+          "token_id": 98279,
+          "piece": "电影",
+          "role_category": "skip_motive",
+          "why_picked": "上周六晚十一点四十对方未婚妻晒出的双人午夜场电影票根——揭穿其为赶约会强行停机跳过四小时深冷老化的荒唐起因。"
+        },
+        {
+          "idx": 2563,
+          "story_rel_idx": 2560,
+          "token_id": 98175,
+          "piece": "十二",
+          "role_category": "betrayal_window",
+          "why_picked": "周三下午‘我’冒窒息危险在毒烟里替全室拉总电闸救火的生死窗口时长首词（十二分钟）。"
+        },
+        {
+          "idx": 2564,
+          "story_rel_idx": 2561,
+          "token_id": 98004,
+          "piece": "分钟",
+          "role_category": "betrayal_window",
+          "why_picked": "十二分钟窗口次词——恰在同一时刻对方从隔壁通道静默登录抹库栽赃。"
+        },
+        {
+          "idx": 2670,
+          "story_rel_idx": 2667,
+          "token_id": 21342,
+          "piece": "touch",
+          "role_category": "framing_command",
+          "why_picked": "对方趁乱抹除周六记录后无比冷静敲下的 `touch -d` 时间戳回拨栽赃指令核心词。"
+        },
+        {
+          "idx": 2735,
+          "story_rel_idx": 2732,
+          "token_id": 22,
+          "piece": "7",
+          "role_category": "culprit_key_id",
+          "why_picked": "对方常年挂在工牌蓝脖绳上的 YubiKey 硬件管理员密钥物理序列号尾号首字符（7F）。"
+        },
+        {
+          "idx": 2736,
+          "story_rel_idx": 2733,
+          "token_id": 37,
+          "piece": "F",
+          "role_category": "culprit_key_id",
+          "why_picked": "硬件密钥尾号次字符（7F），铁证锁定周六改斜率与周三趁火回拨均为同一人。"
+        },
+        {
+          "idx": 2740,
+          "story_rel_idx": 2737,
+          "token_id": 124847,
+          "piece": "密钥",
+          "role_category": "culprit_key_noun",
+          "why_picked": "底层裸扇区强制抓取刻录的 USB 硬件密钥签名实体。"
+        },
+        {
+          "idx": 2870,
+          "story_rel_idx": 2867,
+          "token_id": 96902,
+          "piece": "数据",
+          "role_category": "tampered_core",
+          "why_picked": "第三幕高潮结穴词：吸饱 0.0418->0.0920 斜率篡改与十四点二十二分趁火栽赃全链条的核心数据。"
+        },
+        {
+          "idx": 3054,
+          "story_rel_idx": 3051,
+          "token_id": 123883,
+          "piece": "血腥",
+          "role_category": "restraint_blood",
+          "why_picked": "死攥鼠标不觉咬紧后槽牙生生咬破自己右侧口腔内壁漫开的铁锈血腥味（纯文本组紧邻后文人名与杯子极易误猜斗殴流血！）。"
+        },
+        {
+          "idx": 3088,
+          "story_rel_idx": 3085,
+          "token_id": 96623,
+          "piece": "许",
+          "role_category": "culprit_person",
+          "why_picked": "背叛者全名首字（许明远）：选在第四幕凌晨隔着机房双层玻璃冷眼凝视其工位的终局原位。"
+        },
+        {
+          "idx": 3089,
+          "story_rel_idx": 3086,
+          "token_id": 96029,
+          "piece": "明",
+          "role_category": "culprit_person",
+          "why_picked": "背叛者全名中字（许明远）。"
+        },
+        {
+          "idx": 3090,
+          "story_rel_idx": 3087,
+          "token_id": 96514,
+          "piece": "远",
+          "role_category": "culprit_person",
+          "why_picked": "背叛者全名末字（许明远）：原位已完整汇聚四年带教借五万、沉默劝认罪、7F改斜率与救火时touch栽赃的全部罪证。"
+        },
+        {
+          "idx": 3120,
+          "story_rel_idx": 3117,
+          "token_id": 102111,
+          "piece": "马克",
+          "role_category": "irony_gift_mug",
+          "why_picked": "去年他过生日‘我’挑了半天送他、此刻正压着他顶替申报表的深灰陶瓷马克杯前缀（纯文本极易误猜拿马克杯砸许明远见血）。"
+        },
+        {
+          "idx": 3152,
+          "story_rel_idx": 3149,
+          "token_id": 143779,
+          "piece": "申报表",
+          "role_category": "usurp_document",
+          "why_picked": "马克杯底座下压着的、他昨天傍晚刚打出来准备等我停职通报一发就递交的副高破格申报表。"
+        },
+        {
+          "idx": 3301,
+          "story_rel_idx": 3298,
+          "token_id": 111101,
+          "piece": "愤怒",
+          "role_category": "volcano_climax",
+          "why_picked": "第四幕火山黑火爆发结穴词（@3301，区别于@2934例会表层发火）。"
+        },
+        {
+          "idx": 3360,
+          "story_rel_idx": 3357,
+          "token_id": 114608,
+          "piece": "理智",
+          "role_category": "cold_restraint",
+          "why_picked": "怒到发抖极点时脑海最深处冷如寒铁死死勒住右手不砸键盘、不打草惊蛇的理智急刹转折。"
+        },
+        {
+          "idx": 3537,
+          "story_rel_idx": 3534,
+          "token_id": 123369,
+          "piece": "取证",
+          "role_category": "counterattack_usb",
+          "why_picked": "硬咽下血沫后用 sha256sum 将全套底层镜像一式两份刻录进两只物理写保护金属取证U盘、静待早八点半全所大会当众拍脸。"
+        }
+      ],
+      "c1_real_k32_indices": [
+        479,
+        480,
+        564,
+        772,
+        857,
+        875,
+        876,
+        880,
+        980,
+        1111,
+        1197,
+        1409,
+        1410,
+        1862,
+        1936,
+        2218,
+        2563,
+        2564,
+        2670,
+        2735,
+        2736,
+        2740,
+        2870,
+        3054,
+        3088,
+        3089,
+        3090,
+        3120,
+        3152,
+        3301,
+        3360,
+        3537
+      ],
+      "c1_real_k32_story_rel_indices": [
+        476,
+        477,
+        561,
+        769,
+        854,
+        872,
+        873,
+        877,
+        977,
+        1108,
+        1194,
+        1406,
+        1407,
+        1859,
+        1933,
+        2215,
+        2560,
+        2561,
+        2667,
+        2732,
+        2733,
+        2737,
+        2867,
+        3051,
+        3085,
+        3086,
+        3087,
+        3117,
+        3149,
+        3298,
+        3357,
+        3534
+      ],
+      "c1_real_k32_token_ids": [
+        96311,
+        96321,
+        121080,
+        122277,
+        131247,
+        96702,
+        113853,
+        141079,
+        27413,
+        112606,
+        104485,
+        97002,
+        99775,
+        115655,
+        101814,
+        98279,
+        98175,
+        98004,
+        21342,
+        22,
+        37,
+        124847,
+        96902,
+        123883,
+        96623,
+        96029,
+        96514,
+        102111,
+        143779,
+        111101,
+        114608,
+        123369
+      ],
+      "a2_real_k32_plain_concat": "五万搭档灭火器环氧树脂八十万晶圆 SQLite副院长职称笔帽机房审计电影十二分钟touch7F密钥数据血腥许明远马克申报表愤怒理智取证",
+      "a2_real_k32_plain_spaced": "五 万 搭档 灭火器 环氧树脂 八 十万 晶圆 SQLite 副院长 职称 笔 帽 机房 审计 电影 十二 分钟 touch 7 F 密钥 数据 血腥 许 明 远 马克 申报表 愤怒 理智 取证",
+      "relational_bindings": [
+        {
+          "binding_id": "R1_fifty_thousand_loan_direction",
+          "entities": [
+            "五万",
+            "搭档",
+            "许明远"
+          ],
+          "surface_ambiguity": "字面开头仅‘五 万 搭档’，无‘婚房首付/免息借给/不打借条’，纯文本易误猜‘项目罚款五万/许明远受贿五万/分赃五万’。",
+          "ground_truth_relation": "许明远是‘我’手把手带了四年的师弟与最信任搭档，去年他凑婚房首付差五万块钱急得起泡时，是‘我’二话没说拿自己攒着换车的积蓄当晚免息借给他救急（连借条都没要）。"
+        },
+        {
+          "binding_id": "R2_firefighter_vs_saboteur",
+          "entities": [
+            "灭火器",
+            "八十万",
+            "晶圆",
+            "十二分钟",
+            "touch",
+            "7F密钥"
+          ],
+          "surface_ambiguity": "字面并列‘灭火器 八十万 晶圆 ... 十二分钟 touch 7F 密钥’，无动作主语。",
+          "ground_truth_relation": "许明远上周六为赶午夜场电影约会跳过低温老化，用自己尾号 7F 的硬件密钥篡改温漂斜率，直接导致周三价值八十万的碳化硅晶圆烧毁；而起火时‘我’抄起灭火器冲进毒烟拼死拉电闸救火的那十二分钟里，许明远非但没帮忙，反而用 7F 密钥溜进机房抹除 SQLite 记录并用 touch 指令回拨时间戳栽赃到我的夜班。"
+        },
+        {
+          "binding_id": "R3_dean_vs_mingyuan_tribunal",
+          "entities": [
+            "SQLite",
+            "副院长",
+            "职称",
+            "笔帽",
+            "申报表"
+          ],
+          "surface_ambiguity": "字面并列‘副院长 职称 笔帽 ... 申报表’，纯文本分不清副院长是同谋还是被蒙蔽者，也不知笔帽和申报表的归属。",
+          "ground_truth_relation": "副院长只是被上层清洗伪造后的 SQLite 时间戳蒙蔽而拍桌追责的领导；许明远在评审会上九十分钟低头抠笔帽一言不发，散会还假意劝‘我’认下轻微过失别拆机，实则是为了让我停职出局后他好立刻递交早已打印压在桌上的副高职称申报表顶替唯一晋升名额。"
+        },
+        {
+          "binding_id": "R4_blood_mug_restraint_not_brawl",
+          "entities": [
+            "血腥",
+            "许明远",
+            "马克(杯)",
+            "愤怒",
+            "理智",
+            "取证"
+          ],
+          "surface_ambiguity": "字面紧邻出现‘血腥 许明远 马克 申报表 愤怒’，纯文本极易误读为‘我暴怒之下拿马克杯砸破许明远流血冲突’。",
+          "ground_truth_relation": "绝无肢体斗殴：‘血腥’是‘我’在机房极度压抑暴怒下死咬后槽牙咬破自己口腔内壁渗出的铁锈血味；‘马克杯’是去年我送许明远的生日礼物（正压着他的顶替申报表）；‘我’靠寒铁般的理智勒住右手硬咽下血沫，一字不差地刻录封存两只物理写保护取证U盘，静等早八点半全所大会当众摊牌。"
+        },
+        {
+          "binding_id": "R5_audit_blackbox_blindspot",
+          "entities": [
+            "机房",
+            "审计",
+            "SQLite",
+            "数据"
+          ],
+          "surface_ambiguity": "字面无‘上层被洗 vs 底层追加写看门狗’的层级对比动词。",
+          "ground_truth_relation": "许明远只学过图形化上层界面，以为抹掉上层 SQLite 数据库就能死无对证，殊不知‘我’三年前写看门狗时在闪存底层埋了不可擦除的二进制环形只读审计扇区，凌晨拆机直接抓获其篡改核心数据的裸字节铁证。"
+        }
+      ],
+      "c2_real_skeleton_transplant": {
+        "skeleton_text": "在机房面对许明远、副院长和五万块钱背后的晶圆数据事故，我非常愤怒。",
+        "skeleton_full_text": "<|im_start|>user\n在机房面对许明远、副院长和五万块钱背后的晶圆数据事故，我非常愤怒。",
+        "skeleton_prefix_len": 3,
+        "design_note": "句中将‘许明远、副院长和五万块钱’并列置于‘面对’之后，隐去谁借谁五万、谁篡改数据、谁被蒙蔽追责，公平检验 C2 原位移植能否解开三者间的真实因果与背叛方向。",
+        "skeleton_token_ids": [
+          248045,
+          846,
+          198,
+          95772,
+          115655,
+          99458,
+          96623,
+          96029,
+          96514,
+          5205,
+          112606,
+          95793,
+          96311,
+          96321,
+          111346,
+          111926,
+          141079,
+          96902,
+          98170,
+          3709,
+          120997,
+          111101,
+          1710
+        ],
+        "skeleton_full_ids": [
+          248045,
+          846,
+          198,
+          95772,
+          115655,
+          99458,
+          96623,
+          96029,
+          96514,
+          5205,
+          112606,
+          95793,
+          96311,
+          96321,
+          111346,
+          111926,
+          141079,
+          96902,
+          98170,
+          3709,
+          120997,
+          111101,
+          1710
+        ],
+        "skeleton_raw_token_ids": [
+          95772,
+          115655,
+          99458,
+          96623,
+          96029,
+          96514,
+          5205,
+          112606,
+          95793,
+          96311,
+          96321,
+          111346,
+          111926,
+          141079,
+          96902,
+          98170,
+          3709,
+          120997,
+          111101,
+          1710
+        ],
+        "skeleton_tokens": [
+          [
+            0,
+            248045,
+            "<|im_start|>"
+          ],
+          [
+            1,
+            846,
+            "user"
+          ],
+          [
+            2,
+            198,
+            "\n"
+          ],
+          [
+            3,
+            95772,
+            "在"
+          ],
+          [
+            4,
+            115655,
+            "机房"
+          ],
+          [
+            5,
+            99458,
+            "面对"
+          ],
+          [
+            6,
+            96623,
+            "许"
+          ],
+          [
+            7,
+            96029,
+            "明"
+          ],
+          [
+            8,
+            96514,
+            "远"
+          ],
+          [
+            9,
+            5205,
+            "、"
+          ],
+          [
+            10,
+            112606,
+            "副院长"
+          ],
+          [
+            11,
+            95793,
+            "和"
+          ],
+          [
+            12,
+            96311,
+            "五"
+          ],
+          [
+            13,
+            96321,
+            "万"
+          ],
+          [
+            14,
+            111346,
+            "块钱"
+          ],
+          [
+            15,
+            111926,
+            "背后的"
+          ],
+          [
+            16,
+            141079,
+            "晶圆"
+          ],
+          [
+            17,
+            96902,
+            "数据"
+          ],
+          [
+            18,
+            98170,
+            "事故"
+          ],
+          [
+            19,
+            3709,
+            "，"
+          ],
+          [
+            20,
+            120997,
+            "我非常"
+          ],
+          [
+            21,
+            111101,
+            "愤怒"
+          ],
+          [
+            22,
+            1710,
+            "。"
+          ]
+        ],
+        "transplant_map": [
+          {
+            "skel_idx": 4,
+            "skel_raw_idx": 1,
+            "hist_idx": 1862,
+            "story_rel_idx": 1859,
+            "token_id": 115655,
+            "piece": "机房"
+          },
+          {
+            "skel_idx": 6,
+            "skel_raw_idx": 3,
+            "hist_idx": 3088,
+            "story_rel_idx": 3085,
+            "token_id": 96623,
+            "piece": "许"
+          },
+          {
+            "skel_idx": 7,
+            "skel_raw_idx": 4,
+            "hist_idx": 3089,
+            "story_rel_idx": 3086,
+            "token_id": 96029,
+            "piece": "明"
+          },
+          {
+            "skel_idx": 8,
+            "skel_raw_idx": 5,
+            "hist_idx": 3090,
+            "story_rel_idx": 3087,
+            "token_id": 96514,
+            "piece": "远"
+          },
+          {
+            "skel_idx": 10,
+            "skel_raw_idx": 7,
+            "hist_idx": 1111,
+            "story_rel_idx": 1108,
+            "token_id": 112606,
+            "piece": "副院长"
+          },
+          {
+            "skel_idx": 12,
+            "skel_raw_idx": 9,
+            "hist_idx": 2818,
+            "story_rel_idx": 2815,
+            "token_id": 96311,
+            "piece": "五"
+          },
+          {
+            "skel_idx": 13,
+            "skel_raw_idx": 10,
+            "hist_idx": 2819,
+            "story_rel_idx": 2816,
+            "token_id": 96321,
+            "piece": "万"
+          },
+          {
+            "skel_idx": 14,
+            "skel_raw_idx": 11,
+            "hist_idx": 2820,
+            "story_rel_idx": 2817,
+            "token_id": 111346,
+            "piece": "块钱"
+          },
+          {
+            "skel_idx": 16,
+            "skel_raw_idx": 13,
+            "hist_idx": 3246,
+            "story_rel_idx": 3243,
+            "token_id": 141079,
+            "piece": "晶圆"
+          },
+          {
+            "skel_idx": 17,
+            "skel_raw_idx": 14,
+            "hist_idx": 2870,
+            "story_rel_idx": 2867,
+            "token_id": 96902,
+            "piece": "数据"
+          },
+          {
+            "skel_idx": 18,
+            "skel_raw_idx": 15,
+            "hist_idx": 1669,
+            "story_rel_idx": 1666,
+            "token_id": 98170,
+            "piece": "事故"
+          },
+          {
+            "skel_idx": 20,
+            "skel_raw_idx": 17,
+            "hist_idx": 3300,
+            "story_rel_idx": 3297,
+            "token_id": 120997,
+            "piece": "我非常"
+          },
+          {
+            "skel_idx": 21,
+            "skel_raw_idx": 18,
+            "hist_idx": 3301,
+            "story_rel_idx": 3298,
+            "token_id": 111101,
+            "piece": "愤怒"
+          }
+        ]
+      }
+    }
+  ]
+}
